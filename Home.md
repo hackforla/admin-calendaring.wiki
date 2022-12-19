@@ -1,4 +1,3 @@
-# Home
 Welcome to the admin-calendaring wiki!
 
 This wiki has info about what we are doing and instructions on how to do specific tasks.
