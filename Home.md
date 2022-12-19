@@ -7,6 +7,6 @@ This wiki has info about what we are doing and instructions on how to do specifi
  - [Create meeting audit spreadsheet]
  - [Access project's calendar through [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org)]
 ### Audit
- - [Perform Meetings Audit]
+ - [Perform Meeting Audit]
 ### Report
  - [Create a comment to report findings and next steps]
