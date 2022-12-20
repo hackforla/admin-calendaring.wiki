@@ -1,8 +1,6 @@
 # Find Project Channels
 Copy this block to a comment on your issue
 ```
-# Find & document all relevant Slack channels for the project
-
 #### Find and document project's Slack channels
 - [ ] access the Hack for LA workspace at https://hackforla.slack.com/
 - [ ] open resource 4.0
