@@ -17,7 +17,7 @@ Copy this block to a comment on your issue
    - [ ] Modify Event checked
    - [ ] Invite Others checked
    - [ ] See Guest List checked 
-- [ ] add any notes in the Notes
+- [ ] (optional) add your notes in the Notes column
 - [ ] remove  'status: ready for calendar audit' label
 - [ ] add status: ready for calendar audit label
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
