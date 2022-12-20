@@ -6,7 +6,7 @@
  * [Find & document all relevant Slack channels for the project](find-project-channels)
  * [Record channel data](record-channel-data)
 ### Reconciliation
- * [Import data from Zoom Setup (schedule) sheet into [Replace Project Name]: Meeting Data Audit and Reconciliation sheet](import-data)
+ * [Import data from Zoom Setup (schedule) sheet](import-data)
  * [Reconcile the new sheet with the Zoom Meeting Audit](first-reconciliation)
  * [Reconcile the sheet with the Calendar Event Audit Tab](second-reconciliation)
 ### Identifying questions (if any)
