@@ -5,7 +5,7 @@ Copy this block to a comment on your issue
 - [ ] open the calendar for [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org) in the account profile window
 - [ ] access the project's calendar by finding the email/name in the right hand panel, under My calendars/Other calendars and checking the box (make sure no other boxes are checked)
 - [ ] Open resource 3.0
-- [ ] for each unique (nonrecurring) event on the project's calendar, gather and record the following data in the Calendar Event Audit in resource 3.0 :
+- [ ] for each unique event on the project's calendar, gather and record the following data in the Calendar Event Audit in resource 3.0 (only one entry is needed for repeating events):
    - [ ] Title of Calendar Event
    - [ ] Day
    - [ ] Time 
