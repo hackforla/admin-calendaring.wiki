@@ -7,7 +7,7 @@ Copy this block to a comment on your issue
    - [ ] add a link to the new document at resource 3.0
       - [ ] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
       - [ ] move file to project drive
-         - [ ] choose `move icon` or `file menu item, Move` in the document
+         - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
          - [ ] use back arrow (top left)
          - [ ] choose Shared Drives
          - [ ] open project drive
