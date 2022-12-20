@@ -1,8 +1,7 @@
 # Create Meeting Audit Spreadsheet
 Copy this block to a comment on your issue
 ```
-# Create Meeting Audit Spreadsheet
-#### Create Audit Template
+#### Create Audit Spreadsheet
 - [ ] go to [Meeting Data Audit and Reconciliation](https://docs.google.com/spreadsheets/d/1Dap_ke_FWwN3IqP9YOHVtusu2wYwAvdsUMjWdPpltp8/template/preview)
 - [ ] Select `USE TEMPLATE` button
    - [ ] add a link to the new document at resource 3.0
