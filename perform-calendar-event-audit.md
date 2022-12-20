@@ -1,7 +1,7 @@
 # Perform Calendar Event Audit
 Copy this block to a comment on your issue
 ```
-# Perform Calendar Event Audit
+#### Perform Calendar Event Audit
 - [ ] open the calendar for [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org) in the account profile window
 - [ ] access the project's calendar by finding the email/name in the right hand panel, under My calendars/Other calendars and checking the box (make sure no other boxes are checked)
 - [ ] Open resource 3.0
