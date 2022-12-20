@@ -19,7 +19,6 @@ Copy this block to a comment on your issue
    - [ ] See Guest List checked 
 - [ ] (optional) add your notes in the Notes column
 - [ ] remove  'status: ready for calendar audit' label
-- [ ] add status: ready for calendar audit label
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
 - [ ] Close the tabs you just opened (wiki, spreadsheet, calendar)
 - [ ] Hide this comment as RESOLVED, you are finished with this step
