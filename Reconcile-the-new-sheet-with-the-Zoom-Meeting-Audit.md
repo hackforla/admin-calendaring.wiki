@@ -26,12 +26,17 @@ Copy the following block of instructions into a new comment on your issue and fo
     - []  under 'Filter by values', select 'Clear'
     - []  select the same Zoom account you selected in resource 2.0 , so that a 'tick' appears next to it
     - []  select OK
- - [] fill in the following corresponding data from resource 2.0 into resource 3.0
-    - [] Name of Meeting
-    - [] Zoom Sheet(this sheet)
-    - [] Zoom Account
-    - [] What the Zoom Meeting Title Currently says
-    - [] Meeting Weekday
+- [ ] for meetings that match in both resources, fill in the following corresponding data from resource 2.0 into resource 3.0
+      - [ ] Zoom Account
+      - [ ] What the Zoom Meeting Title Currently says
+      - [ ] Meeting Weekday
+- [ ] for meetings that do not match in both resources
+   - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
+       - [ ] Name of Meeting
+       - [ ] Zoom Sheet(this sheet)
+       - [ ] Zoom Account
+       - [ ] What the Zoom Meeting Title Currently says
+       - [ ] Meeting Weekday
 - [] undo all filters
 - [] remove `status: ready for 1st reconciliation` label
 - [] add `status: ready for 2nd reconciliation` label
