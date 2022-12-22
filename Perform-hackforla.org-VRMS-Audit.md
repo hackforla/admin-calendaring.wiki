@@ -7,7 +7,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [] open resource 3.0
 - [] access https://www.hackforla.org/projects
 - [] locate your project card and access the project's page
-- [] on the Details sheet in resource 3.0, change [Replace Project Name] to the project name as it appears on the site
+- [] copy the URL
+- [] on the Details sheet in resource 3.0, paste the URL in place of [Replace with project page URL]
 - [] repeat the above for the hackforla.org/VRMS sheet
 - [] add any meeting data to the hackforla.org/VRMS sheet
 - [] check the 'No events' box if there's no meeting data
