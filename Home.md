@@ -4,7 +4,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 ## Task Instructions
 #### Meeting Data Audit
-- [Create Meeting Data Audit and Reconciliation Spreadsheet]()
+- [Create Meeting Data Audit and Reconciliation Spreadsheet]
 - [Perform Calendar Event Audit]()
 - [Perform hackforla.org/VRMS Audit]()
 
