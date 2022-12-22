@@ -1,0 +1,33 @@
+# Gather & document data from channels
+
+Copy the following block of instructions into a new comment on your issue and follow them.
+
+```
+#### Gather and document data from channels
+- [] open resource 4.0
+- [] in a new tab, access Hack for LA's Slack workspace through https://hackforla.slack.com/ (you may have to sign in)
+- [] collect the following data for one channel then repeat for the next channel(s)
+   -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
+   - [] Reminders
+      - [] click on the channel name
+      - [] type /remind list in a comment and hit enter
+      - [] copy the resulting text
+      - [] paste it under the Reminders for that channel
+   - [] Pins
+      - [] click on the pin icon in the top left of the channel window
+      - [] copy the messages
+      - [] paste under the Pins for that channel
+  - [] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)
+     - [] write the name of the document as best as you can under the Bookmarks for that channel
+     - [] right click on the bookmark, copy link and link it to the document name you just wrote
+  - [] Topic
+     - [] select the down arrow next to the Slack channel name
+     - [] look for the section named Topic in the window that pops up
+     - [] copy the text
+     - [] paste under the Topics for that channel
+- [] remove `status: ready for Slack audit` label
+- [] add `status: needs Zoom Setup data` label
+- [] check the box for Gather & document data from channels in the Action items of this issue
+- [] close the tabs you just opened (wiki, document, Slack)
+- [] hide this comment as RESOLVED, you are finished with this step
+```
