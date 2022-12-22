@@ -20,7 +20,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Reconcile the new sheet with the Slack Audit](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-new-sheet-with-the-Slack-Audit)
 
 #### Recommendations and next steps
-- [Create Recommendations & Next Steps document]()
+- [Create Recommendations & Next Steps document](https://github.com/hackforla/admin-calendaring/wiki/Create-Recommendations-&-Next-Steps-document)
 - [Customize and add recommendations to resource 5.0]()
 - [Reach out to team lead(s) with recommendations via Slack]()
 - [Review team feedback and respond]() WIP
