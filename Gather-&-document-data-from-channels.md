@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 #### Gather and document data from channels
 - [] open resource 4.0
-- [] in a new tab, access Hack for LA's Slack workspace through https://hackforla.slack.com/ (you may have to sign in)
+- [] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [] collect the following data for one channel then repeat for the next channel(s)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
    - [] Reminders
