@@ -3,18 +3,24 @@ Welcome to the admin-calendaring wiki!
 This wiki has info about what we are doing and instructions on how to do specific tasks.
 
 ## Task Instructions
-### Calendar Event Audit
- * [Create Meeting Data Audit and Reconciliation Sheet](create-meeting-audit-spreadsheet)
- * [Perform Calendar Event Audit](perform-calendar-event-audit)
-### Slack Audit
- * [Create Slack Audit document](create-slack-audit-doc)
- * [Find & document all relevant Slack channels for the project](find-project-channels)
- * [Record channel data](record-channel-data)
-### Reconciliation
- * [Import data from Zoom Setup (schedule) sheet](import-data)
- * [Reconcile the new sheet with the Zoom Meeting Audit](first-reconciliation)
- * [Reconcile the sheet with the Calendar Event Audit Tab](second-reconciliation)
-### Identifying questions (if any)
- * [Process Audit Reconciliation into questions for team](process-reconciliation)
-### Recommendations and next steps
- * [TBD]
+#### Meeting Data Audit
+- [Create Meeting Data Audit and Reconciliation Spreadsheet]()
+- [Perform Calendar Event Audit]()
+- [Perform hackforla.org/VRMS Audit]()
+
+#### Slack Audit
+- [Create Slack Reminder Audit document]()
+- [Find & document all relevant Slack channels]()
+- [Gather & document data from channels]()
+
+#### Reconciliation
+- [Import project's data from Zoom Setup (schedule) sheet into Resource 3.0]()
+- [Reconcile the new sheet with the Zoom Meeting Audit]()
+- [Reconcile the new sheet with the Calendar Event Audit Tab]()
+- [Reconcile the new sheet with the Slack Audit]()
+
+#### Recommendations and next steps
+- [Create Recommendations & Next Steps document]()
+- [Customize and add recommendations to resource 5.0]()
+- [Reach out to team lead(s) with recommendations via Slack]()
+- [Review team feedback and respond]() WIP
