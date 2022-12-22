@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 #### Find & document all relevant Slack channels
 - [] open resource 4.0
-- [] in a new tab, access Hack for LA's Slack workspace through https://hackforla.slack.com/ (you may have to sign in)
+- [] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [] view side by side
 - [] search for the project channels in the Slack search bar 
    - use full name or initials
