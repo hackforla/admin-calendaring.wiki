@@ -9,7 +9,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Perform hackforla.org/VRMS Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-hackforla.org-VRMS-Audit)
 
 #### Slack Audit
-- [Create Slack Reminder Audit document]()
+- [Create Slack Reminder Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Reminder-Audit-document)
 - [Find & document all relevant Slack channels]()
 - [Gather & document data from channels]()
 
