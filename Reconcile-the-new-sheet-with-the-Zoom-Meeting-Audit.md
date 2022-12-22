@@ -32,11 +32,15 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] Meeting Weekday
 - [ ] for meetings that do not match in both resources
    - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
-       - [ ] Name of Meeting
        - [ ] Zoom Sheet(this sheet)
        - [ ] Zoom Account
        - [ ] What the Zoom Meeting Title Currently says
        - [ ] Meeting Weekday
+       - [ ] Meeting Time Start (Pacific Time)
+       - [ ] Meeting Time End (Pacific Time)
+       - [ ] Meeting Recurs
+       - [ ] Zoom Account
+       - [ ] Notes (Add the following text: Meeting in Zoom Meeting Audit but not in this spreadsheet)
 - [] undo all filters
 - [] remove `status: ready for 1st reconciliation` label
 - [] add `status: ready for 2nd reconciliation` label
