@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [] copy the URL
 - [] on the Details sheet in resource 3.0, paste the URL in place of [Replace with project page URL]
 - [] repeat the above for the hackforla.org/VRMS sheet
-- [] add any meeting data to the hackforla.org/VRMS sheet
+- [] add any meeting data on the project page to the hackforla.org/VRMS sheet
 - [] check the 'No events' box if there's no meeting data
 - [] add date to 'Date Last Audited'
 - [] remove `status: ready for hackforla.org/VRMS audit` label
