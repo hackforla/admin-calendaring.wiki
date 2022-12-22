@@ -6,7 +6,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 #### Meeting Data Audit
 - [Create Meeting Data Audit and Reconciliation Spreadsheet](Create-Meeting-Data-Audit-and-Reconciliation-Spreadsheet)
 - [Perform Calendar Event Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-Calendar-Event-Audit)
-- [Perform hackforla.org/VRMS Audit]()
+- [Perform hackforla.org/VRMS Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-hackforla.org-VRMS-Audit)
 
 #### Slack Audit
 - [Create Slack Reminder Audit document]()
