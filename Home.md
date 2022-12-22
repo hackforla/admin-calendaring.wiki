@@ -10,7 +10,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 #### Slack Audit
 - [Create Slack Reminder Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Reminder-Audit-document)
-- [Find & document all relevant Slack channels]()
+- [Find & document all relevant Slack channels](https://github.com/hackforla/admin-calendaring/wiki/Find-&-document-all-relevant-Slack-channels)
 - [Gather & document data from channels]()
 
 #### Reconciliation
