@@ -15,7 +15,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 #### Reconciliation
 - [Import project's data from Zoom Setup (schedule) sheet into Resource 3.0](https://github.com/hackforla/admin-calendaring/wiki/Import-project's-data-from-Zoom-Setup-(schedule)-sheet-into-Resource-3.0)
-- [Reconcile the new sheet with the Zoom Meeting Audit]()
+- [Reconcile the new sheet with the Zoom Meeting Audit](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-new-sheet-with-the-Zoom-Meeting-Audit)
 - [Reconcile the new sheet with the Calendar Event Audit Tab]()
 - [Reconcile the new sheet with the Slack Audit]()
 
