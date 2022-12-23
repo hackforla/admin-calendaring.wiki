@@ -2,6 +2,9 @@ Welcome to the admin-calendaring wiki!
 
 This wiki has info about what we are doing and instructions on how to do specific tasks.
 
+## Prerequisite
+- All the Google Shared Drives and Templates can be accessed by the drivemigration@hackforla.org email (name changes from time to time), which can be accessed from the Google Drive Migration 1Password vault.  No one needs to be individually permissioned on the drives or documents in order to manage this project.
+
 ## Task Instructions
 #### Meeting Data Audit
 - [Create Meeting Data Audit and Reconciliation Spreadsheet](Create-Meeting-Data-Audit-and-Reconciliation-Spreadsheet)
@@ -24,3 +27,10 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Customize and add recommendations to resource 5.0](https://github.com/hackforla/admin-calendaring/wiki/Customize-and-add-recommendations-to-resource-5.0)
 - [Reach out to team lead(s) with recommendations via Slack](https://github.com/hackforla/admin-calendaring/wiki/Reach-out-to-team-lead(s)-with-recommendations-via-Slack)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond) WIP
+
+## Documents and Resources specific to this project
+- [All Projects Initiatives Google Drive, Calendar folder](https://drive.google.com/drive/u/0/folders/1OD68M1nKovKCs3RievrUi5XRXboWmce4)
+- [CAL: Active Project List](https://docs.google.com/spreadsheets/d/1ROrkkvvRXHlaTw18V3Ts5tml9KPUm4DasAMyeKgCTR4/) - restricted to people who have access to the folder above (see prerequisites above)
+- [CAL: Zoom meeting audit](https://docs.google.com/spreadsheets/d/1KKkULDX3g4Ou7qN3i7B9JJxs7P4ubyc9MUkAV7C56yw/)  - restricted to people who have access to the folder above (see prerequisites above)
+- [[Project Name]: Meeting Data Audit and Reconciliation](https://docs.google.com/spreadsheets/d/1Dap_ke_FWwN3IqP9YOHVtusu2wYwAvdsUMjWdPpltp8/template/preview)
+- [[Project Name]: Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview)
