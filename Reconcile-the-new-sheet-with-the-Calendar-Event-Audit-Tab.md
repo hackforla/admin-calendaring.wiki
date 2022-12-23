@@ -15,7 +15,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [] remove `status: ready for 2nd reconciliation` label
 - [] add `status: ready for 3rd reconciliation` label
 - [] check the box for Reconcile the sheet with the Calendar Event Audit Tab in the Action items of this issue
-- [] close the tabs you just opened (wiki, spreadsheet)
+- [] close the tabs you just opened (wiki, spreadsheets)
 - [] hide this comment as RESOLVED, you are finished with this step
 
 ```
