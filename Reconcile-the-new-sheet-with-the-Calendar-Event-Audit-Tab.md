@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Reconcile the sheet with the Calendar Event Audit Tab
  - [] open resource 3.0
     - [] access the Calendar Event Audit tab
- - [] duplicate resource 3.0 in a new window
+ - [] duplicate resource 3.0
    - [] access the Audit tab
 - [] view side by side
 - [] for each event, fill in the following corresponding data from the Calendar Event Audit tab into the Audit tab
