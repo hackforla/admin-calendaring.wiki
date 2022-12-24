@@ -15,7 +15,7 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] choose Shared Drives
          - [ ] open project drive
          - [ ] open folder inside project drive (with same name as project drive)
-      v  - [ ] open the Org Level Audits folder
+         - [ ] open the Org Level Audits folder
          - [ ] choose `Move here`
          - [ ] choose `Move`
 - [ ] remove `status: needs post audit recommendations document` label
