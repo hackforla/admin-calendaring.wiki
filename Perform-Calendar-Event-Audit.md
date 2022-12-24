@@ -6,7 +6,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Perform Calendar Event Audit
 - [ ] open the calendar for [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org) in the account profile window
 - [ ] access the project's calendar by finding the email/name in the right hand panel, under My calendars/Other calendars, and checking the box(es) (make sure no other boxes are checked)
-- [ ] open resource 3.0
+- [ ] open resource 3.0 in a new window
+- [ ] view side by side
 - [ ] for each unique event on the project's calendar, gather and record the following data in the Calendar Event Audit tab in resource 3.0 :
    - [ ] Title of Calendar Event
    - [ ] Day
