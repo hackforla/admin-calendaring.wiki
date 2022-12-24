@@ -23,5 +23,5 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] paste the message in this comment
    - [ ] check the box for Review team feedback and respond in the Action items of this issue
    - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
-
+   - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
