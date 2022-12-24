@@ -27,5 +27,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] check the box for Customize and add recommendations to resource 5.0 in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
+- [ ] move the issue to the 'Questions/Review' on the project board
  
 ```
