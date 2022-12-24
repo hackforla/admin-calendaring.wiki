@@ -17,5 +17,4 @@
 #### Recommendations and next steps
 - [Create Recommendations & Next Steps document](https://github.com/hackforla/admin-calendaring/wiki/Create-Recommendations-&-Next-Steps-document)
 - [Customize and add recommendations to resource 5.0](https://github.com/hackforla/admin-calendaring/wiki/Customize-and-add-recommendations-to-resource-5.0)
-- [Reach out to team lead(s) with recommendations via Slack](https://github.com/hackforla/admin-calendaring/wiki/Reach-out-to-team-lead(s)-with-recommendations-via-Slack)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond) WIP
