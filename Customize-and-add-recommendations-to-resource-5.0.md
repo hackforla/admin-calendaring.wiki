@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Customize and add recommendations to resource 5.0
 
 - [ ] open resource 5.0
-- [ ] open resource 3.0 in a new tab
+- [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ] change [Replace PROJECT NAME] to project's name throughout resource 5.0
 - [ ] access the Audit tab in resource 3.0
