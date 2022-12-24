@@ -37,7 +37,7 @@ Copy the following block of instructions into a new comment on your issue and fo
     - [] under 'Filter by values', select 'Select All'
     - [] select OK
 - [] remove `status: needs Zoom Setup data` label
-- [] add `status: ready for 1st reconciliation` label
+- [] add `status: ready for Zoom reconciliation` label
 - [] check the box for Import project's data from Zoom Setup (schedule) sheet into Resource 3.0 in the Action items of this issue
 - [] close the tabs you just opened (wiki, spreadsheets)
 - [] hide this comment as RESOLVED, you are finished with this step
