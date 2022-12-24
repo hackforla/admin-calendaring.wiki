@@ -6,19 +6,19 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Create Slack Reminder Audit document
 - [ ] go to [Slack Audit Template](https://docs.google.com/document/d/1ZxnTM4BwvJYsG5FatQol1tozPqK0G8JquljBZCPA0cI/template/preview)
 - [ ] select `USE TEMPLATE` button
-   - [ ] add a link to the new document at resource 4.0
-      - [ ] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
-      - [ ] move file to the Org Level Audits folder in the project's drive
-         - [ ] choose `move icon` or `file menu item, Move` in the document
-         - [ ] use back arrow (top left)
-         - [ ] choose Shared Drives
-         - [ ] open project drive
-         - [ ] open folder inside project drive (with same name as project drive)
-         - [ ] open the Org Level Audits folder
-         - [ ] choose `Move here`
-         - [ ] choose `Move`
+- [ ] add a link to the new document at resource 4.0
+- [ ] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
 - [ ] replace [Project Name] and (Initials) with the project's name and initials
 - [ ] customize the footer data for the project/audit
+- [ ] move file to the Org Level Audits folder in the project's drive
+   - [ ] choose `move icon` or `file menu item, Move` in the document
+   - [ ] use back arrow (top left)
+   - [ ] choose Shared Drives
+   - [ ] open project drive
+   - [ ] open folder inside project drive (with same name as project drive)
+   - [ ] open the Org Level Audits folder
+   - [ ] choose `Move here`
+   - [ ] choose `Move`
 - [ ] open resource 3.0 
 - [ ] add link to the Slack Audit document on the Details sheet
 - [ ] remove `status: needs Slack audit document` label
