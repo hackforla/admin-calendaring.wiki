@@ -11,7 +11,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [] for each meeting in the Audit tab in resource 3.0
    - [] search resource 4.0 for any kind of mention (meeting reminder, agenda bookmark, etc.)
    - [] update Slack Mention in the Audit tab in resource 3.0
-   - [] update What the Slack Mention Currently Says in the Audit tab in resource 3.0
+   - [] update What the Slack Mention Currently has the Meeting Title listed as in the Audit tab in resource 3.0
 - [] remove `status: ready for 3rd reconciliation` label
 - [] add `status: needs post audit recommendations document` label
 - [] check the box for Reconcile the new sheet with the Slack Audit in the Action items of this issue
