@@ -1,4 +1,4 @@
-# Review team feedback and respond (WIP)
+# Review team feedback and respond
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
