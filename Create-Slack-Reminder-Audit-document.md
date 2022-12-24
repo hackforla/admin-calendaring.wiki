@@ -23,7 +23,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 
 - [ ] add link to the Slack Audit document on the Details sheet
 - [ ] remove `status: needs Slack audit document` label
-- [ ] add `status: ready for Slack channel list` label
+- [ ] add `status: needs Slack channel list` label
 - [ ] check the box for Create Slack Audit document in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
