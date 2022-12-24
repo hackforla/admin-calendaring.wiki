@@ -25,7 +25,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 #### Recommendations and next steps
 - [Create Recommendations & Next Steps document](https://github.com/hackforla/admin-calendaring/wiki/Create-Recommendations-&-Next-Steps-document)
 - [Customize and add recommendations to resource 5.0](https://github.com/hackforla/admin-calendaring/wiki/Customize-and-add-recommendations-to-resource-5.0)
-- [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond) WIP
+- [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
 
 ## Documents and Resources specific to this project
 - [All Projects Initiatives Google Drive, Calendar folder](https://drive.google.com/drive/u/0/folders/1OD68M1nKovKCs3RievrUi5XRXboWmce4)
