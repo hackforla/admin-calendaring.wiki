@@ -7,12 +7,12 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] select `USE TEMPLATE` button
    - [ ] add a link to the new document at resource 3.0
       - [ ] rename file by replacing `[PROJECT NAME]` with the project name you are performing the audit for
-      - [ ] move file to the Org Level Audits folder in the project's drive
+      - [ ] move file to the Org Level Audits folder in the project's or CoP's drive
          - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
          - [ ] use back arrow (top left)
          - [ ] choose Shared Drives
          - [ ] open project drive
-         - [ ] open folder inside project drive (with same name as project drive)
+         - [ ] open folder inside project or CoP drive (with same name as project or CoP drive)
          - [ ] open the Org Level Audits folder
          - [ ] choose `Move here`
          - [ ] choose `Move`
