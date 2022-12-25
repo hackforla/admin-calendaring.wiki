@@ -5,7 +5,6 @@
 
 #### Slack Audit
 - [Create Slack Reminder Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Reminder-Audit-document)
-- [Find & document all relevant Slack channels](https://github.com/hackforla/admin-calendaring/wiki/Find-&-document-all-relevant-Slack-channels)
 - [Gather & document data from channels](https://github.com/hackforla/admin-calendaring/wiki/Gather-&-document-data-from-channels)
 
 #### Reconciliation
