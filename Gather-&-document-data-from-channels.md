@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] count the number of channels 
 - [ ] go to resource 4.0, page 2
    - [ ] copy and paste the block of headings to a new page for each channel by copying from the top of page 2 to the end of the document, and then pasting on the empty page (page 3, page 4, etc.)
-   - [ ] replace [channelname] for each block with the channel name you found on Slack
+   - [ ] replace `[channelname]` for each block with the channel name you found on Slack
 - [ ] collect the following data for one channel then repeat for the next channel(s) (write **none** if there's no data)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
    - [ ] Reminders
@@ -26,7 +26,7 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] copy the messages
       - [ ] paste under the Pins for that channel
   - [ ] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)
-     - [ ] write the name of the bookmark and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
+     - [ ] write the name of the bookmark as it appears and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
      - [ ] right click on the bookmark, copy link and link it to the resource name you just wrote
   - [ ] Topic
      - [ ] select the down arrow next to the Slack channel name
@@ -40,7 +40,7 @@ Copy the following block of instructions into a new comment on your issue and fo
   - [ ] refresh the Table of Contents (TOC) on the first page
     The TOC will look something like this when you are done
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
-- [ ] update the date in the footer with the date of audit
+- [ ] update the Last Updated date in the footer
 - [ ] remove `status: ready for Slack audit` label
 - [ ] add `status: needs Zoom Setup data` label
 - [ ] check the box for Gather & document data from channels in the Action items of this issue
@@ -49,5 +49,3 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] move issue to 'Prioritized Backlog' on the project board
 - [ ] unassign yourself
 ```
-
-
