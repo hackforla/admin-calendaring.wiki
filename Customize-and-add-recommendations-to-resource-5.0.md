@@ -8,14 +8,14 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 5.0
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
-- [ ] change [Replace PROJECT NAME] to project's name throughout resource 5.0
-- [ ] update the footer data
+- [ ] do a _find and replace_ for `[Replace PROJECT NAME]` and replace with the project's name
+- [ ] update Last Updated date in the footer
 - [ ] review resource 3.0 for discrepancies
 - [ ] in resource 5.0, check the discrepancies **NOT** found 
 - [ ] compile the Slack message to be sent to team lead(s)
   - [ ] choose one of the sample messages to customize (create a new one if none fit)
   - [ ] delete the sample messages that do not apply
-  - [ ] change [Replace PM HANDLE] to team lead's Slack handle (add more than one if required)
+  - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
   - [ ] add your findings and recommendations
   - [ ] add links to resources 3.0 and 4.0 where required
 - [ ] copy the compiled Slack message
