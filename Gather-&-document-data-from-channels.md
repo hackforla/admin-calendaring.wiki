@@ -17,7 +17,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] collect the following data for one channel then repeat for the next channel(s) (write **none** if there's no data)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
    - [ ] Reminders
-      - [ ] go to the channel name
+      - [ ] go to the channel
       - [ ] type `/remind list` in a comment and hit enter
       - [ ] copy the resulting text
       - [ ] paste it under the Reminders for that channel
