@@ -35,8 +35,12 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] paste under the Topics for that channel
      - [ ] for emojis
         - [ ] right click on the emoji, copy image, paste it with corresponding topic
-- [ ] refresh the Table of Contents on the first page
+- [ ] refresh the Table of Contents (TOC) on the first page
 - [ ] add the appropriate emojis to each category
+  - [ ] refresh the Table of Contents (TOC) on the first page
+    The TOC will look something like this when you are done
+    ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
+
 - [ ] update the date in the footer with the date of audit
 - [ ] remove `status: ready for Slack audit` label
 - [ ] add `status: needs Zoom Setup data` label
