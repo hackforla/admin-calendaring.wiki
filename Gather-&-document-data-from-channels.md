@@ -33,6 +33,7 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] copy the text (add topic/no text = no topic)
      - [ ] paste under the Topics for that channel
 - [ ] refresh the Table of Contents on the first page
+- [ ] add the appropriate emojis to each category
 - [ ] remove `status: ready for Slack audit` label
 - [ ] add `status: needs Zoom Setup data` label
 - [ ] check the box for Gather & document data from channels in the Action items of this issue
