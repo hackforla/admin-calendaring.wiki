@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] add a link to the new document at resource 3.0
       - [ ] rename file by replacing `[PROJECT NAME]` with the project name you are performing the audit for
       - [ ] move file to the Org Level Audits folder in the project's drive
-         - [ ] choose `move icon` or `file menu item, Move` in the Meeting Audit document
+         - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
          - [ ] use back arrow (top left)
          - [ ] choose Shared Drives
          - [ ] open project drive
