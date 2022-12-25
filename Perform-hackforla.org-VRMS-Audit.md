@@ -5,13 +5,22 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 #### Perform hackforla.org/VRMS Audit
 - [ ] open resource 3.0
-- [ ] access https://www.hackforla.org/projects
-- [ ] locate your project card and access the project's page
-- [ ] copy the URL
-- [ ] on the Details sheet in resource 3.0, paste the URL in place of https://www.hackforla.org/projects/[Replace PROJECT-NAME], B6
-- [ ] add any meeting data on the project page to the hackforla.org/VRMS sheet
-- [ ] check the No events box if there's no meeting data
-- [ ] add date to Date Last Audited column
+- [ ] project specific steps
+   - [ ] access https://www.hackforla.org/projects
+   - [ ] locate your project card and access the project's page
+   - [ ] copy the URL
+   - [ ] on the Details sheet in resource 3.0, paste the URL in place of https://www.hackforla.org/projects/[Replace PROJECT-NAME], B6
+   - [ ] add any meeting data on the project page to the hackforla.org/VRMS sheet
+   - [ ] check the No events box if there's no meeting data
+   - [ ] add date to Date Last Audited column
+- [ ] CoP specific steps
+   - [ ] copy https://www.hackforla.org/communities-of-practice
+   - [ ] on the Details sheet in resource 3.0, paste the URL in place of https://www.hackforla.org/projects/[Replace PROJECT-NAME], B6
+   - [ ] open the URL
+   - [ ] find the CoP
+   - [ ] add any meeting data on the project page to the hackforla.org/VRMS sheet
+   - [ ] check the No events box if there's no meeting data
+   - [ ] add date to Date Last Audited column
 - [ ] remove `status: ready for hackforla.org/VRMS audit` label
 - [ ] add `status: needs Slack audit document` label
 - [ ] check the box for Perform hackforla.org/VRMS Audit in the Action items of this issue
