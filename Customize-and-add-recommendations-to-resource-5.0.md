@@ -9,6 +9,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ] change [Replace PROJECT NAME] to project's name throughout resource 5.0
+- [ ] update the footer data
 - [ ] review resource 3.0 for discrepancies
 - [ ] in resource 5.0, check the discrepancies **NOT** found 
 - [ ] compile the Slack message to be sent to team lead(s)
