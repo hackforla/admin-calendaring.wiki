@@ -7,7 +7,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 4.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
-- [ ] search for the project channels in the Slack search bar 
+- [ ] search for the project or CoP channels in the Slack search bar 
    - use full name or initials
    - there may be multiple channels for a project, e.g. access-the-data, access-the-data-lead, so scroll down in the search results to make sure you get all the channels
 - [ ] count the number of channels 
