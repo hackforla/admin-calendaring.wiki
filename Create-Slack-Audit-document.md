@@ -7,7 +7,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] go to [Slack Audit Template](https://docs.google.com/document/d/1ZxnTM4BwvJYsG5FatQol1tozPqK0G8JquljBZCPA0cI/template/preview)
 - [ ] select `USE TEMPLATE` button
 - [ ] add a link to the new document at resource 4.0
-- [ ] rename file by replacing `[PROJECT NAME]` with the name of the project you are performing the audit for
+- [ ] rename file by replacing [PROJECT NAME] with the name of the project you are performing the audit for
 - [ ] do a 'find and replace' for [Replace PROJECT NAME] and replace with the project's name 
 - [ ] replace [Replace PROJECT INITIALS] with project's initials
 - [ ] move file to the Org Level Audits folder in the project's drive
