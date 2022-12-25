@@ -37,6 +37,7 @@ Copy the following block of instructions into a new comment on your issue and fo
         - [ ] right click on the emoji, copy image, paste it with corresponding topic
 - [ ] refresh the Table of Contents on the first page
 - [ ] add the appropriate emojis to each category
+- [ ] update the date in the footer with the date of audit
 - [ ] remove `status: ready for Slack audit` label
 - [ ] add `status: needs Zoom Setup data` label
 - [ ] check the box for Gather & document data from channels in the Action items of this issue
