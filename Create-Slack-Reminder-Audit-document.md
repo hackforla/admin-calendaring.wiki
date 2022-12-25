@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] select `USE TEMPLATE` button
 - [ ] add a link to the new document at resource 4.0
 - [ ] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
-- [x] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
+- [ ] rename file by replacing  `[Project Name]` with the name of the project you are performing the audit for
 - [ ] find and replace [Replace Project Name] with the project's name
 - [ ] replace  (Initials) with project's initials
 - [ ] move file to the Org Level Audits folder in the project's drive
