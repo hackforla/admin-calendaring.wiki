@@ -26,8 +26,8 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] copy the messages
       - [ ] paste under the Pins for that channel
   - [ ] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)
-     - [ ] write the name of the bookmark and a description as best as you can under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
-     - [ ] right click on the bookmark, copy link and link it to the document name you just wrote
+     - [ ] write the name of the bookmark and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
+     - [ ] right click on the bookmark, copy link and link it to the resource name you just wrote
   - [ ] Topic
      - [ ] select the down arrow next to the Slack channel name
      - [ ] look for the section named Topic in the window that pops up
