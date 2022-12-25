@@ -37,7 +37,10 @@ Copy the following block of instructions into a new comment on your issue and fo
         - [ ] right click on the emoji, copy image, paste it with corresponding topic
 - [ ] refresh the Table of Contents (TOC) on the first page
 - [ ] add the appropriate emojis to each category
-  - [ ] refresh the Table of Contents (TOC) on the first page
+   - [ ] go to the Legend on Page 1 of the document
+   - [ ] copy the 👁️‍🗨️ (eye emoji) and paste in every category for each channel that has any information
+   - [ ] copy the 🚫 (no emoji) and paste in every category for each channel that doesn't have any information
+   - [ ] refresh the Table of Contents (TOC) on the first page
     The TOC will look something like this when you are done
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
 - [ ] update the Last Updated date in the footer
