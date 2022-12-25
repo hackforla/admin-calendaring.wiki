@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] setup resource 4.0 
    - [ ] copy and paste the block of headings on a new page for each channel
    - [ ] replace [channelname] for each block with the channel name you found on Slack
-- [ ] collect the following data for one channel then repeat for the next channel(s) (write none if there's no data)
+- [ ] collect the following data for one channel then repeat for the next channel(s) (write **none** if there's no data)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
    - [ ] Reminders
       - [ ] click on the channel name
