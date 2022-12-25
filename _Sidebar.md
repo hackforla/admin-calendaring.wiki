@@ -4,7 +4,7 @@
 - [Perform hackforla.org/VRMS Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-hackforla.org-VRMS-Audit)
 
 #### Slack Audit
-- [Create Slack Reminder Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Audit-document)
+- [Create Slack Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Audit-document)
 - [Gather & document data from channels](https://github.com/hackforla/admin-calendaring/wiki/Gather-&-document-data-from-channels)
 
 #### Reconciliation
