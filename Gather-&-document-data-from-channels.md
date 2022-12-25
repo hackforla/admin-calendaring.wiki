@@ -32,9 +32,16 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] select the down arrow next to the Slack channel name
      - [ ] look for the section named Topic in the window that pops up
      - [ ] copy the text (add topic/no text = no topic)
-     - [ ] paste under the Topics for that channel
+     - [ ] paste under the Topic for that channel
      - [ ] for emojis
         - [ ] right click on the emoji, copy image, paste it with corresponding topic
+  - [ ] Description
+     - [ ] select the down arrow next to the Slack channel name
+     - [ ] look for the section named Description in the window that pops up
+     - [ ] copy the text (add description/no text = no description)
+     - [ ] paste under the Description for that channel
+     - [ ] for emojis
+        - [ ] right click on the emoji, copy image, paste it with corresponding description
 - [ ] refresh the Table of Contents (TOC) on the first page
 - [ ] add the appropriate emojis to each category
    - [ ] go to the Legend on Page 1 of the document
