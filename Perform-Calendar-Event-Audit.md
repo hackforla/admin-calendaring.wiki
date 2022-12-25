@@ -19,7 +19,8 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] Has link to GitHub Issue with Agenda
    - [ ] Modify Event checked
    - [ ] Invite Others checked
-   - [ ] See Guest List checked 
+   - [ ] See Guest List checked
+   - [ ] Email address that owns the calendar invite
 - [ ] add any notes in the Notes
 - [ ] remove `status: ready for calendar event audit` label
 - [ ] add `status: ready for hackforla.org/VRMS audit` label
