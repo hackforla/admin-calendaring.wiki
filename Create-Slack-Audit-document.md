@@ -4,7 +4,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Create Slack Audit document
-- [ ] go to [Slack Audit Template](https://docs.google.com/document/d/1ZxnTM4BwvJYsG5FatQol1tozPqK0G8JquljBZCPA0cI/template/preview)
+- [ ] go to [Template for Slack Audit](https://docs.google.com/document/d/1ZxnTM4BwvJYsG5FatQol1tozPqK0G8JquljBZCPA0cI/template/preview)
 - [ ] select `USE TEMPLATE` button
 - [ ] add a link to the new document at resource 4.0
 - [ ] rename file by replacing `[PROJECT NAME]` with the name of the project you are performing the audit for
