@@ -7,42 +7,42 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 2.0 in a new tab
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
-- [ ] repeat for each Zoom Account
-  - [ ] create a filter for your project in resource 2.0
+- [ ] create a filter for your project in resource 2.0
     - [ ] go to the All Zooms tab in resource 2.0
     - [ ] select the green down arrow next to Team in column F
     - [ ] under 'Filter by values', select 'Clear'
     - [ ] search for your project name name in the search bar
     - [ ] select your project name so that a 'tick' appears next to it
     - [ ] select OK
-  - [ ] create a filter for Zoom# in resource 2.0
-    - [ ] in the All Zooms tab, select the green down arrow next to Zoom# in column A
-    - [ ] under 'Filter by values', select 'Clear'
-    - [ ] select the Zoom account you want to work on first, so that a 'tick' appears next to it
-    - [ ] select OK
- - [ ] create a filter for Zoom Account in resource 3.0
-    - [ ] go to the Audit tab in resource 3.0
-    - [ ] select the green down arrow next to Zoom Account in column R
-    - [ ] under 'Filter by values', select 'Clear'
-    - [ ] select the same Zoom account you selected in resource 2.0 , so that a 'tick' appears next to it
-    - [ ] select OK
-- [ ] for meetings that match in both resources, fill in the following corresponding data from resource 2.0 into resource 3.0
-   - [ ] Zoom Account
-   - [ ] What the Zoom Meeting Title Currently says
-   - [ ] Meeting Weekday
-- [ ] for meetings that match in the Zoom Setup Spreadsheet but not in the Zoom meeting audit spreadsheet
-   - [ ] Select 'NO' for the Zoom Account column (F)
-- [ ] for meetings that are in the Zoom meeting audit spreadsheet but not in the Zoom Setup spreadsheet
-   - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
-       - [ ] Zoom Sheet(this sheet)
-       - [ ] Zoom Account
-       - [ ] What the Zoom Meeting Title Currently says
-       - [ ] Meeting Weekday
-       - [ ] Meeting Time Start (Pacific Time)
-       - [ ] Meeting Time End (Pacific Time)
-       - [ ] Meeting Recurs
-       - [ ] Zoom Account
-       - [ ] Notes (Add the following text: Meeting in Zoom Meeting Audit but not in this spreadsheet)
+- [ ] repeat for each Zoom Account
+   - [ ] create a filter for Zoom# in resource 2.0
+      - [ ] in the All Zooms tab, select the green down arrow next to Zoom# in column A
+      - [ ] under 'Filter by values', select 'Clear'
+      - [ ] select the Zoom account you want to work on first, so that a 'tick' appears next to it
+      - [ ] select OK
+  - [ ] create a filter for Zoom Account in resource 3.0
+     - [ ] go to the Audit tab in resource 3.0
+     - [ ] select the green down arrow next to Zoom Account in column R
+     - [ ] under 'Filter by values', select 'Clear'
+     - [ ] select the same Zoom account you selected in resource 2.0 , so that a 'tick' appears next to it
+     - [ ] select OK
+  - [ ] for meetings that match in both resources, fill in the following corresponding data from resource 2.0 into resource 3.0
+     - [ ] Zoom Account
+     - [ ] What the Zoom Meeting Title Currently says
+     - [ ] Meeting Weekday
+  - [ ] for meetings that match in the Zoom Setup Spreadsheet but not in the Zoom meeting audit spreadsheet
+     - [ ] Select 'NO' for the Zoom Account column (F)
+  - [ ] for meetings that are in the Zoom meeting audit spreadsheet but not in the Zoom Setup spreadsheet
+     - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
+        - [ ] Zoom Sheet(this sheet)
+        - [ ] Zoom Account
+        - [ ] What the Zoom Meeting Title Currently says
+        - [ ] Meeting Weekday
+        - [ ] Meeting Time Start (Pacific Time)
+        - [ ] Meeting Time End (Pacific Time)
+        - [ ] Meeting Recurs
+        - [ ] Zoom Account
+        - [ ] Notes (Add the following text: Meeting in Zoom Meeting Audit but not in this spreadsheet)
 - [ ] undo all filters
 - [ ] remove `status: ready for Zoom reconciliation` label
 - [ ] add `status: ready for calendar event reconciliation` label
