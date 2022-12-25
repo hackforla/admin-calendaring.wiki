@@ -9,7 +9,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ] for each unique event on the project's calendar, gather and record the data in the Calendar Event Audit tab in resource 3.0
-- [ ] add any notes in the Notes
+- [ ] add any notes in the Notes column
 - [ ] remove `status: ready for calendar event audit` label
 - [ ] add `status: ready for hackforla.org/VRMS audit` label
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
