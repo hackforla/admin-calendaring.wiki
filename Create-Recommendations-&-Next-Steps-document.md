@@ -8,9 +8,9 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview)
 - [ ] Select `USE TEMPLATE` button
    - [ ] add a link to the new document at resource 5.0
-      - [ ] rename file by replacing  `[Project Name]` with the project name you are performing the audit for
+      - [ ] rename file by replacing `[PROJECT NAME]` with the project name you are performing the audit for
       - [ ] move file to the Org Level Audits folder in the project's drive
-         - [ ] choose `move icon` or `file menu item, Move` in the [Project Name] Meeting Audit' document
+         - [ ] choose `move icon` or `file menu item, Move` in the document
          - [ ] use back arrow (top left)
          - [ ] choose Shared Drives
          - [ ] open project drive
