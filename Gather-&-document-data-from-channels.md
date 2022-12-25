@@ -33,6 +33,8 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] look for the section named Topic in the window that pops up
      - [ ] copy the text (add topic/no text = no topic)
      - [ ] paste under the Topics for that channel
+     - [ ] for emojis
+        - [ ] right click on the emoji, copy image, paste it with corresponding topic
 - [ ] refresh the Table of Contents on the first page
 - [ ] add the appropriate emojis to each category
 - [ ] remove `status: ready for Slack audit` label
