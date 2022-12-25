@@ -12,7 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - there may be multiple channels for a project, e.g. access-the-data, access-the-data-lead, so scroll down in the search results to make sure you get all the channels
 - [ ] count the number of channels 
 - [ ] go to resource 4.0, page 2
-   - [ ] copy and paste the block of headings on a new page for each channel
+   - [ ] copy and paste the block of headings to a new page for each channel by copying from the top of page 2 to the end of the document, and then pasting on the empty page (page 3, page 4, etc.)
    - [ ] replace [channelname] for each block with the channel name you found on Slack
 - [ ] collect the following data for one channel then repeat for the next channel(s) (write **none** if there's no data)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
