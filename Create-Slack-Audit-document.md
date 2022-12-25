@@ -8,14 +8,14 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] select `USE TEMPLATE` button
 - [ ] add a link to the new document at resource 4.0
 - [ ] rename file by replacing `[PROJECT NAME]` with the name of the project you are performing the audit for
-- [ ] do a _find and replace_ for `[Replace PROJECT NAME]` and replace with the project's name 
-- [ ] replace `[Replace PROJECT INITIALS]` with project's initials
-- [ ] move file to the Org Level Audits folder in the project's drive
-   - [ ] choose `move icon` or `file menu item, Move` in the document
+- [ ] do a _find and replace_ for `[Replace PROJECT NAME]` and replace with the project's or CoP's name 
+- [ ] replace `[Replace PROJECT INITIALS]` with project's or CoP's initials
+- [ ] move file to the Org Level Audits folder in the project's or CoP's drive
+   - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
    - [ ] use back arrow (top left)
    - [ ] choose Shared Drives
    - [ ] open project drive
-   - [ ] open folder inside project drive (with same name as project drive)
+   - [ ] open folder inside project or CoP drive (with same name as project or CoP drive)
    - [ ] open the Org Level Audits folder
    - [ ] choose `Move here`
    - [ ] choose `Move`
