@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] Team Calendar
    - [ ] What the Team Calendar Meeting Title Currently says
 - [ ] if event on calendar is not on the Audit sheet
-     - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
+     - [ ] add a new row for each missing meeting and fill in the following corresponding data from the Calendar Event Audit Tab into the Audit tab
         - [ ] Zoom Sheet(this sheet) (choose NO)
         - [ ] Team Calendar
         - [ ] What the Team Calendar Meeting Title Currently says
