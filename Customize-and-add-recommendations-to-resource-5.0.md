@@ -22,7 +22,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access the appropriate project channel on Slack
 - [ ] paste the copied message
 - [ ] add/check Slack handle(s) and send
-- [ ] paste the sent message in this comment
+- [ ] paste and save the sent message a comment
 - [ ] remove `status: needs recommendations` label
 - [ ] add `status: waiting on team feedback` label
 - [ ] move the issue to the 'Questions/Review' on the project board
