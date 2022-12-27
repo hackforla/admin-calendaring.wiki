@@ -16,7 +16,6 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] open the Org Level Audits folder
          - [ ] choose `Move here`
          - [ ] choose `Move`
-- [ ] remove `status: needs audit spreadsheet` label
 - [ ] check the box for Create Meeting Data Audit and Reconciliation Spreadsheet in the Action items of this issue
 - [ ] close the tabs you just opened (wiki and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
