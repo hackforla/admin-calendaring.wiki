@@ -22,7 +22,6 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] choose `Move here`
    - [ ] choose `Move`
 - [ ] remove `status: needs Slack audit document` label
-- [ ] add `status: ready for Slack audit` label
 - [ ] check the box for Create Slack Audit document in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
