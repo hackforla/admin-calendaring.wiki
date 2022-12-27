@@ -24,7 +24,6 @@ Copy the following block of instructions into a new comment on your issue and fo
            - [ ] Meeting Recurs
            - [ ] Zoom Account
            - [ ] Notes (Add the following text: Meeting is not in the Zoom Setup spreadsheet or any Zoom account)
-- [ ] remove `status: needs calendar event reconciliation` label
 - [ ] check the box for Reconcile the sheet with the Calendar Event Audit Tab in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
