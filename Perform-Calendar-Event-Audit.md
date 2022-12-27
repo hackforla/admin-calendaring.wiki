@@ -9,6 +9,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ] for each unique event on the project's calendar, gather and record the data in the Calendar Event Audit tab in resource 3.0
+   - for Zoom Account: 
+     - if the Zoom account is not mentioned, select `Unknown`
+     - if you know that it is a team member's personal account, select `Personal`
+     - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
 - [ ] add any notes in the Notes column
 - [ ] remove `status: needs calendar event audit` label
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
