@@ -31,8 +31,8 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] select the data starting from A2 all the way to the end
    - [ ] right click and select `Delete selected rows`
    - [ ] select the green funnel next to Project name in column A
-    - [ ] under `Filter by values`, select `Select All`
-    - [ ] select `OK`
+   - [ ] under `Filter by values`, select `Select All`
+   - [ ] select `OK`
  - [ ] undo the filter in Zoom Setup (resource 1.0)
     - [ ] select the green funnel next to Project name in column A
     - [ ] under `Filter by values`, select `Select All`
