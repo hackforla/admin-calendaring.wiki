@@ -23,7 +23,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] paste the copied message
 - [ ] add/check Slack handle(s) and send
 - [ ] paste the sent message in this comment
-- [ ] remove `status: ready for recommendations` label
+- [ ] remove `status: needs recommendations` label
 - [ ] add `status: waiting on team feedback` label
 - [ ] move the issue to the 'Questions/Review' on the project board
 - [ ] check the box for Customize and add recommendations to resource 5.0 in the Action items of this issue
