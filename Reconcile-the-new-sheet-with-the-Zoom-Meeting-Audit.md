@@ -45,7 +45,6 @@ Copy the following block of instructions into a new comment on your issue and fo
            - [ ] Zoom Account
            - [ ] Notes (Add the following text: Meeting in Zoom Meeting Audit but not in this spreadsheet)
 - [ ] undo all filters
-- [ ] remove `status: needs Zoom reconciliation` label
 - [ ] check the box for Reconcile the new sheet with the Zoom Meeting Audit in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
