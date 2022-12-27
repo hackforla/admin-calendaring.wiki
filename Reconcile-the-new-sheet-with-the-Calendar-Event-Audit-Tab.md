@@ -13,18 +13,18 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] Team Calendar
    - [ ] What the Team Calendar Meeting Title Currently says
 - [ ] if event on calendar is not on the Audit sheet
-     - [ ] add a new row for each missing meeting and fill in the following corresponding data from the Calendar Event Audit Tab into the Audit tab
-        - [ ] Zoom Sheet(this sheet) (choose NO)
-        - [ ] Team Calendar
-        - [ ] What the Team Calendar Meeting Title Currently says
-        - [ ] Meeting Weekday
-        - [ ] Meeting Time Start (Pacific Time)
-        - [ ] Meeting Time End (Pacific Time)
-        - [ ] Meeting Recurs
-        - [ ] Zoom Account
-        - [ ] Notes (Add the following text: Meeting is not in the Zoom Setup spreadsheet or any Zoom account)
-- [ ] remove `status: ready for calendar event reconciliation` label
-- [ ] add `status: ready for Slack reconciliation` label
+     - [ ] add a new row for each missing meeting
+        - [ ] Select `NO` for Zoom Sheet(this sheet)
+        - [ ] fill in the following corresponding data from the Calendar Event Audit Tab into the Audit tab
+           - [ ] Team Calendar
+           - [ ] What the Team Calendar Meeting Title Currently says
+           - [ ] Meeting Weekday
+           - [ ] Meeting Time Start (Pacific Time)
+           - [ ] Meeting Time End (Pacific Time)
+           - [ ] Meeting Recurs
+           - [ ] Zoom Account
+           - [ ] Notes (Add the following text: Meeting is not in the Zoom Setup spreadsheet or any Zoom account)
+- [ ] remove `status: needs calendar event reconciliation` label
 - [ ] check the box for Reconcile the sheet with the Calendar Event Audit Tab in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
