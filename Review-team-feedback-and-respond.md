@@ -12,7 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] if all information is accurate
    - [ ] remove 
       - [ ] `status: waiting on team feedback` label
-      - [ ] `Recommendations` label
+      - [ ] `recommendations` label
    - [ ] add `status: no further action needed` label
    - [ ] check the box for Review team feedback and respond in the Action items of this issue
    - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
