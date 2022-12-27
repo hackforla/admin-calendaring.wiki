@@ -19,7 +19,6 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] choose `Move here`
          - [ ] choose `Move`
 - [ ] remove `status: needs post audit recommendations document` label
-- [ ] add `status: ready for recommendations` label
 - [ ] check the box for Create Recommendations & Next Steps document in the Action items of this issue
 - [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
