@@ -51,8 +51,7 @@ Copy the following block of instructions into a new comment on your issue and fo
     The TOC will look something like this when you are done
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
 - [ ] update the Last Updated date in the footer
-- [ ] remove `status: ready for Slack audit` label
-- [ ] add `status: needs Zoom Setup data` label
+- [ ] remove `status: needs Slack audit` label
 - [ ] check the box for Gather & document data from channels in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document, Slack)
 - [ ] hide this comment as RESOLVED, you are finished with this step
