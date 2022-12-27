@@ -30,11 +30,11 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] Zoom Account
      - [ ] What the Zoom Meeting Title Currently says
      - [ ] Meeting Weekday
-  - [ ] for meetings that match in the Zoom Setup Spreadsheet but not in the Zoom meeting audit spreadsheet
+  - [ ] for meetings that are in the Zoom Setup Spreadsheet but not in the Zoom meeting audit spreadsheet
      - [ ] Select NO for the Zoom Account column (F)
   - [ ] for meetings that are in the Zoom meeting audit spreadsheet but not in the Zoom Setup spreadsheet
      - [ ] add a new row for each missing meeting and fill in the following corresponding data from resource 2.0 into resource 3.0
-        - [ ] Zoom Sheet(this sheet)
+        - [ ] Zoom Sheet(this sheet) Select `NO`
         - [ ] Zoom Account
         - [ ] What the Zoom Meeting Title Currently says
         - [ ] Meeting Weekday
