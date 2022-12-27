@@ -18,7 +18,6 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] open the Org Level Audits folder
          - [ ] choose `Move here`
          - [ ] choose `Move`
-- [ ] remove `status: needs post audit recommendations document` label
 - [ ] check the box for Create Recommendations & Next Steps document in the Action items of this issue
 - [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
