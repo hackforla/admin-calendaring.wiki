@@ -22,7 +22,11 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access the appropriate project channel on Slack
 - [ ] paste the copied message
 - [ ] add/check Slack handle(s) and send
-- [ ] paste and save the sent message a comment
+- [ ] paste and save the sent message in a comment as follows:
+      ```
+      #### Slack Communication
+      ```[Replace SENT SLACK MESSAGE]```
+      ```
 - [ ] remove `status: needs recommendations` label
 - [ ] add `status: waiting on team feedback` label
 - [ ] move the issue to the 'Questions/Review' on the project board
