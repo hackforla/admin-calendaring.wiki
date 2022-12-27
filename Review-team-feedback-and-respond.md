@@ -10,8 +10,9 @@ Copy the following block of instructions into a new comment on your issue and fo
   - [ ] updated Zoom account(s)
   - [ ] opened VRMS ticket for updates (add link to ticket from [vrms issues](https://github.com/hackforla/VRMS/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature%3A+meeting+time+change+ticket%22))
 - [ ] if all information is accurate
-   - [ ] remove `status: waiting on team feedback` label
-   - [ ] remove `Recommendations` label
+   - [ ] remove 
+       - [ ] `status: waiting on team feedback` label
+       - [ ] `Recommendations` label
    - [ ] add `status: no further action needed` label
    - [ ] check the box for Review team feedback and respond in the Action items of this issue
    - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
