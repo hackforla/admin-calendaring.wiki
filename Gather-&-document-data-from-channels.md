@@ -52,6 +52,7 @@ Copy the following block of instructions into a new comment on your issue and fo
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
 - [ ] update the Last Updated date in the footer
 - [ ] check the box for Gather & document data from channels in the Action items of this issue
+- [ ] remove the `status: needs Slack audit` label
 - [ ] close the tabs you just opened (wiki, document, Slack)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
