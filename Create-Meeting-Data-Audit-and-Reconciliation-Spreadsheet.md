@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] choose Shared Drives
          - [ ] open project drive
          - [ ] open folder inside project or CoP drive (with same name as project or CoP drive)
-         - [ ] open the Org Level Audits folder
+         - [ ] open the `Org Level Audits` folder
          - [ ] choose `Move here`
          - [ ] choose `Move`
 - [ ] check the box for Create Meeting Data Audit and Reconciliation Spreadsheet in the Action items of this issue
