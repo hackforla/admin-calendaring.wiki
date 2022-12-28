@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Import project's data from Zoom Setup (schedule) sheet into Resource 3.0
 
 - [ ] open resource 1.0 in a new window
-- [ ] view side by side
+- [ ] view side by side with the issue window
 - [ ] create a filter for your project
    - [ ] go to the Schedule tab in the Zoom Setup (resource 1.0)
    - [ ] select the green down arrow next to Project Name in column A
