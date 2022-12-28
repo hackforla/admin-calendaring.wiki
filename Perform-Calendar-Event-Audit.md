@@ -4,7 +4,9 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Perform Calendar Event Audit
-- [ ] open the calendar for [hfla-email-all@hackforla.org](mailto:hfla-email-all@hackforla.org) in the account profile window
+- [ ] View the team's calendar
+  - [ ] if you are the pm on the project, open the project's email account and go to the calendar
+  - [ ] Else, if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
 - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars/Other calendars, and checking the box(es) (make sure no other boxes are checked)
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
