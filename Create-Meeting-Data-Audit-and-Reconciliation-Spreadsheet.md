@@ -17,6 +17,7 @@ Copy the following block of instructions into a new comment on your issue and fo
          - [ ] choose `Move here`
          - [ ] choose `Move`
 - [ ] check the box for Create Meeting Data Audit and Reconciliation Spreadsheet in the Action items of this issue
+- [ ] Remove`status: needs audit spreadsheet` label
 - [ ] close the tabs you just opened (wiki and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
