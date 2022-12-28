@@ -21,6 +21,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] check the No events box if there's no meeting data
    - [ ] add date to Date Last Audited column
 - [ ] check the box for Perform hackforla.org/VRMS Audit in the Action items of this issue
+- [ ] remove the `status: needs hackforla.org/VRMS audit` label
 - [ ] close the tabs you just opened (wiki, spreadsheet, website)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
