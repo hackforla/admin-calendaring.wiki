@@ -15,6 +15,7 @@ Copy the following block of instructions into a new comment on your issue and fo
      - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
 - [ ] add any notes in the Notes column
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
+- [ ] remove `status: needs calendar event audit` label
 - [ ] close the tabs you just opened (wiki, spreadsheet, calendar)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
