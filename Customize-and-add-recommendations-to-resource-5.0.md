@@ -4,12 +4,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Customize and add recommendations to resource 5.0
-
 - [ ] open resource 5.0
-- [ ] open resource 3.0 in a new window
 - [ ] view side by side
-- [ ] do a _find and replace_ for `[Replace PROJECT NAME]` and replace with the project's name
 - [ ] update Last Updated date in the footer
+- [ ] open resource 3.0 in a new window
 - [ ] review resource 3.0 for discrepancies
 - [ ] in resource 5.0, check the discrepancies **NOT** found 
 - [ ] compile the Slack message to be sent to team lead(s)
