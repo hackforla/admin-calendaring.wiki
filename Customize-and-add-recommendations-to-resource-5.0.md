@@ -5,7 +5,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 #### Customize and add recommendations to resource 5.0
 - [ ] open resource 5.0
-
 - [ ] update Last Updated date in the footer
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
