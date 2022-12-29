@@ -9,13 +9,13 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ] review resource 3.0 for discrepancies
-- [ ] in resource 5.0, check the discrepancies **NOT** found 
-- [ ] compile the Slack message to be sent to team lead(s)
-  - [ ] choose one of the sample messages to customize (create a new one if none fit)
-  - [ ] delete the sample messages that do not apply
-  - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
-  - [ ] add your findings and recommendations
-  - [ ] add links to resources 3.0 and 4.0 where required
+  - [ ] in resource 5.0, check the discrepancies **NOT** found 
+  - [ ] compile the Slack message to be sent to team lead(s)
+    - [ ] choose one of the sample messages to customize (create a new one if none fit)
+    - [ ] delete the sample messages that do not apply
+    - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
+    - [ ] add your findings and recommendations
+    - [ ] add links to resources 3.0 and 4.0 where required
 - [ ] copy the compiled Slack message
 - [ ] access the appropriate project channel on Slack
 - [ ] paste the copied message
