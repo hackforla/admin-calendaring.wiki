@@ -30,12 +30,12 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] Zoom Account
      - [ ] What the Zoom Meeting Title Currently says
      - [ ] Meeting Weekday
-  - [ ] for meetings that are in the Zoom Setup Spreadsheet but not in the Zoom meeting audit spreadsheet
+  - [ ] for meetings that are in `CAL: Zoom meeting audit` but not in the Audit tab
      - [ ] Select NO for the Zoom Account column (F)
-  - [ ] for meetings that are in the Zoom meeting audit spreadsheet but not in the Zoom Setup spreadsheet
+  - [ ] for meetings that are in the `CAL: Zoom meeting audit` but not in the Audit tab
      - [ ] add a new row for each missing meeting
         - [ ] select `NO` for Zoom Sheet(this sheet)
-        - [ ] fill in the following corresponding data from resource 2.0 into resource 3.0
+        - [ ] fill in the following corresponding data from `CAL: Zoom meeting audit` (resource 2.0) into the Audit tab
            - [ ] Zoom Account
            - [ ] What the Zoom Meeting Title Currently says
            - [ ] Meeting Weekday
@@ -43,7 +43,7 @@ Copy the following block of instructions into a new comment on your issue and fo
            - [ ] Meeting Time End (Pacific Time)
            - [ ] Meeting Recurs
            - [ ] Zoom Account
-           - [ ] Notes (Add the following text: Meeting in Zoom Meeting Audit but not in this spreadsheet)
+           - [ ] Notes (Add the following text: Meeting in CAL: Zoom meeting audit but not in this spreadsheet)
 - [ ] undo all filters
 - [ ] check the box for Reconcile the new sheet with the Zoom Meeting Audit in the Action items of this issue
 - [ ] remove the `status: needs Zoom reconciliation` label
