@@ -25,15 +25,15 @@ Copy the following block of instructions into a new comment on your issue and fo
      - [ ] under `Filter by values`, select `Clear`
      - [ ] select the same Zoom account you selected for `Zoom#` in `Zoom Accounts Audit` , so that a checkmark appears next to it
      - [ ] select `OK`
-  - [ ] for meetings that match in both resources, fill in the following corresponding data from `CAL: Zoom meeting audit` (resource 2.0) into resource 3.0
+  - [ ] for meetings that match in both tabs, fill in the following corresponding data in the `Overall Audit tab
      - [ ] Zoom Account
      - [ ] What the Zoom Meeting Title Currently says
      - [ ] Meeting Weekday
-  - [ ] for meetings that are in `CAL: Zoom meeting audit` but not in the Audit tab
+  - [ ] for meetings that are in `Overall Audit` but not in the 'Zoom Accounts Audit` tab
      - [ ] Select NO for the Zoom Account column (F)
-  - [ ] for meetings that are in the `CAL: Zoom meeting audit` but not in the Audit tab
+  - [ ] for meetings that are in the `Zoom Accounts Audit` but not in the `Overall Audit` tab
      - [ ] add a new row for each missing meeting
-        - [ ] select `NO` for Zoom Sheet(this sheet)
+        - [ ] select `NO` for Zoom Setup Sheet
         - [ ] fill in the following corresponding data from `CAL: Zoom meeting audit` (resource 2.0) into the Audit tab
            - [ ] Zoom Account
            - [ ] What the Zoom Meeting Title Currently says
@@ -43,7 +43,7 @@ Copy the following block of instructions into a new comment on your issue and fo
            - [ ] Meeting Recurs
            - [ ] Zoom Account
            - [ ] Notes (Add the following text: Meeting in CAL: Zoom meeting audit but not in this spreadsheet)
-- [ ] undo all filters
+- [ ] undo all filters ([How to remove a column filter](https://github.com/hackforla/admin/wiki/Sheets:-How-to-remove-a-column-filter))
 - [ ] check the box for Reconcile the new sheet with the Zoom Meeting Audit in the Action items of this issue
 - [ ] remove the `status: needs Zoom reconciliation` label
 - [ ] close the tabs you just opened (wiki, spreadsheets)
