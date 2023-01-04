@@ -23,7 +23,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] select `Insert`
    - [ ] then select `Open spreadsheet` in the pop up message
 - [ ] remove irrelevant (other projects') data
-   - [ ] rename the `Copy of Schedule` sheet to Audit
+   - [ ] rename the `Copy of Schedule` sheet to `Overall Audit`
    - [ ] select the green funnel next to Project name in column A
    - [ ] under `Filter by values`, select `Select All`
    - [ ] unselect your project name so that the tick next to it disappears
