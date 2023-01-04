@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 
    - [ ] add link to the Slack Audit document on the Details sheet, B5
 - [ ] rename file by replacing `[PROJECT NAME]` with the name of the project or CoP you are performing the audit for
-- [ ] do a _find and replace_ for `[Replace PROJECT NAME]` and replace with the project's or CoP's name 
+- [ ] select `ctrl+H` and replace `[Replace PROJECT NAME]` with the project's or CoP's name 
 - [ ] replace `[Replace PROJECT INITIALS]` with project's or CoP's initials
 - [ ] move file to the Org Level Audits folder in the project's or CoP's drive
    - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
