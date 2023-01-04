@@ -1,9 +1,9 @@
-# Customize and add recommendations to resource 5.0
+# Add recommendations
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Customize and add recommendations to resource 5.0
+#### Add recommendations
 - [ ] open resource 5.0
 - [ ] update Last Updated date in the footer
 - [ ] open resource 3.0 in a new window
