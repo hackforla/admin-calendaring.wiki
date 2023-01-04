@@ -8,14 +8,14 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 1.0 in a new window
 - [ ] view side by side with the issue window
 - [ ] create a filter for your project
-   - [ ] go to the Schedule tab in the Zoom Setup (resource 1.0)
-   - [ ] select the green down arrow next to Project Name in column A
+   - [ ] go to the `Schedule` tab in the Zoom Setup (resource 1.0)
+   - [ ] select the green down arrow next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Clear`
    - [ ] search for your project name in the search bar
-   - [ ] select your project name so that  a tick appears next to it
+   - [ ] select your project name so that a checkmark appears next to it
    - [ ] select `OK`
 - [ ] copy sheet into resource 3.0
-   - [ ] right click on the Schedule sheet tab at the bottom
+   - [ ] right click on the `Schedule` sheet tab at the bottom
    - [ ] select `Copy to`
    - [ ] then select `Existing spreadsheet`
    - [ ] in the window that opens up, type the name of resource 3.0 and press enter
@@ -24,18 +24,18 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] then select `Open spreadsheet` in the pop up message
 - [ ] remove irrelevant (other projects') data
    - [ ] rename the `Copy of Schedule` sheet to `Overall Audit`
-   - [ ] select the green funnel next to Project name in column A
+   - [ ] select the green funnel next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Select All`
-   - [ ] unselect your project name so that the tick next to it disappears
+   - [ ] unselect your project name so that the checkmark next to it disappears
    - [ ] select `OK`
    - [ ] select the data starting from A2 all the way to the end
    - [ ] right click and select `Delete selected rows`
-   - [ ] select the green funnel next to Project name in column A
+   - [ ] select the green funnel next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Select All`
    - [ ] select `OK`
  - [ ] undo the filter in Zoom Setup (resource 1.0)
-    - [ ] select `OK` in the `Sheet Copied Successfully` pop up message
-    - [ ] select the green funnel next to Project name in column A
+    - [ ] select `OK` in the `Sheet copied successfully` pop up message
+    - [ ] select the green funnel next to `Project Name` in column A
     - [ ] under `Filter by values`, select `Select All`
     - [ ] select `OK`
 - [ ] remove
