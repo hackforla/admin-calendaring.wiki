@@ -19,7 +19,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Gather & document data from channels](https://github.com/hackforla/admin-calendaring/wiki/Gather-&-document-data-from-channels)
 
 #### Reconciliation
-- [Import project's data from Zoom Setup (schedule) sheet into Resource 3.0](https://github.com/hackforla/admin-calendaring/wiki/Import-project's-data-from-Zoom-Setup-(schedule)-sheet-into-Resource-3.0)
+- [Import project's data from Zoom Setup spreadsheet](https://github.com/hackforla/admin-calendaring/wiki/Import-project's-data-from-Zoom-Setup-spreadsheet)
 - [Reconcile the new sheet with the Zoom Meeting Audit](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-new-sheet-with-the-Zoom-Meeting-Audit)
 - [Reconcile the new sheet with the Calendar Event Audit Tab](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-new-sheet-with-the-Calendar-Event-Audit-Tab)
 - [Reconcile the new sheet with the Slack Audit](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-new-sheet-with-the-Slack-Audit)
