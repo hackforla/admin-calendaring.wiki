@@ -26,7 +26,7 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] click on the pin icon in the top left of the channel window (no pin icon = no pins)
       - [ ] copy the messages
       - [ ] paste under the Pins for that channel
-  - [ ] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)
+  - [ ] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)(3 dots = there are more)
      - [ ] write the name of the bookmark as it appears and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
      - [ ] right click on the bookmark, copy link and link it to the resource name you just wrote
   - [ ] Topic
