@@ -14,7 +14,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] search for your project name in the search bar
    - [ ] select your project name so that a checkmark appears next to it
    - [ ] select `OK`
-- [ ] copy sheet into resource 3.0
+- [ ] copy sheet into resource 2.0
    - [ ] right click on the `Schedule` sheet tab at the bottom
    - [ ] select `Copy to`
    - [ ] then select `Existing spreadsheet`
