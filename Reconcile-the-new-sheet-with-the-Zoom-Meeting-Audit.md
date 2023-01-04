@@ -4,27 +4,26 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Reconcile the new sheet with the Zoom Meeting Audit
-- [ ] open resource 2.0 in a new tab
-- [ ] open resource 3.0 in a new window
-- [ ] view side by side
-- [ ] create a filter for your project in resource 2.0
-    - [ ] go to the All Zooms tab in `CAL: Zoom meeting audit` (resource 2.0)
-    - [ ] select the green down arrow next to Team in column E
+- [ ] open resource 2.0 in a new tab and access the `Zoom Accounts Audit` tab
+- [ ] open resource 2.0 again in another window and access the `Overall Audit` tab
+- [ ] create a filter for `Team`
+    - [ ] go to the `Zoom Accounts Audit` tab
+    - [ ] select the green down arrow next to `Team` in column E
     - [ ] under `Filter by values`, select `Clear`
     - [ ] search for your project name name in the search bar
-    - [ ] select your project name so that a tick appears next to it
+    - [ ] select your project name so that a checkmark appears next to it
     - [ ] select `OK`
 - [ ] repeat for each Zoom Account
-   - [ ] create a filter for Zoom# in `CAL: Zoom meeting audit` (resource 2.0)
-      - [ ] in the All Zooms tab, select the green down arrow next to Zoom# in column A
+   - [ ] create a filter for `Zoom#`
+      - [ ] in the `Zoom Accounts Audit` tab, select the green down arrow next to `Zoom#` in column A
       - [ ] under `Filter by values`, select `Clear`
-      - [ ] select the Zoom account you want to work on first, so that a tick appears next to it
+      - [ ] select the Zoom account you want to work on first, so that a checkmark appears next to it
       - [ ] select `OK`
-  - [ ] create a filter for Zoom Account in resource 3.0
-     - [ ] go to the Audit tab in resource 3.0
-     - [ ] select the green down arrow next to Zoom Account in column R
+  - [ ] create a filter for `Zoom Account`
+     - [ ] go to the `Overall Audit` tab
+     - [ ] select the green down arrow next to `Zoom Account` in column T
      - [ ] under `Filter by values`, select `Clear`
-     - [ ] select the same Zoom account you selected in `CAL: Zoom meeting audit` (resource 2.0) , so that a tick appears next to it
+     - [ ] select the same Zoom account you selected for `Zoom#` in `Zoom Accounts Audit` , so that a checkmark appears next to it
      - [ ] select `OK`
   - [ ] for meetings that match in both resources, fill in the following corresponding data from `CAL: Zoom meeting audit` (resource 2.0) into resource 3.0
      - [ ] Zoom Account
