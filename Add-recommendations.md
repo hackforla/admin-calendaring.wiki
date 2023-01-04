@@ -4,9 +4,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Add recommendations
-- [ ] open resource 5.0
+- [ ] open resource 4.0
 - [ ] update Last Updated date in the footer
-- [ ] open resource 3.0 in a new window
+- [ ] open resource 2.0 in a new window
+   - [ ] hide columns A, B and V
 - [ ] view side by side
 - [ ] review resource 3.0 for discrepancies
   - [ ] in resource 5.0, check the discrepancies **NOT** found 
