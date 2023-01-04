@@ -10,17 +10,17 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] add the newly created document's link to resource 5.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the name of the project or CoP you are performing the audit for
 - [ ] select `ctrl+H` and replace `[Replace PROJECT NAME]` with the project's or CoP's name 
-- [ ] move file to the Org Level Audits folder in the project's or CoP's drive
+- [ ] move file to the `Org Level Audits` folder in the project's or CoP's drive
    - [ ] choose `move icon` or `file menu item, Move` in the document
    - [ ] use back arrow (top left)
-   - [ ] choose Shared Drives
+   - [ ] choose `Shared Drives`
    - [ ] open project drive
    - [ ] open folder inside project or CoP drive (with same name as project of CoP drive)
    - [ ] open the `Org Level Audits` folder
    - [ ] choose `Move here`
    - [ ] choose `Move`
 - [ ] check the box for Create Recommendations & Next Steps document in the Action items of this issue
-- [ ] remove the `status: needs post audit recommendations document' label
+- [ ] remove `status: needs post audit recommendations document' label
 - [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
