@@ -9,7 +9,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] Select `USE TEMPLATE` button
    - [ ] add the newly created document's link to resource 5.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the name of the project or CoP you are performing the audit for
-- [ ] select `ctrl+H` and replace `[Replace PROJECT NAME]` with the project's or CoP's name 
+- [ ] select `ctrl+H` (Google's Find & Replace feature) and replace `[Replace PROJECT NAME]` with the project's or CoP's name 
 - [ ] move file to the `Org Level Audits` folder in the project's or CoP's drive
    - [ ] choose `move icon` or `file menu item, Move` in the document
    - [ ] use back arrow (top left)
