@@ -1,9 +1,9 @@
-# Import project's data from Zoom Setup (schedule) sheet into Resource 3.0
+# Import project's data from Zoom Setup spreadsheet
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Import project's data from Zoom Setup (schedule) sheet into Resource 3.0
+#### Import project's data from Zoom Setup spreadsheet
 
 - [ ] open resource 1.0 in a new window
 - [ ] view side by side with the issue window
