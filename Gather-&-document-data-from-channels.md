@@ -14,6 +14,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] go to resource 4.0, page 2
    - [ ] if more than one channel, copy and paste the block of headings to a new page for each channel by copying from the top of page 2 to the end of the document, and then pasting on the empty page (page 3, page 4, etc.)
    - [ ] replace `[channelname]` for each block with the channel name you found on Slack
+   - [ ] refresh the Table of Contents (TOC) on the first page and double check to make sure all the Slack channel names were added
 - [ ] collect the following data for one channel then repeat for the next channel(s) (write **none** if there's no data)
    -  if you are not a member of the channel, you can join temporarily to collect the data and then leave
    - [ ] Reminders
