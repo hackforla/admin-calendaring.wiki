@@ -41,7 +41,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] remove
    - [ ] `status: needs Zoom Setup data` label
    - [ ] `admin prep` label
-- [ ] add `reconciliation` label
+- [ ] add `audit` label
 - [ ] check the box for Import project's data from Zoom Setup (schedule) sheet into Resource 3.0 in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
