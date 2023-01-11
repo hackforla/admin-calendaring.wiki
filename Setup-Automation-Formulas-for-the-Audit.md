@@ -30,7 +30,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
 #### Setup the hackforla.org-VRMS Sheet
 - [ ] next, access the `hackforla.org-VRMS` sheet and do the following:
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-   - [ ] there are 2 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
+   - [ ] there are 2 `query` functions on this sheet (cell C2 and J2), do the following for each:
       - [ ] replace `[Replace URL]` with the URL you just copied
       - [ ] add an `=` sign before both the function
       - [ ] click anywhere outside the cell to save the updates
@@ -49,13 +49,18 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
    - [ ] select `OK`
 - [ ] pull data from Zoom Setup Spreadsheet
-   - [ ] in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet` add an `=` sign before the `query` function
+   - [ ] add an `=` sign before the `query` function in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet`
+   - [ ] click anywhere outside the cell to save the updates
 - [ ] adjust meeting names to match
    - [ ] in the main section, adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) under the `Data Pulled from Zoom Setup Spreadsheet` section
-
-
-
-
-
-
+   - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
+   - [ ] 
+- [ ] there are 2 more `query` functions on this sheet (cell B1 and I1), do the following for each:
+      - [ ] replace `[Replace URL]` with the URL you just copied
+      - [ ] add an `=` sign before both the function
+      - [ ] click anywhere outside the cell to save the updates
+      - [ ] check that the values for column I changed to `YES`
+- [ ] adjust the number of rows in each section as needed once populated with the data
+#### Setup the Slack Audit sheet
+- [ ] 
 ````
