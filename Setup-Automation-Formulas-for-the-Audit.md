@@ -38,7 +38,21 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
       - [ ] adjust the number of rows in each section as needed once populated with the data
       **Note:** the formula in column K is already setup
 #### Setup the Zoom Accounts Audit Sheet
-- [ ] 
+- [ ] remove irrelevant (other projects') data
+   - [ ] select the green funnel next to `Team` in column G
+   - [ ] under `Filter by values`, select `Select All`
+   - [ ] unselect your project name so that the checkmark next to it disappears
+   - [ ] select `OK`
+   - [ ] select the data starting from A2 till column H and the last row above row 53 (till the green border of the filter)
+   - [ ] right click and select `Delete selected rows`
+   - [ ] select the green funnel next to `Team` in column G
+   - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
+   - [ ] select `OK`
+- [ ] pull data from Zoom Setup Spreadsheet
+   - [ ] in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet` add an `=` sign before the `query` function
+- [ ] adjust meeting names to match
+   - [ ] in the main section, adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) under the `Data Pulled from Zoom Setup Spreadsheet` section
+
 
 
 
