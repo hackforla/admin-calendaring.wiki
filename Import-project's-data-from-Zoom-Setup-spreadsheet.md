@@ -24,6 +24,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] then select `Open spreadsheet` in the pop up message
 - [ ] remove irrelevant (other projects') data
    - [ ] rename the `Copy of Schedule` sheet to `Overall Audit`
+   - [ ] drag it to 2nd position (next to the `Details` tab)
    - [ ] select the green funnel next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Select All`
    - [ ] unselect your project name so that the checkmark next to it disappears
