@@ -18,6 +18,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] insert 3 more columns at the end (do not name them)
 **NOTE:** there will be more formulas to add once all the other sheets have been setup
 #### Setup the Calendar Event Audit Sheet
+**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
 - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
 - [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
    - [ ] replace `[Replace URL]` with the URL you just copied
@@ -28,6 +29,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
 - [ ] copy the formula down till all the cells with data are covered
 - [ ] adjust the number of rows in each section as needed once populated with the data
 #### Setup the hackforla.org-VRMS Sheet
+**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
 - [ ] next, access the `hackforla.org-VRMS` sheet and do the following:
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
    - [ ] there are 2 `query` functions on this sheet (cell C2 and J2), do the following for each:
