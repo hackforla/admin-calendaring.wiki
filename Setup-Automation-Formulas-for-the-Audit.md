@@ -51,6 +51,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] select the green funnel next to `Team` in column G
    - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
    - [ ] select `OK`
+   - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 - [ ] pull data from Zoom Setup Spreadsheet
    - [ ] for the `query` function in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet`, do the following:
       - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
