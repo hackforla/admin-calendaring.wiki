@@ -73,5 +73,6 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] replace `[Replace URL]` with the URL you just copied
    - [ ] add an `=` sign before both the function
    - [ ] press `Enter` at the end of the formula to save
-- [ ] adjust the number of rows as needed once populated with the data
+**NOTE:** We are working with a hypothetical number of channels for now that will be updated to reflect the actual number during the Slack audit process
+- [ ] adjust the number of rows in each channel to match the number of meetings
 ````
