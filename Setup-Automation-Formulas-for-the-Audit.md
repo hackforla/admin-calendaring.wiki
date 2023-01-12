@@ -18,15 +18,15 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] insert 3 more columns at the end (do not name them)
 **NOTE:** there will be more formulas to add once all the other sheets have been setup
 #### Setup the Calendar Event Audit Sheet
-   - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-   - [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
-      - [ ] replace `[Replace URL]` with the URL you just copied
-      - [ ] add an `=` sign before both the function
-      - [ ] press `Enter` at the end of the formula to save
-      - [ ] check that the values for column R changed to `YES`
-      - [ ] adjust the number of rows in each section as needed once populated with the data
-   - [ ] in cell S2, add an `=` sign before both the function then click anywhere outside the cell to save the update
-   - [ ] copy the formula down till all the cells with data are covered
+- [ ] copy the sheet URL starting from `https` till the `/` before `edit`
+- [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
+   - [ ] replace `[Replace URL]` with the URL you just copied
+   - [ ] add an `=` sign before both the function
+   - [ ] press `Enter` at the end of the formula to save
+   - [ ] check that the values for column R changed to `YES`
+- [ ] in cell S2, add an `=` sign the function then press `Enter` at the end of the formula to save
+- [ ] copy the formula down till all the cells with data are covered
+- [ ] adjust the number of rows in each section as needed once populated with the data
 #### Setup the hackforla.org-VRMS Sheet
 - [ ] next, access the `hackforla.org-VRMS` sheet and do the following:
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
