@@ -4,14 +4,14 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 #### Gather and document data from channels
-- [ ] open resource 4.0
+- [ ] open resource 3.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 - [ ] in Hack for LA's Slack workspace, search for the project or CoP channels in the search bar 
    - use full name or initials
    - there may be multiple channels, e.g. access-the-data, access-the-data-lead, so scroll down in the search results to make sure you get all the channels
 - [ ] count the number of channels 
-- [ ] go to resource 4.0, page 2
+- [ ] go to resource 3.0, page 2
    - [ ] if more than one channel, copy and paste the block of headings to a new page for each channel by copying from the top of page 2 to the end of the document, and then pasting on the empty page (page 3, page 4, etc.)
    - [ ] replace `[channelname]` for each block with the channel name you found on Slack
    - [ ] refresh the Table of Contents (TOC) on the first page and double check to make sure all the Slack channel names were added
