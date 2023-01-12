@@ -11,18 +11,17 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] change the header name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
    - [ ] hide columns D, N, O, V and U
    - [ ] insert a column at the end and name the header `Auto Notes`
-   - [ ] insert 3 more columns at the end (do not name them)
    - [ ] in the column named `Auto Notes`, copy and paste the following formula
 ```
 IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
-
 ```
+  - [ ] insert 3 more columns at the end (do not name them)
 #### Setup the Calendar Event Audit Sheet
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
    - [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
       - [ ] replace `[Replace URL]` with the URL you just copied
       - [ ] add an `=` sign before both the function
-      - [ ] click anywhere outside the cell to save the updates
+      - [ ] press `Enter` at the end of the formula to save
       - [ ] check that the values for column R changed to `YES`
       - [ ] adjust the number of rows in each section as needed once populated with the data
    - [ ] in cell S2, add an `=` sign before both the function then click anywhere outside the cell to save the update
@@ -32,8 +31,8 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
    - [ ] there are 2 `query` functions on this sheet (cell C2 and J2), do the following for each:
       - [ ] replace `[Replace URL]` with the URL you just copied
-      - [ ] add an `=` sign before both the function
-      - [ ] click anywhere outside the cell to save the updates
+      - [ ] add an `=` sign befor the function
+      - [ ] press `Enter` at the end of the formula to save
       - [ ] check that the values for column J changed to `YES`
       - [ ] adjust the number of rows in each section as needed once populated with the data
       **Note:** the formula in column K is already setup
@@ -49,18 +48,25 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
    - [ ] select `OK`
 - [ ] pull data from Zoom Setup Spreadsheet
-   - [ ] add an `=` sign before the `query` function in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet`
-   - [ ] click anywhere outside the cell to save the updates
+   - [ ] for the `query` function in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet`, do the following:
+      - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
+      - [ ] replace `[Replace URL]` with the URL you just copied
+      - [ ] add an `=` sign before the `query` function
+      - [ ] press `Enter` at the end of the formula to save
 - [ ] adjust meeting names to match
    - [ ] in the main section, adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) under the `Data Pulled from Zoom Setup Spreadsheet` section
    - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
-   - [ ] 
 - [ ] there are 2 more `query` functions on this sheet (cell B1 and I1), do the following for each:
       - [ ] replace `[Replace URL]` with the URL you just copied
       - [ ] add an `=` sign before both the function
-      - [ ] click anywhere outside the cell to save the updates
+      - [ ] press `Enter` at the end of the formula to save
       - [ ] check that the values for column I changed to `YES`
 - [ ] adjust the number of rows in each section as needed once populated with the data
 #### Setup the Slack Audit sheet
-- [ ] 
+- [ ] there is 1 `query` function on this sheet (cell B2), do the following:
+      - [ ] replace `[Replace URL]` with the URL you just copied
+      - [ ] add an `=` sign before both the function
+      - [ ] press `Enter` at the end of the formula to save
+      - [ ] check that the values for column I changed to `YES`
+- [ ] adjust the number of rows for each `[Replace channelname]` as needed once populated with the data
 ````
