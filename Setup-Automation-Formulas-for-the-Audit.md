@@ -75,8 +75,11 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] press `Enter` at the end of the formula to save
 **NOTE:** We are working with a hypothetical number of channels for now that will be updated to reflect the actual number during the Slack audit process
 - [ ] adjust the number of rows in each channel to match the number of meetings
+#### Add Remaining Formulas to Overall Audit Sheet
+- [ ] access the `Overall Audit` tab
+- [ ] in column
+
 - [ ] check the box for Setup Automation Formulas for the Audit in the Action items of this issue
-- [ ] IF you are NOT continuing to the next step in Admin Prep, close the tabs you just opened (wiki, spreadsheet)
+- [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ````
-#### Add Remaining Formulas to Overall Audit Sheet
