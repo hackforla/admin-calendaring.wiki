@@ -40,6 +40,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
       - [ ] adjust the number of rows in each section as needed once populated with the data
       **NOTE:** the formula in column K is already setup
 #### Setup the Zoom Accounts Audit Sheet
+**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
 - [ ] remove irrelevant (other projects') data
    - [ ] select the green funnel next to `Team` in column G
    - [ ] under `Filter by values`, select `Select All`
