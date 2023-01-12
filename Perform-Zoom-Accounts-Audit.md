@@ -1,4 +1,4 @@
-# Perform Zoom Accounts Audit - WIP
+# Perform Zoom Accounts Audit
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
@@ -16,12 +16,8 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] select `NO` for column I (In Zoom Setup Spreadsheet)
 - [ ] in the 3rd section, record information about meetings that are in the Zoom Setup Spreadsheet but not in the 1st section
    - [ ] select `NO` in for column I for any such meeting
-- [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
-- [ ] remove `status: needs calendar event audit` label
-- [ ] close the tabs you just opened (wiki, spreadsheet, calendar)
+- [ ] check the box for Perform Calendar Event Zoom Accounts Audit in the Action items of this issue
+- [ ] remove `status: needs zoom accounts audit` label
+- [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
-
-
-
-
 ```
