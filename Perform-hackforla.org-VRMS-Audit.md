@@ -5,8 +5,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 #### Perform hackforla.org/VRMS Audit
 - [ ] open resource 2.0
-- [ ] access the `hackforla.org/VRMS` tab
-
 - [ ] project specific steps
    - [ ] access https://www.hackforla.org/projects
    - [ ] locate your project card and access the project's page
@@ -14,6 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] on the `Details` sheet in resource 2.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
 - [ ] add meeting data
    - [ ] access the project's page
+   - [ ] access the `hackforla.org/VRMS` tab
    - [ ] in the 2nd section, 
       - [ ] add data for the meetings in column C that are mentioned on the project's page
    - [ ] in the 3rd section, 
@@ -25,6 +24,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] add meeting data
    - [ ] open the URL https://www.hackforla.org/communities-of-practice
    - [ ] find the CoP
+   - [ ] access the `hackforla.org/VRMS` tab
    - [ ] in the 2nd section, 
       - [ ] add data for the meetings in column C that are mentioned on the CoP page
    - [ ] in the 3rd section, 
