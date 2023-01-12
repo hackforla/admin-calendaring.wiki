@@ -13,6 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] add meeting data
    - [ ] access the project's page
    - [ ] access the `hackforla.org/VRMS` tab
+   - [ ] view side by side
    - [ ] in the 2nd section, 
       - [ ] add data for the meetings in column C that are mentioned on the project's page
    - [ ] in the 3rd section, 
@@ -25,6 +26,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] open the URL https://www.hackforla.org/communities-of-practice
    - [ ] find the CoP
    - [ ] access the `hackforla.org/VRMS` tab
+   - [ ] view side by side
    - [ ] in the 2nd section, 
       - [ ] add data for the meetings in column C that are mentioned on the CoP page
    - [ ] in the 3rd section, 
