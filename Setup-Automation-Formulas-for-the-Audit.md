@@ -16,6 +16,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
 ```
   - [ ] insert 3 more columns at the end (do not name them)
+**NOTE:** there will be more formulas to add once all the other sheets have been setup
 #### Setup the Calendar Event Audit Sheet
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
    - [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
