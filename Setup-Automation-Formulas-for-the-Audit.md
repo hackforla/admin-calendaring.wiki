@@ -34,7 +34,7 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
    - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
    - [ ] there are 2 `query` functions on this sheet (cell C2 and J2), do the following for each:
       - [ ] replace `[Replace URL]` with the URL you just copied
-      - [ ] add an `=` sign befor the function
+      - [ ] add an `=` sign before the function
       - [ ] press `Enter` at the end of the formula to save
       - [ ] check that the values for column J changed to `YES`
       - [ ] adjust the number of rows in each section as needed once populated with the data
@@ -77,8 +77,50 @@ IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts
 - [ ] adjust the number of rows in each channel to match the number of meetings
 #### Add Remaining Formulas to Overall Audit Sheet
 - [ ] access the `Overall Audit` tab
-- [ ] in column
-
+- [ ] in column F,
+   - [ ] add an `=` sign
+   - [ ] access the `Zoom Accounts Audit` tab
+   - [ ] select the first cell in column I under the `Data Pulled from Zoom Setup Spreadsheet` section
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column G,
+   - [ ] add an `=` sign
+   - [ ] access the `Zoom Accounts Audit` tab
+   - [ ] select cell A2
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column H,
+   - [ ] add an `=` sign
+   - [ ] access the `Calendar Events Audit` tab
+   - [ ] select the first cell in column J under the `Data Pulled from Zoom Setup Spreadsheet` section
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column I,
+   - [ ] add an `=` sign
+   - [ ] access the `Calendar Events Audit` tab
+   - [ ] select cell B2
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column J,
+   - [ ] add an `=` sign
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column K,
+   - [ ] add an `=` sign
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column L,
+   - [ ] add an `=` sign
+   - [ ] access the `hackforla.org-VRMS` tab
+   - [ ] select cell D3
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+- [ ] in column M,
+   - [ ] add an `=` sign
+   - [ ] access the `hackforla.org-VRMS` tab
+   - [ ] select cell E3
+   - [ ] press `Enter` to save
+   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 - [ ] check the box for Setup Automation Formulas for the Audit in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
