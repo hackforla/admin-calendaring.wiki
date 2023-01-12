@@ -10,8 +10,9 @@ Copy the following block of instructions into a new comment on your issue and fo
     - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
 - [ ] open resource 2.0 in a new window
 - [ ] view side by side
+- [ ] access the `Calendar Event Audit` tab
 **NOTE:** There are 3 sections in this sheet indicated by the colored rows.
-- [ ] in the main section of the Calendar Event Audit tab in resource 2.0, gather and record the data for each unique event on the project's calendar
+- [ ] in the main section of the `Calendar Event Audit` tab in resource 2.0, gather and record the data for each unique event on the project's calendar
 **NOTE:** For Zoom Account: 
      - if the Zoom account is not mentioned, select `Unknown`
      - if you know that it is a team member's personal account, select `Personal`
