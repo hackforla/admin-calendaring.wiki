@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Create Meeting Data Audit and Reconciliation Spreadsheet
 - [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1IymG0C60rK0Fnv1z6Qosmfo01xET7vceOfQV5I7V-EM/template/preview)
 - [ ] select `USE TEMPLATE` button
-- [ ] add the newly created document's link to resource 3.0
+- [ ] add the newly created document's link to resource 2.0
 - [ ] rename file by replacing `[PROJECT NAME]` with the project or CoP name you are performing the audit for
 - [ ] move file to the `Org Level Audits` folder in the project's or CoP's drive
    - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
