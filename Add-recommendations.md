@@ -7,7 +7,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 4.0
 - [ ] update Last Updated date in the footer
 - [ ] open resource 2.0 in a new window
-   - [ ] hide columns A, B and V
 - [ ] view side by side
 - [ ] review resource 2.0 for discrepancies
   - [ ] in resource 4.0, check the discrepancies **NOT** found 
