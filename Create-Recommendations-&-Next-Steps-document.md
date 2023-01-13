@@ -20,7 +20,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] choose `Move here`
    - [ ] choose `Move`
 - [ ] check the box for Create Recommendations & Next Steps document in the Action items of this issue
-- [ ] remove `status: needs post audit recommendations document' label
+- [ ] remove `status: needs post audit recommendations document` label
 - [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
