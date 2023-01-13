@@ -19,7 +19,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] unassign yourself
    - [ ] close this issue
 - [ ] if there are still discrepancies
-   - [ ] open resource 5.0
+   - [ ] open resource 4.0
    - [ ] compile a message
    - [ ] copy the message and reach out via Slack again
    - [ ] paste the message in this comment
