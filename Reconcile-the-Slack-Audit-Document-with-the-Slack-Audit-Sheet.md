@@ -14,7 +14,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] if there is only 1 Slack channel mentioned in resource 3.0, delete the rest of the rows in the 1st section and proceed to the `Perform Reconciliation` step below
 - [ ] otherwise, repeat for each channel mentioned in resource 3.0
    - [ ] copy the block of prefilled meeting data in columns B,C and D
-   - [ ] paste it the corresponding rows for each channel, repeating the channel name in column A for each meeting
+   - [ ] paste it in the corresponding rows for each channel, repeating the channel name in column A for each meeting
    - [ ] select `ctrl+H` (Google's Find & Replace feature) and replace `[Replace channlename1]` with the 1st channel name in resource 3.0 and so on for channelname2, channelname3
 #### Perform Reconciliation
 - [ ] repeat for each channel
