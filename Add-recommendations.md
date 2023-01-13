@@ -9,8 +9,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 2.0 in a new window
    - [ ] hide columns A, B and V
 - [ ] view side by side
-- [ ] review resource 3.0 for discrepancies
-  - [ ] in resource 5.0, check the discrepancies **NOT** found 
+- [ ] review resource 2.0 for discrepancies
+  - [ ] in resource 4.0, check the discrepancies **NOT** found 
   - [ ] compile the Slack message to be sent to team lead(s)
     - [ ] choose one of the sample messages to customize (create a new one if none fit)
     - [ ] delete the sample messages that do not apply
