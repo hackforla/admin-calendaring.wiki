@@ -9,9 +9,9 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 - [ ]
-- [ ] remove `Draft` from the file name
+- [ ] remove `Draft` from the file name in resource 2.0
 - [ ] check the box for Reconcile the new sheet with the Slack Audit in the Action items of this issue
-- [ ] remove 
+- [ ] remove
    - [ ] the `status: needs Slack reconciliation` label
    - [ ] the `reconciliation` label
 - [ ] add the `recommendations` label
