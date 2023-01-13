@@ -6,8 +6,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Create Slack Audit document
 - [ ] go to [Template for Slack Audit](https://docs.google.com/document/d/1ZxnTM4BwvJYsG5FatQol1tozPqK0G8JquljBZCPA0cI/template/preview)
 - [ ] select `USE TEMPLATE` button
-- [ ] add the newly created document's link to resource 4.0
-- [ ] open resource 3.0 
+- [ ] add the newly created document's link to resource 3.0
+- [ ] open resource 2.0 
    - [ ] add link to the Slack Audit document on the Details sheet, B5
 - [ ] rename file by replacing `[PROJECT NAME]` with the name of the project or CoP you are performing the audit for
 - [ ] select `ctrl+H` (Google's Find & Replace feature) and replace `[Replace PROJECT NAME]` with the project's or CoP's name 
