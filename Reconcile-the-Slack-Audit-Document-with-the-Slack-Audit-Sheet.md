@@ -9,6 +9,14 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] access the `Slack Audit` tab
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
+#### Customize the `Slack Audit` tab
+**NOTE:** There are 2 sections in this sheet indicated by the colored rows
+- [ ] if there is only 1 Slack channel mentioned in resource 3.0, delete the rest of the rows in the 1st section and proceed to the `Perform Reconciliation` step below
+- [ ] otherwise, repeat for each channel mentioned in resource 3.0
+   - [ ] copy the block of prefilled meeting data in columns B,C and D
+   - [ ] paste it the corresponding rows for each channel, repeating the channel name in column A for each meeting
+   - [ ] select `ctrl+H` (Google's Find & Replace feature) and replace `[Replace channlename1]` with the 1st channel name in resource 3.0 and so on for channelname2, channelname3
+#### Perform Reconciliation
 - [ ] repeat for each channel
    - [ ] repeat for each meeting in channel
       - [ ] search for any kind of reference to the meeting in resource 3.0
@@ -18,6 +26,7 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] under the section titled `Add meetings that don't match the Zoom Spreadsheet data below` in the `Slack Audit` tab
          - [ ] add the channel name
          - [ ] leave columns B,C and D blank and add available data about the meeting (columns E to X)
+#### Close out this task
 - [ ] remove `Draft` from the file name in resource 2.0
 - [ ] check the box for Reconcile the new sheet with the Slack Audit in the Action items of this issue
 - [ ] remove
