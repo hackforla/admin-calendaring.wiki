@@ -53,7 +53,7 @@ Copy the following block of instructions into a new comment on your issue and fo
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
 - [ ] update the Last Updated date in the footer
 - [ ] remove `Draft` from the file name
-- [ ] check the box for Gather & document data from channels in the Action items of this issue
+- [ ] check the box for Gather & document data from Slack channels in the Action items of this issue
 - [ ] remove the `status: needs Slack data` label
 - [ ] reminder: if you are not the PM on the project leave all the Slack channels you joined after the audit is complete ([Slack: Leave a channel](https://github.com/hackforla/admin/wiki/Slack:-Leave-a-channel))
 - [ ] close the tabs you just opened (wiki, document, Slack)
