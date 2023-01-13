@@ -16,7 +16,8 @@ Copy the following block of instructions into a new comment on your issue and fo
     - [ ] delete the sample messages that do not apply
     - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
     - [ ] add your findings and recommendations
-    - [ ] add links to resources 3.0 and 4.0 where required
+    - [ ] add links to resources 2.0 and 3.0 where required
+- [ ] remove `Draft` from file name
 - [ ] copy the compiled Slack message
 - [ ] access the appropriate project channel on Slack
 - [ ] paste the copied message
