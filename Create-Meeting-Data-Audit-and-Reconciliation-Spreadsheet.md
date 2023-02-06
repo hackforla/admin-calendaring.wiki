@@ -2,7 +2,7 @@
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 ```
-### Create Meeting Data Audit and Reconciliation Spreadsheet
+## Create Meeting Data Audit and Reconciliation Spreadsheet
 - [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1IymG0C60rK0Fnv1z6Qosmfo01xET7vceOfQV5I7V-EM/template/preview)
 - [ ] select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 2.0
