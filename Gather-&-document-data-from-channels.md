@@ -3,7 +3,7 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Gather and document data from channels
+## Gather and document data from channels
 - [ ] open resource 3.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
