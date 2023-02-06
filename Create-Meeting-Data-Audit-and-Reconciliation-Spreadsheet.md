@@ -2,21 +2,21 @@
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 ```
-#### Create Meeting Data Audit and Reconciliation Spreadsheet
+### Create Meeting Data Audit and Reconciliation Spreadsheet
 - [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1IymG0C60rK0Fnv1z6Qosmfo01xET7vceOfQV5I7V-EM/template/preview)
 - [ ] select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 2.0
 - [ ] rename file by replacing `[PROJECT NAME]` with the project or CoP name you are performing the audit for
-#### Move File to the `Org Level Audits` folder in the Project's or CoP's Drive
+### Move File to the `Org Level Audits` folder in the Project's or CoP's Drive
 Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
-##### Option 1
+#### Option 1
 - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
 - [ ] use back arrow (top left)
 - [ ] choose `Starred`
 - [ ] open the `Org Level Audits` folder
 - [ ] choose `Move here`
 - [ ] choose `Move`
-##### Option 1
+#### Option 1
 - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
 - [ ] use back arrow (top left)
 - [ ] choose `Shared Drives`
@@ -25,7 +25,10 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 - [ ] open the `Org Level Audits` folder
 - [ ] choose `Move here`
 - [ ] choose `Move`
-#### Close Out this Task
+### Paste the spreadsheet URL in the Details tab
+- [ ] copy the sheet URL starting from `https` till the `/` before `edit`
+- [ ] paste it into cell B7 in the Details tab of the spreadsheet
+### Close Out this Task
 - [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
 - [ ] Remove `status: needs audit spreadsheet` label
 - [ ] close the tabs you just opened (wiki and spreadsheet)
