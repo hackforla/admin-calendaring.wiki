@@ -10,13 +10,14 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] change the header color to `#38761d` (the second to last green in the `Fill color` option)
    - [ ] change the header font color to white
    - [ ] change the header name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
+### Hide and Insert Columns
    - [ ] hide columns D, N, O, U and V
-   - [ ] insert a column at the end and name the header `Auto Notes`
-   - [ ] in the column named `Auto Notes`, copy and paste the following formula
+   - [ ] insert 4 columns to the right of column T 
+   - [ ] name column U `Auto Notes` 
+      - [ ] copy and paste the following formula in cell U2
 ```
 IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
 ```
-   - [ ] insert 3 more columns at the end (do not name them)
 **NOTE:** there will be more formulas to add once all the other sheets have been setup
 ### Setup the Calendar Event Audit Sheet
 **NOTE:** This sheet is divided into 3 sections indicated by the colored rows
