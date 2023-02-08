@@ -86,7 +86,8 @@ Please see the before and after screenshots below so you have an understanding o
   - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 3.0)
   - [ ] copy the channel name in column A  for each meeting name
   - [ ] delete the extra [Replace channelname[#]] rows if any
-  - [ ] copy columns B, C and D for the next channel 
+  - [ ] copy columns B, C and D
+  - [ ] paste it in column B for the next channel
 - [ ] after all channel names have been added, delete all empty rows except the last one
 ### Add Remaining Formulas to Overall Audit Sheet
 Access the `Overall Audit` tab
