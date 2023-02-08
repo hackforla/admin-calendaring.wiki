@@ -3,14 +3,14 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Perform Calendar Event Audit
-- [ ] View the team's calendar
+## Perform Calendar Event Audit
+### View the team's calendar
   - [ ] if you are the pm on the project, open the project's email account and go to the calendar
   - [ ] Else, if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
     - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
 - [ ] open resource 2.0 in a new window
 - [ ] view side by side
-- [ ] access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
+### Access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
 #### In Section 1
 - [ ] record the data for each unique event from the project's calendar that matches the meeting in column A
    - to fill out column I `Zoom Account`, use the following: 
