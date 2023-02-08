@@ -3,25 +3,25 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Add recommendations
+## Add recommendations
+### Review audit results
+- [ ] open resource 2.0
+- [ ] access the `Next Steps` tab
+- [ ] review to confirm accuracy
+### Customize Slack message
 - [ ] open resource 4.0
 - [ ] update Last Updated date in the footer
-- [ ] open resource 2.0 in a new window
-- [ ] view side by side
-- [ ] review resource 2.0 for discrepancies
-  - [ ] in resource 4.0, check the discrepancies **NOT** found 
-  - [ ] compile the Slack message to be sent to team lead(s)
-    - [ ] choose one of the sample messages to customize (create a new one if none fit)
-    - [ ] delete the sample messages that do not apply
-    - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
-    - [ ] add your findings and recommendations
-    - [ ] add links to resources 2.0 and 3.0 where required
+- [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
+- [ ] change `[Replace ISSUE # & LINK]` with this issue number and link
+- [ ] add links to resources 2.0 and 3.0 where required
 - [ ] remove `Draft` from file name
+### Send Slack message to team leads
 - [ ] copy the compiled Slack message
 - [ ] access the appropriate project channel on Slack
 - [ ] paste the copied message
 - [ ] add/check Slack handle(s) and send
-- [ ] add the heading `#### Slack Communication` in a comment, paste the sent message in ``` ``` and save
+- [ ] add the heading `#### Slack Communication` in a new comment, paste the sent message in ``` ``` and save
+### Close out this task
 - [ ] remove `status: needs recommendations` label
 - [ ] add `status: waiting on team feedback` label
 - [ ] move the issue to the 'Questions/Review' on the project board
