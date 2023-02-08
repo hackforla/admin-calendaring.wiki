@@ -6,123 +6,141 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 2.0 in a new window
 - [ ] view side by side with the issue window
 ### Setup the Overall Audit Sheet
-- [ ] access the `Overall Audit` sheet and do the following:
-   - [ ] change the header color to `#38761d` (the second to last green in the `Fill color` option)
-   - [ ] change the header font color to white
-   - [ ] change the header name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
-### Hide and Insert Columns
-   - [ ] hide columns D, N, O, U and V
-   - [ ] insert 4 columns to the right of column T 
-   - [ ] name column U `Auto Notes` 
-      - [ ] copy and paste the following formula in cell U2
+#### Formatting
+- [ ] change the header color to `#38761d` (the second to last green in the `Fill color` option)
+- [ ] change the header font color to white
+- [ ] change the header name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
+#### Remove Validation in Column S
+- [ ] select column S
+- [ ] right click and select `Data Validation`
+- [ ] select the rule for column S
+- [ ] select `Remove Rule`
+- [ ] x out of the `Data validation rules` panel
+#### Hide and Insert Columns
+- [ ] hide columns D, N, O, U and V
+- [ ] insert 4 columns to the right of column T 
+- [ ] name column U `Auto Notes` 
+#### Add Formula
+- [ ] copy and paste the following formula in cell U2
 ```
-IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
+=IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
 ```
-**NOTE:** there will be more formulas to add once all the other sheets have been setup
-### Setup the Calendar Event Audit Sheet
-**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
-- [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-- [ ] there are 3 `query` functions on this sheet (2 in column A and 1 in column R), do the following for each:
-   - [ ] replace `[Replace URL]` with the URL you just copied
-   - [ ] add an `=` sign before both the function
-   - [ ] press `Enter` at the end of the formula to save
-   - [ ] check that the values for column R changed to `YES`
-- [ ] in cell S2, add an `=` sign the function then press `Enter` at the end of the formula to save
-- [ ] copy the formula down till all the cells with data are covered
-- [ ] adjust the number of rows in each section as needed once populated with the data
-### Setup the hackforla.org-VRMS Sheet
-**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
-- [ ] next, access the `hackforla.org-VRMS` sheet and do the following:
-   - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-   - [ ] there are 2 `query` functions on this sheet (cell C2 and J2), do the following for each:
-      - [ ] replace `[Replace URL]` with the URL you just copied
-      - [ ] add an `=` sign before the function
-      - [ ] press `Enter` at the end of the formula to save
-      - [ ] check that the values for column J changed to `YES`
-      - [ ] adjust the number of rows in each section as needed once populated with the data
-      **NOTE:** the formula in column K is already setup
-### Setup the Zoom Accounts Audit Sheet
-**NOTE:** This sheet is divided into 3 sections indicated by the colored rows
-- [ ] remove irrelevant (other projects') data
-   - [ ] select the green funnel next to `Team` in column G
-   - [ ] under `Filter by values`, select `Select All`
-   - [ ] unselect your project name so that the checkmark next to it disappears
-   - [ ] select `OK`
-   - [ ] select the data starting from A2 till column H and the last row above row 53 (till the green border of the filter)
-   - [ ] right click and select `Delete selected rows`
-   - [ ] select the green funnel next to `Team` in column G
-   - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
-   - [ ] select `OK`
-   - [ ] undo the sheet filter by selecting the green funnel in the tool bar
-- [ ] pull data from Zoom Setup Spreadsheet
-   - [ ] for the `query` function in column B for the section tilted `Data Pulled from Zoom Setup Spreadsheet`, do the following:
-      - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-      - [ ] replace `[Replace URL]` with the URL you just copied
-      - [ ] add an `=` sign before the `query` function
-      - [ ] press `Enter` at the end of the formula to save
-- [ ] adjust meeting names to match
-   - [ ] in the main section, adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) under the `Data Pulled from Zoom Setup Spreadsheet` section
+### Setup the Calendar Event Audit Sheet (This sheet is divided into 3 sections)
+#### In Section 1
+- [ ] check that column A has been auto filled
+- [ ] Delete all empty rows except one
+- [ ] check that the values for column R changed to `YES`
+- [ ] check that the formula in column S is copied till the last filled row in this section
+#### In Section 3
+- [ ] check that column A has been auto filled
+- [ ] delete all empty rows except the last one
+- [ ] check that the formula in column S is copied till the last filled row in this section
+### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
+- [ ] access the `hackforla.org-VRMS` sheet and do the following:
+#### In Section 2
+- [ ] check that column A has been auto filled
+- [ ] delete all empty rows except the last one
+- [ ] check that the values for column J changed to `YES`
+- [ ] check that the formula in column K is copied till the last filled row in this section
+#### In Section 3
+- [ ] check that the formula in column K is copied till the last row in this section
+### Setup the Zoom Accounts Audit Sheet (This sheet is divided into 3 sections)
+#### In Section 1
+Filter out relevant project data
+- [ ] select the funnel next to `Team` in column G
+- [ ] under `Filter by values`, select `Select All`
+- [ ] unselect your project name so that the checkmark next to it disappears
+- [ ] select `OK`
+- [ ] select the data starting from A3 till column H and the last row above row 54 (till the green border of the filter)
+- [ ] right click and select `Delete selected rows`
+- [ ] select the funnel next to `Team` in column G
+- [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
+- [ ] select `OK`
+- [ ] undo the sheet filter by selecting the green funnel in the tool bar
+#### In Section 3
+- [ ] check that column B has been auto filled
+- [ ] delete all empty rows except the last one
+- [ ] check that the formula in column K is copied till the last filled row in this section
+#### In Section 1 again
+- [ ] adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) in Section 3
    - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
-- [ ] there are 2 more `query` functions on this sheet (cell B1 and I1), do the following for each:
-   - [ ] replace `[Replace URL]` with the URL you just copied
-   - [ ] add an `=` sign before both the function
-   - [ ] press `Enter` at the end of the formula to save
-   - [ ] check that the values for column I changed to `YES`
-- [ ] adjust the number of rows in each section as needed once populated with the data
+- [ ] add an `=` sign before the function in cell B2
+- [ ] press `Enter` at the end of the formula to save
+- [ ] check that the values for column I changed to `YES`
+- [ ] delete all empty rows except the last one
 ### Setup the Slack Audit sheet
-**NOTE:** This sheet is divided into 2 sections indicated by the colored rows
-- [ ] there is 1 `query` function on this sheet (cell B2), do the following:
-   - [ ] replace `[Replace URL]` with the URL you just copied
-   - [ ] add an `=` sign before both the function
-   - [ ] press `Enter` at the end of the formula to save
-**NOTE:** We are working with a hypothetical number of channels for now that will be updated to reflect the actual number during the Slack audit process
-- [ ] adjust the number of rows in each channel to match the number of meetings
+- [ ] access resource 3.0 
+- [ ] view side by side with the `Slack Audit` sheet
+#### Add channel name(s)
+Please see the before and after screenshots below so you have an understanding of what needs to be done.
+<details>
+  <summary>Before</summary>
+  <img src="https://user-images.githubusercontent.com/75643389/217612904-35d48283-0517-4bd4-9be0-71c7b9f36b3f.png">
+</details> 
+<details>
+  <summary>After</summary>
+ <img src="https://user-images.githubusercontent.com/75643389/217613450-46c90375-087c-408b-acd2-4c7148e68f1d.png">
+</details>
+
+- repeat the following steps for every channel name in resource 3.0
+  - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 3.0)
+  - [ ] copy the channel name in column A  for each meeting name
+  - [ ] delete the extra [Replace channelname[#]] rows if any
+  - [ ] copy columns B, C and D for the next channel 
+- [ ] after all channel names have been added, delete all empty rows except the last one
 ### Add Remaining Formulas to Overall Audit Sheet
-- [ ] access the `Overall Audit` tab
-- [ ] in column F,
-   - [ ] add an `=` sign
-   - [ ] access the `Zoom Accounts Audit` tab
-   - [ ] select the first cell in column I under the `Data Pulled from Zoom Setup Spreadsheet` section
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column G,
-   - [ ] add an `=` sign
-   - [ ] access the `Zoom Accounts Audit` tab
-   - [ ] select cell A2
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column H,
-   - [ ] add an `=` sign
-   - [ ] access the `Calendar Events Audit` tab
-   - [ ] select the first cell in column J under the `Data Pulled from Zoom Setup Spreadsheet` section
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column I,
-   - [ ] add an `=` sign
-   - [ ] access the `Calendar Events Audit` tab
-   - [ ] select cell B2
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column J,
-   - [ ] add an `=` sign
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column K,
-   - [ ] add an `=` sign
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column L,
-   - [ ] add an `=` sign
-   - [ ] access the `hackforla.org-VRMS` tab
-   - [ ] select cell D3
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-- [ ] in column M,
-   - [ ] add an `=` sign
-   - [ ] access the `hackforla.org-VRMS` tab
-   - [ ] select cell E3
-   - [ ] press `Enter` to save
-   - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+Access the `Overall Audit` tab
+#### In column F,
+- [ ] add an `=` sign in F2
+- [ ] access the `Zoom Accounts Audit` tab
+- [ ] select the first cell in column I in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column G,
+- [ ] add an `=` sign in G2
+- [ ] access the `Zoom Accounts Audit` tab
+- [ ] select cell A3
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column H,
+- [ ] add an `=` sign H2
+- [ ] access the `Calendar Events Audit` tab
+- [ ] select the first cell in column J in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column I,
+- [ ] add an `=` sign I2
+- [ ] access the `Calendar Events Audit` tab
+- [ ] select cell B3
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column J,
+- [ ] copy and paste the following formula in cell J2
+```
+=(IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES","NO"))
+```
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column K,
+- [ ] copy and paste the following formula in cell K2
+```
+=TEXTJOIN(",",TRUE,IF('Slack Audit'!E3="YES",'Slack Audit'!F3,""),IF('Slack Audit'!I3="YES",'Slack Audit'!J3,""),IF('Slack Audit'!M3="YES",'Slack Audit'!N3,""),IF('Slack Audit'!Q3="YES",'Slack Audit'!R3,""),IF('Slack Audit'!U3="YES",'Slack Audit'!V3,""))
+```
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column L,
+- [ ] add an `=` sign L2
+- [ ] access the `hackforla.org-VRMS` tab
+- [ ] select cell D4
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column M,
+- [ ] add an `=` sign M2
+- [ ] access the `hackforla.org-VRMS` tab
+- [ ] select cell E4
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+### Close out this task
 - [ ] check the box for Setup Automation Formulas for the Audit in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
