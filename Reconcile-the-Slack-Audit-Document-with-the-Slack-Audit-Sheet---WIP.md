@@ -3,14 +3,13 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Reconcile the Slack Audit Document with the Slack Audit Sheet
-
+## Reconcile the Slack Audit Document with the Slack Audit Sheet
+### Open Resources
 - [ ] open resource 2.0 in a new tab
-   - [ ] access the `Slack Audit` tab
+   - [ ] access the `Slack Audit` tab (There are 2 sections in this sheet)
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
-#### Customize the `Slack Audit` tab
-**NOTE:** There are 2 sections in this sheet indicated by the colored rows
+### Customize the `Slack Audit` tab 
 - [ ] if there is only 1 Slack channel mentioned in resource 3.0, delete the rest of the rows in the 1st section and proceed to the `Perform Reconciliation` step below
 - [ ] otherwise, repeat for each channel mentioned in resource 3.0
    - [ ] under the last row for channelname1, insert as many rows as there are meetings
