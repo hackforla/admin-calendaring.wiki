@@ -10,17 +10,20 @@ Copy the following block of instructions into a new comment on your issue and fo
     - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
 - [ ] open resource 2.0 in a new window
 - [ ] view side by side
-- [ ] access the `Calendar Event Audit` tab
-**NOTE:** There are 3 sections in this sheet indicated by the colored rows.
-- [ ] in the main section, gather and record the data for each unique event on the project's calendar
-**NOTE:** For Zoom Account: 
-     - if the Zoom account is not mentioned, select `Unknown`
-     - if you know that it is a team member's personal account, select `Personal`
-     - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
-- [ ] in the 2nd section, add meetings that are on the calendar but not in the 3rd (`Data Pulled from Zoom Setup Spreadsheet`) section
+- [ ] access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
+#### In Section 1
+- [ ] record the data for each unique event from the project's calendar that matches the meeting in column A
+   - to fill out column I `Zoom Account`, use the following: 
+      - if the Zoom account is not mentioned, select `Unknown`
+      - if you know that it is a team member's personal account, select `Personal`
+      - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
+   - if any meeting in column A is not on the project's calendar,
+      - [ ] leave the corresponding columns empty in Section 1
+      - [ ] in `Section 3: Data Pulled from Zoom Setup Spreadsheet`, select `NO` in for column J for that meeting
+#### In Section 2
+- [ ] add meetings that are on the calendar but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
    - [ ] select `NO` in column R (In Zoom Setup Spreadsheet) for each meeting you add to this section
-- [ ] in the 3rd section, record information about meetings that are in the Zoom Setup Spreadsheet but not on the Team Calendar by checking against the 1st section
-   - [ ] select `NO` in for column J for any such meeting
+### Close out this task
 - [ ] check the box for Perform Calendar Event Audit in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
 - [ ] close the tabs you just opened (wiki, spreadsheet, calendar)
