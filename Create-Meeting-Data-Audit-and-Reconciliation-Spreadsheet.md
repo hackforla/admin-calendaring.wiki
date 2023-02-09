@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Create Meeting Data Audit and Reconciliation Spreadsheet
 - [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview)
 - [ ] select `USE TEMPLATE` button
-- [ ] add the newly created document's link to resource 2.0
+- [ ] add the newly created document's link to resource 4.0
 - [ ] rename file by replacing `[PROJECT NAME]` with the project or CoP name you are performing the audit for
 ### Move File to the `Org Level Audits` folder in the Project's or CoP's Drive
 Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
@@ -28,6 +28,10 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 ### Paste the spreadsheet URL in the `Details` tab
 - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
 - [ ] paste it into cell B7 in the `Details` tab of the spreadsheet
+### Paste Slack audit URL in the `Details` tab
+- [ ] open resource 2.0
+- [ ] copy the document URL
+- [ ] paste it into cell B5 in the `Details` tab of the spreadsheet
 ### Close Out this Task
 - [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
 - [ ] Remove `status: needs audit spreadsheet` label
