@@ -17,7 +17,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### In Section 3
 - [ ] select `NO` in column I for meetings that are in the Zoom Setup Spreadsheet but not in Section 1
 ### Close out this task
-- [ ] check the box for Perform Calendar Event Zoom Accounts Audit in the Action items of this issue
+- [ ] check the box for `Perform Zoom Accounts Audit` in the Action items of this issue
 - [ ] remove `status: needs Zoom accounts audit` label
 - [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
