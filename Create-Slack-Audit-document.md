@@ -31,6 +31,6 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 ### Close Out this Task
 - [ ] check the box for Create Slack Audit document in the Action items of this issue
 - [ ] remove `status: needs Slack audit document` label
-- [ ] close the tabs you just opened (wiki, document and spreadsheet)
+- [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
