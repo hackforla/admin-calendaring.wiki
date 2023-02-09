@@ -25,9 +25,9 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 - [ ] open the `Org Level Audits` folder
 - [ ] choose `Move here`
 - [ ] choose `Move`
-### Paste the spreadsheet URL in the Details tab
+### Paste the spreadsheet URL in the `Details` tab
 - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
-- [ ] paste it into cell B7 in the Details tab of the spreadsheet
+- [ ] paste it into cell B7 in the `Details` tab of the spreadsheet
 ### Close Out this Task
 - [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
 - [ ] Remove `status: needs audit spreadsheet` label
