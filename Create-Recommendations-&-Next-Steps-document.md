@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Create Recommendations & Next Steps document
 - [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview)
 - [ ] Select `USE TEMPLATE` button
-- [ ] add the newly created document's link to resource 4.0
+- [ ] add the newly created document's link to resource 3.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the name of the project or CoP you are performing the audit for
 - [ ] select `ctrl+H` (Google's Find & Replace feature) and replace `[Replace PROJECT NAME]` with the project's or CoP's name
 - [ ] replace `[Replace PROJECT INITIALS]` with project's or CoP's initials
@@ -29,7 +29,7 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 - [ ] choose `Move here`
 - [ ] choose `Move`
 ### Close Out this Task
-- [ ] check the box for Create Recommendations & Next Steps document in the Action items of this issue
+- [ ] check the box for `Create Recommendations & Next Steps document` in the Action items of this issue
 - [ ] remove `status: needs post audit recommendations document` label
 - [ ] close the tabs you just opened (wiki and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
