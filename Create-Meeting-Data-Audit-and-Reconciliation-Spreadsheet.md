@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview)
 - [ ] select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 4.0
-- [ ] rename file by replacing `[PROJECT NAME]` with the project or CoP name you are performing the audit for
+- [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
 ### Move File to the `Org Level Audits` folder in the Project's or CoP's Drive
 Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
 #### Option 1
