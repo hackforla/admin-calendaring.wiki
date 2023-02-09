@@ -19,11 +19,11 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Hide and Insert Columns
 - [ ] hide columns D, N, O, U and V
 - [ ] insert 4 columns to the right of column T 
-- [ ] name column U `Auto Notes` 
+- [ ] name column V `Auto Notes` 
 #### Add Formula
-- [ ] copy and paste the following formula in cell U2
+- [ ] copy and paste the following formula in cell V2
 ```
-=IF(AND(C2='hackforla.org-VRMS'!A3,C2='Calendar Event Audit'!A2,C2='Zoom Accounts Audit'!B2,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K3&Char(10)&'Calendar Event Audit'!S2&Char(10)&'Zoom Accounts Audit'!K2&Char(10)&'Zoom Accounts Audit'!K17&Char(10)&'Slack Audit'!Y3&Char(10)&'Slack Audit'!Y7&Char(10)&'Slack Audit'!Y11&Char(10)&'Slack Audit'!Y15)
+=IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A3,C2='Zoom Accounts Audit'!B3,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!S3&Char(10)&'Calendar Event Audit'!S23&Char(10)&'Zoom Accounts Audit'!K3&Char(10)&'Zoom Accounts Audit'!K23&Char(10))
 ```
 ### Setup the Calendar Event Audit Sheet (This sheet is divided into 3 sections)
 #### In Section 1
