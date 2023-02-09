@@ -3,13 +3,13 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ```
-#### Review team feedback and respond
-
-- [ ] cross check all actions taken as reported by the team (which may include some or all of the following)
+## Review team feedback and respond
+### Review 
+- [ ] check all actions taken as reported by the team (which may include some or all of the following)
   - [ ] updated Zoom Setup spreadsheet
   - [ ] updated Zoom account(s)
   - [ ] opened VRMS ticket for updates (add link to ticket from [vrms issues](https://github.com/hackforla/VRMS/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature%3A+meeting+time+change+ticket%22))
-- [ ] if all information is accurate
+#### if all information is accurate
    - [ ] remove 
       - [ ] `status: waiting on team feedback` label
       - [ ] `recommendations` label
@@ -18,7 +18,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
    - [ ] unassign yourself
    - [ ] close this issue
-- [ ] if there are still discrepancies
+#### if there are still discrepancies
    - [ ] open resource 4.0
    - [ ] compile a message
    - [ ] copy the message and reach out via Slack again
