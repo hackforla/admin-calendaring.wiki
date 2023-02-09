@@ -25,7 +25,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] remove `status: needs recommendations` label
 - [ ] add `status: waiting on team feedback` label
 - [ ] move the issue to the 'Questions/Review' on the project board
-- [ ] check the box for Customize and add recommendations to resource 5.0 in the Action items of this issue
+- [ ] check the box for `Add recommendations` in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
