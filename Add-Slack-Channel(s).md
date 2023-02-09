@@ -4,6 +4,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 ## Add Slack channels
+### Open resources
 - [ ] open resource 3.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
