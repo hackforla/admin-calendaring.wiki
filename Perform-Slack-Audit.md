@@ -54,7 +54,7 @@ Repeat for each channel name in resource 3.0
 - [ ] remove `Draft` from the file name
 ### Close out this task
 - [ ] check the box for `Perform Slack Audit` in the Action items of this issue
-- [ ] remove the `status: needs Slack data` label
+- [ ] remove the `status: needs Slack audit` label
 - [ ] reminder: if you are not the PM on the project leave all the Slack channels you joined after the audit is complete ([Slack: Leave a channel](https://github.com/hackforla/admin/wiki/Slack:-Leave-a-channel))
 - [ ] close the tabs you just opened (wiki, document, Slack)
 - [ ] hide this comment as RESOLVED, you are finished with this step
