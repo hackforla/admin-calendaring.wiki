@@ -1,4 +1,4 @@
-# Reconcile the Slack Audit Document with the Slack Audit Sheet - WIP
+# Reconcile the Slack Audit Document with the Slack Audit Sheet
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
