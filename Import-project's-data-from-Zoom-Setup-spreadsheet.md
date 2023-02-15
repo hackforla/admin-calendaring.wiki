@@ -34,10 +34,10 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] under `Filter by values`, select `Select All`
    - [ ] select `OK`
 ### Undo the filter in Zoom Setup (resource 1.0)
-    - [ ] select `OK` in the `Sheet copied successfully` pop up message
-    - [ ] select the green funnel next to `Project Name` in column A
-    - [ ] under `Filter by values`, select `Select All`
-    - [ ] select `OK`
+   - [ ] select `OK` in the `Sheet copied successfully` pop up message
+   - [ ] select the green funnel next to `Project Name` in column A
+   - [ ] under `Filter by values`, select `Select All`
+   - [ ] select `OK`
 ### Close out this task
 - [ ] remove
    - [ ] `status: needs Zoom Setup data` label
