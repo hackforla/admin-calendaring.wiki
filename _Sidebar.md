@@ -5,7 +5,7 @@
 
 #### Slack Audit
 - [Create Slack Audit document](https://github.com/hackforla/admin-calendaring/wiki/Create-Slack-Audit-document)
-- [Add Slack Channel(s) to Slack Audit document](https://github.com/hackforla/admin-calendaring/wiki/Add-Slack-Channel(s)-to-Slack-Audit-document)
+- [Add Slack Channel(s) to Slack Audit document](https://github.com/hackforla/admin-calendaring/wiki/Add-Slack-Channel(s))
 
 #### Reconciliation
 - [Import project's data from Zoom Setup spreadsheet](https://github.com/hackforla/admin-calendaring/wiki/Import-project's-data-from-Zoom-Setup-spreadsheet)
