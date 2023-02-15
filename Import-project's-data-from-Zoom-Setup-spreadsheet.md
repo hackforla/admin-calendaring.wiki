@@ -42,6 +42,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] remove
    - [ ] `status: needs Zoom Setup data` label
 - [ ] check the box for Import project's data from Zoom Setup spreadsheet in the Action items of this issue
-- [ ] IF you are NOT continuing to the next step in Admin Prep, close the tabs you just opened (wiki, spreadsheets)
+- [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
