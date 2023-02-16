@@ -68,7 +68,7 @@ Filter out relevant project data
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all empty rows except the last one
 ### Setup the Slack Audit sheet
-- [ ] access resource 3.0 
+- [ ] access resource 2.0 
 - [ ] view side by side with the `Slack Audit` sheet
 #### Add channel name(s)
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
