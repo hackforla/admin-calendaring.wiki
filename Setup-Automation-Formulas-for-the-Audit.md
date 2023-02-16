@@ -57,7 +57,7 @@ Filter out relevant project data
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 #### In Section 3
-- [ ] check that column B has been auto filled
+- [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
 - [ ] check that the formula in column K is copied till the last filled row in this section
 #### In Section 1 again
