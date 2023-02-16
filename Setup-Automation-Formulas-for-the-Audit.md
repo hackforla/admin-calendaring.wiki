@@ -82,7 +82,7 @@ Please see the before and after screenshots below so you have an understanding o
 </details>
 
 - repeat the following steps for every channel name in resource 3.0
-  - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 3.0)
+  - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 2.0)
   - [ ] copy the channel name in column A  for each meeting name
   - [ ] delete the extra [Replace channelname[#]] rows if any
   - [ ] copy columns B, C and D
