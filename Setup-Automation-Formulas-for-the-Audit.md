@@ -70,6 +70,7 @@ Filter out relevant project data
 ### Setup the Slack Audit sheet
 - [ ] access resource 2.0 
 - [ ] view side by side with the `Slack Audit` sheet
+- [ ] check that columns A through D have been auto filled
 #### Add channel name(s)
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
 <details>
@@ -81,7 +82,7 @@ Please see the before and after screenshots below so you have an understanding o
  <img src="https://user-images.githubusercontent.com/75643389/217613450-46c90375-087c-408b-acd2-4c7148e68f1d.png">
 </details>
 
-- repeat the following steps for every channel name in resource 3.0
+- repeat the following steps for every channel name in resource 2.0
   - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 2.0)
   - [ ] copy the channel name in column A  for each meeting name
   - [ ] delete the extra [Replace channelname[#]] rows if any
