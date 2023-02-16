@@ -36,7 +36,6 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] delete all empty rows except the last one
 - [ ] check that the formula in column S is copied till the last filled row in this section
 ### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
-- [ ] access the `hackforla.org-VRMS` sheet and do the following:
 #### In Section 2
 - [ ] check that column A has been auto filled
 - [ ] delete all empty rows except the last one
