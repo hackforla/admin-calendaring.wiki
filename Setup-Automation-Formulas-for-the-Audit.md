@@ -32,7 +32,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] check that the values for column R changed to `YES`
 - [ ] check that the formula in column S is copied till the last filled row in this section
 #### In Section 3
-- [ ] check that column A has been auto filled
+- [ ] check that columns A,C,D,E,G and I have been auto filled
 - [ ] delete all empty rows except the last one
 - [ ] check that the formula in column S is copied till the last filled row in this section
 ### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
