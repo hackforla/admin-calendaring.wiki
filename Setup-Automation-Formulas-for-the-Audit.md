@@ -9,7 +9,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### Formatting
 - [ ] change the header color to `#38761d` (the second to last green in the `Fill color` option)
 - [ ] change the header font color to white
-- [ ] change the header name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
+- [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
+- [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
 #### Remove Validation in Column S
 - [ ] select column S
 - [ ] right click and select `Data Validation`
