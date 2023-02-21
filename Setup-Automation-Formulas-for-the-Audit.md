@@ -118,7 +118,7 @@ Access the `Overall Audit` tab
 #### In column J,
 - [ ] copy and paste the following formula in cell J2
 ```
-=(IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES","NO"))
+=IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES",'Slack Audit'!E3)
 ```
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
