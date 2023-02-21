@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and fo
   - [ ] if you are the pm on the project, open the project's email account and go to the calendar
   - [ ] Else, if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
     - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
-- [ ] open resource 2.0 in a new window
+- [ ] open resource 4.0 in a new window
 - [ ] view side by side
 ### Access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
 #### In Section 1
