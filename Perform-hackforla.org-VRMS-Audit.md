@@ -12,7 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] on the `Details` sheet in resource 4.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
 #### Add meeting data
 - [ ] access the project's page
-- [ ] access the `hackforla.org/VRMS` tab (There are 3 sections in this sheet)
+- [ ] access the `hackforla.org/VRMS` tab in resource 4.0 (There are 3 sections in this sheet)
 - [ ] view side by side
 #### In Section 2
 - [ ] record the data for each meeting on the project's page that matches the meeting in column C
