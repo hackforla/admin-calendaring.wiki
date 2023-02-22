@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Perform Zoom Accounts Audit
 ### Open resources
-- [ ] open resource 2.0 in a new window
+- [ ] open resource 4.0 in a new window
 - [ ] view side by side
 - [ ] access the `Zoom Accounts Audit` tab (There are 3 sections in this sheet)
 #### In Section 1
