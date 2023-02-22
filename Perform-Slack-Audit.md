@@ -5,11 +5,11 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Perform Slack Audit
 ### Open resources
-- [ ] open resource 3.0
+- [ ] open resource 2.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 ### Gather data
-Repeat for each channel name in resource 3.0
+Repeat for each channel name in resource 2.0
 - [ ] in Hack for LA's Slack workspace, search for the channel name
 - collect the following data for the channel (if you are not a member of the channel, you can join temporarily to collect the data and then leave)
    - [ ] Reminders
