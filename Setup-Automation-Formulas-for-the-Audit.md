@@ -107,13 +107,13 @@ Access the `Overall Audit` tab
 #### In column H,
 - [ ] add an `=` sign H2
 - [ ] access the `Calendar Events Audit` tab
-- [ ] select the first cell in column J in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] select cell B3
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 #### In column I,
 - [ ] add an `=` sign I2
 - [ ] access the `Calendar Events Audit` tab
-- [ ] select cell B3
+- [ ] select cell C3
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 #### In column J,
