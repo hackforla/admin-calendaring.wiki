@@ -14,12 +14,13 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access the project's page
 - [ ] access the `hackforla.org/VRMS` tab in resource 4.0 (There are 3 sections in this sheet)
 - [ ] view side by side
+#### In Section 1
+- [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the project's page
 #### In Section 2
 - [ ] record the data for each meeting on the project's page that matches the meeting in column C
+- [ ] if a meeting in column C doesn't appear on the project's page, update column F with `No`
 #### In the Section 3
-- [ ] add data (start from column D) for meeting that are on the project's page but not in column C
-   - [ ] if there's no meeting data on the project's page
-      - [ ] check the No events box 
+- [ ] add data (start from column D) for meeting that are on the project's page but not in column C of Section 2
 ### CoP specific steps
 - [ ] open resource 4.0
 - [ ] on the Details sheet in resource 4.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
