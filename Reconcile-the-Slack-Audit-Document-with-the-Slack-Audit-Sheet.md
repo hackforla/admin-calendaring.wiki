@@ -20,6 +20,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - repeat for each meeting in any channel in resource 2.0 that is not mentioned in column B of Section 1
   - [ ] add the channel name
   - [ ] leave columns B,C and D blank and add available data about the meeting (columns E to X)
+     - [ ] copy and paste the meeting into Section 2 of the `Next Steps` tab, under `Slack Channels` , adding additional rows if needed
 ### Close out this task
 - [ ] remove `Draft` from the file name in resource 2.0
 - [ ] check the box for Reconcile the new sheet with the Slack Audit in the Action items of this issue
