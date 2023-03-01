@@ -5,19 +5,19 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Reconcile the Slack Audit Document with the Slack Audit Sheet
 ### Open Resources
-- [ ] open resource 2.0 in a new tab
+- [ ] open resource 4.0 in a new tab
    - [ ] access the `Slack Audit` tab (There are 2 sections in this sheet)
-- [ ] open resource 3.0 in a new window
+- [ ] open resource 2.0 in a new window
 - [ ] view side by side
 ### Perform Reconciliation
 #### In Section 1
 - [ ] repeat for each channel
    - [ ] repeat for each meeting in channel
-      - [ ] search for any kind of reference to the meeting in resource 3.0
-      - [ ] update resource 2.0 (columns E to X) accordingly
+      - [ ] search for any kind of reference to the meeting in resource 2.0
+      - [ ] update resource 4.0 (columns E to X) accordingly
          - [ ] select `Unknown` if the meeting day and/or recurrence are not mentioned
 #### In Section 2
-- repeat for each meeting in any channel in resource 3.0 that is not mentioned in column B of Section 1
+- repeat for each meeting in any channel in resource 2.0 that is not mentioned in column B of Section 1
   - [ ] add the channel name
   - [ ] leave columns B,C and D blank and add available data about the meeting (columns E to X)
 ### Close out this task
