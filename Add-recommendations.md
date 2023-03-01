@@ -7,13 +7,22 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Review audit results
 - [ ] open resource 4.0
 - [ ] access the `Next Steps` tab
-- [ ] review to confirm accuracy
+- [ ] in column C, `Action Required`, add the appropriate recommendation from the list below
+````
+Update Meeting Titles
+Update Calendar Invites
+Update VRMS
+Update Slack channels
+Update Zoom Setup spreadsheet & Zoom accounts
+Reconcile the meetings in Section 2
+Cancel a meeting permanently
+````
 ### Customize Slack message
-- [ ] open resource 2.0
+- [ ] open resource 3.0
 - [ ] update Last Updated date in the footer
 - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
 - [ ] change `[Replace ISSUE # & LINK]` with this issue number and link
-- [ ] add links to resources 2.0 and 4.0 where required
+- [ ] add links to resources 2.0, 3.0 and 4.0 where required
 - [ ] remove `Draft` from file name
 ### Send Slack message to team leads
 - [ ] copy the compiled Slack message
