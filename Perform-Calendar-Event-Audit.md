@@ -22,7 +22,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### In Section 2
 - [ ] add meetings that are on the calendar but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
    - [ ] select `NO` in column T (In Zoom Setup Spreadsheet) for each meeting you add to this section
-   - [ ] copy and paste each meeting in this section under `Team Calendar` in Section 2 of the `Next Steps` tab, adding additional rows if needed
+      - [ ] copy and paste each meeting in this section into Section 2 of the `Next Steps` tab, under `Team Calendar` , adding additional rows if needed
 ### Close out this task
 - [ ] check the box for `Perform Calendar Event Audit` in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
