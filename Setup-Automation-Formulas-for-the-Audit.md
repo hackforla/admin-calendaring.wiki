@@ -30,12 +30,11 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### In Section 1
 - [ ] check that column A has been auto filled
 - [ ] Delete all empty rows except one
-- [ ] check that the values for column R changed to `YES`
-- [ ] check that the formula in column S is copied till the last filled row in this section
+- [ ] check that the values for column T changed to `YES`
+- [ ] check that the formula in column U is copied till the last filled row in this section
 #### In Section 3
-- [ ] check that columns A,C,D,E,G and I have been auto filled
+- [ ] check that columns A,C,D,E,G and J have been auto filled
 - [ ] delete all empty rows except the last one
-- [ ] check that the formula in column S is copied till the last filled row in this section
 ### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
 #### In Section 2
 - [ ] check that column A has been auto filled
@@ -60,7 +59,6 @@ Filter out relevant project data
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
-- [ ] check that the formula in column K is copied till the last filled row in this section
 #### In Section 1 again
 - [ ] adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) in Section 3
    - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
@@ -68,10 +66,11 @@ Filter out relevant project data
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all empty rows except the last one
+- [ ] check that the formula in column L is copied till the last row in this section
 ### Setup the Slack Audit sheet
 - [ ] access resource 2.0 
 - [ ] view side by side with the `Slack Audit` sheet
-- [ ] check that columns A through D have been auto filled
+- [ ] check that columns B through D have been auto filled
 #### Add channel name(s)
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
 <details>
@@ -95,7 +94,7 @@ Access the `Overall Audit` tab
 #### In column F,
 - [ ] add an `=` sign in F2
 - [ ] access the `Zoom Accounts Audit` tab
-- [ ] select the first cell in column I in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] select the first cell in column J in Section 2
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 #### In column G,
@@ -133,13 +132,13 @@ Access the `Overall Audit` tab
 #### In column L,
 - [ ] add an `=` sign L2
 - [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell D4
+- [ ] select cell F4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 #### In column M,
 - [ ] add an `=` sign M2
 - [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell E4
+- [ ] select cell G4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 ### Close out this task
