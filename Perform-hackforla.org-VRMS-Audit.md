@@ -29,12 +29,13 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] find the CoP
 - [ ] access the `hackforla.org/VRMS` tab (There are 3 sections in this sheet)
 - [ ] view side by side
+#### In Section 1
+- [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the CoP's page
 #### In Section 2
-- [ ] record the data for each meeting on the CoP'd page that matches the meeting in column C
+- [ ] record the data for each meeting on the CoP's page that matches the meeting in column C
+- [ ] if a meeting in column C doesn't appear on the CoP's page, update column F with `No`
 #### In Section 3 
-- [ ] add data (start from column D) for meeting that are on the CoP page but not in column c
-   - [ ] if there's no meeting data on the CoP page
-      - [ ] check the No events box 
+- [ ] add data (start from column D) for meeting that are on the CoP's page but not in column C of Section 2
 ### Close out this task
 - [ ] check the box for `Perform hackforla.org/VRMS Audit` in the Action items of this issue
 - [ ] remove the `status: needs hackforla.org/VRMS audit` label
