@@ -13,7 +13,8 @@ Copy the following block of instructions into a new comment on your issue and fo
   - [ ] update with `YES` for meetings in column A
   - [ ] update with `NO` for blanks in column A
 - column K
-  - [ ] update with `YES` for meeting in column A
+  - [ ] update with `YES` for meeting in column A if true
+  - [ ] update with `NO` for meeting in column A if false
   - [ ] leave blank for blanks in column A
 #### In Section 2
 - [ ] add meetings that appear in `Section 1` but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
