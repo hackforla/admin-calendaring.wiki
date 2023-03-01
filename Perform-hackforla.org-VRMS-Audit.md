@@ -21,7 +21,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] if a meeting in column C doesn't appear on the project's page, update column F with `No`
 #### In the Section 3
 - [ ] add data (start from column D) for meeting that are on the project's page but not in column C of Section 2
-   - [ ] copy and paste each meeting in this section under `Zoom Accounts` in Section 2 of the `Next Steps` tab, adding additional rows if needed
+   - [ ] copy and paste each meeting in this section into Section 2 of the `Next Steps` tab, under `hackforla.org/VRMS` , adding additional rows if needed
 ### CoP specific steps
 - [ ] open resource 4.0
 - [ ] on the Details sheet in resource 4.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
@@ -37,6 +37,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] if a meeting in column C doesn't appear on the CoP's page, update column F with `No`
 #### In Section 3 
 - [ ] add data (start from column D) for meeting that are on the CoP's page but not in column C of Section 2
+   - [ ] copy and paste each meeting in this section into Section 2 of the `Next Steps` tab, under `hackforla.org/VRMS` , adding additional rows if needed
 ### Close out this task
 - [ ] check the box for `Perform hackforla.org/VRMS Audit` in the Action items of this issue
 - [ ] remove the `status: needs hackforla.org/VRMS audit` label
