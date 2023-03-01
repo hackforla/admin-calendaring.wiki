@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
 #### In Section 1
 - [ ] record the data for each unique event from the project's calendar that matches the meeting in column A
-   - to fill out column I `Zoom Account`, use the following: 
+   - to fill out column J `Zoom Account`, use the following: 
       - if the Zoom account is not mentioned, select `Unknown`
       - if you know that it is a team member's personal account, select `Personal`
       - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
@@ -21,7 +21,7 @@ Copy the following block of instructions into a new comment on your issue and fo
       - [ ] select "NO" in column B
 #### In Section 2
 - [ ] add meetings that are on the calendar but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
-   - [ ] select `NO` in column R (In Zoom Setup Spreadsheet) for each meeting you add to this section
+   - [ ] select `NO` in column T (In Zoom Setup Spreadsheet) for each meeting you add to this section
 ### Close out this task
 - [ ] check the box for `Perform Calendar Event Audit` in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
