@@ -2,21 +2,36 @@
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
-```
+````
 ## Add recommendations
 ### Review audit results
 - [ ] open resource 4.0
 - [ ] access the `Next Steps` tab
 - [ ] in column C, `Action Required`, add the appropriate recommendation from the list below
-````
+```
 Update Meeting Titles
+```
+```
 Update Calendar Invites
+```
+```
 Update VRMS
+```
+```
 Update Slack channels
+```
+```
 Update Zoom Setup spreadsheet & Zoom accounts
-Reconcile the meetings in Section 2
+```
+```
 Cancel a meeting permanently
-````
+```
+```
+Reconcile the meetings in Section 2 by updating/deleting the mentioned occurrences
+```
+```
+None
+```
 ### Customize Slack message
 - [ ] open resource 3.0
 - [ ] update Last Updated date in the footer
@@ -37,4 +52,4 @@ Cancel a meeting permanently
 - [ ] check the box for `Add recommendations` in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
-```
+````
