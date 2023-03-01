@@ -5,15 +5,15 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Add recommendations
 ### Review audit results
-- [ ] open resource 2.0
+- [ ] open resource 4.0
 - [ ] access the `Next Steps` tab
 - [ ] review to confirm accuracy
 ### Customize Slack message
-- [ ] open resource 4.0
+- [ ] open resource 2.0
 - [ ] update Last Updated date in the footer
 - [ ] change `[Replace PM HANDLE]` to team lead's Slack handle (add more than one if required)
 - [ ] change `[Replace ISSUE # & LINK]` with this issue number and link
-- [ ] add links to resources 2.0 and 3.0 where required
+- [ ] add links to resources 2.0 and 4.0 where required
 - [ ] remove `Draft` from file name
 ### Send Slack message to team leads
 - [ ] copy the compiled Slack message
