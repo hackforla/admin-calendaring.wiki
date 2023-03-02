@@ -3,7 +3,7 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 ```
 ## Create Meeting Data Audit and Reconciliation Spreadsheet
-- [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview)
+- [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview)(open in new tabe)
 - [ ] select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 4.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
@@ -13,7 +13,7 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
    - choose `move icon` or `file menu item, Move` in the spreadsheet
    - use back arrow (top left)
    - choose `Starred`
-   - open the `Org Level Audits` folder
+   - open the project's or CoP's `Org Level Audits` folder (indicated by the project or CoP initials)
    - choose `Move here`
    - choose `Move`
 - [ ] Option 2
