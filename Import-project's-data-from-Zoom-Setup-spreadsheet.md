@@ -13,11 +13,11 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] search for your project name in the search bar
    - [ ] select your project name so that a checkmark appears next to it
    - [ ] select `OK`
-### copy sheet into resource 4.0
-   - [ ] right click on the `Schedule` sheet tab at the bottom
+### copy sheet into resource 4.0 (resource doesn't have to be opened)
+   - [ ] right click on the `Schedule` tab of Zoom Setup spreadsheet (tabs are at the bottom)
    - [ ] select `Copy to`
    - [ ] then select `Existing spreadsheet`
-   - [ ] in the window that opens up, type the name of resource 2.0 and press enter
+   - [ ] in the window that opens up, type the name of resource 4.0 and press enter
    - [ ] click on the file in the results
    - [ ] select `Insert`
    - [ ] then select `Open spreadsheet` in the pop up message
