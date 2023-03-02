@@ -3,7 +3,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Setup Automation Formulas
-- [ ] open resource 2.0 in a new window
+- [ ] open resource 4.0 in a new window
 - [ ] view side by side with the issue window
 ### Setup the Overall Audit Sheet
 #### Formatting
