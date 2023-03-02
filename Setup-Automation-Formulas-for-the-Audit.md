@@ -19,7 +19,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] x out of the `Data validation rules` panel
 #### Hide and Insert Columns
 - [ ] hide columns D, N, O, U and V
-- [ ] insert 4 columns to the right of column T 
+- [ ] insert 5 columns to the right of column T 
 - [ ] name column U `Auto Notes` 
 #### Add Formula
 - [ ] copy and paste the following formula in cell U2
