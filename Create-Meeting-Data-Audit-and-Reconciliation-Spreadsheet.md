@@ -3,7 +3,7 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 ```
 ## Create Meeting Data Audit and Reconciliation Spreadsheet
-- [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview)(open in new tabe)
+- [ ] go to [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) (open in new tab)
 - [ ] select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 4.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
