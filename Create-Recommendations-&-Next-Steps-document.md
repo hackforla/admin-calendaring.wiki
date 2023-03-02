@@ -4,7 +4,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 ## Create Recommendations & Next Steps document
-- [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview)
+- [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tabe)
 - [ ] Select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 3.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the name of the project or CoP you are performing the audit for
@@ -16,7 +16,7 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
    - choose `move icon` or `file menu item, Move` in the spreadsheet
    - use back arrow (top left)
    - choose `Starred`
-   - open the `Org Level Audits` folder
+   - open the project's or CoP's `Org Level Audits` folder (indicated by the project or CoP initials)
    - choose `Move here`
    - choose `Move`
 - [ ] Option 2
