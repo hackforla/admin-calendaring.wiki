@@ -37,7 +37,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] delete all empty rows except the last one
 ### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
 #### In Section 2
-- [ ] check that column A has been auto filled
+- [ ] check that column C, D and E have been auto filled
 - [ ] delete all empty rows except the last one
 - [ ] check that the values for column J changed to `YES`
 - [ ] check that the formula in column K is copied till the last filled row in this section
