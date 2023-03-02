@@ -19,7 +19,7 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 - [ ] open the `Org Level Audits` folder
 - [ ] choose `Move here`
 - [ ] choose `Move`
-#### Option 1
+#### Option 2
 - [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
 - [ ] use back arrow (top left)
 - [ ] choose `Shared Drives`
