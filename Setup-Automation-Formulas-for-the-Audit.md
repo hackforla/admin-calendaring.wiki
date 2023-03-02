@@ -94,7 +94,7 @@ Access the `Overall Audit` tab
 #### In column F,
 - [ ] add an `=` sign in F2
 - [ ] access the `Zoom Accounts Audit` tab
-- [ ] select the first cell in column J in Section 2
+- [ ] select the first cell in column J in Section 1
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 #### In column G,
