@@ -9,28 +9,28 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
 ### Move File to the `Org Level Audits` folder in the Project's or CoP's Drive
 Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
-#### Option 1
-- [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
-- [ ] use back arrow (top left)
-- [ ] choose `Starred`
-- [ ] open the `Org Level Audits` folder
-- [ ] choose `Move here`
-- [ ] choose `Move`
-#### Option 1
-- [ ] choose `move icon` or `file menu item, Move` in the spreadsheet
-- [ ] use back arrow (top left)
-- [ ] choose `Shared Drives`
-- [ ] open project drive
-- [ ] open folder inside project or CoP drive (with same name as project or CoP drive)
-- [ ] open the `Org Level Audits` folder
-- [ ] choose `Move here`
-- [ ] choose `Move`
+- [ ] Option 1
+   - choose `move icon` or `file menu item, Move` in the spreadsheet
+   - use back arrow (top left)
+   - choose `Starred`
+   - open the `Org Level Audits` folder
+   - choose `Move here`
+   - choose `Move`
+- [ ] Option 2
+   - choose `move icon` or `file menu item, Move` in the spreadsheet
+   - use back arrow (top left)
+   - choose `Shared Drives`
+   - open project drive
+   - open folder inside project or CoP drive (with same name as project or CoP drive)
+   - open the `Org Level Audits` folder
+   - choose `Move here`
+   - choose `Move`
 ### Paste the spreadsheet URL in the `Details` tab
 - [ ] copy the sheet URL starting from `https` till the `/` before `edit`
 - [ ] paste it into cell B7 in the `Details` tab of the spreadsheet
 ### Paste Slack audit URL in the `Details` tab
-- [ ] open resource 2.0
-- [ ] copy the document URL
+- [ ] right click on resource 2.0
+- [ ] copy the document URL (copy link address)
 - [ ] paste it into cell B5 in the `Details` tab of the spreadsheet
 ### Close Out this Task
 - [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
