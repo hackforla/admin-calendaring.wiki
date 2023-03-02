@@ -22,7 +22,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] select `Insert`
    - [ ] then select `Open spreadsheet` in the pop up message
 ### Remove irrelevant (other projects') data
-   - [ ] rename the `Copy of Schedule` sheet to `Overall Audit`
+   - [ ] in resource 4.0 (your project or CoP's audit spreadsheet), rename the `Copy of Schedule` sheet to `Overall Audit`
    - [ ] drag it to 2nd position (next to the `Details` tab)
    - [ ] select the green funnel next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Select All`
@@ -34,7 +34,7 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] under `Filter by values`, select `Select All`
    - [ ] select `OK`
 ### Undo the filter in Zoom Setup (resource 1.0)
-   - [ ] select `OK` in the `Sheet copied successfully` pop up message
+   - [ ] in resource 1.0 (the Zoom Setup spreadsheet), select `OK` in the `Sheet copied successfully` pop up message
    - [ ] select the green funnel next to `Project Name` in column A
    - [ ] under `Filter by values`, select `Select All`
    - [ ] select `OK`
