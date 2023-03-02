@@ -4,7 +4,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 ## Create Recommendations & Next Steps document
-- [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tabe)
+- [ ] go to [Template for Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tab)
 - [ ] Select `USE TEMPLATE` button
 - [ ] add the newly created document's link to resource 3.0
 - [ ] rename file by replacing `[Replace PROJECT NAME]` with the name of the project or CoP you are performing the audit for
