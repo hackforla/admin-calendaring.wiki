@@ -22,7 +22,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] insert 5 columns to the right of column T 
 - [ ] name column U `Auto Notes` 
 #### Add Formula
-- [ ] copy and paste the following formula in cell U2
+- [ ] copy and paste the following formula in cell U2, and copy it till the last row
 ```
 =IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A3,C2='Zoom Accounts Audit'!B3,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U3&Char(10)&'Zoom Accounts Audit'!L3&Char(10)&'Zoom Accounts Audit'!K23&Char(10)&'Slack Audit'!Y3&Char(10),"")
 ```
