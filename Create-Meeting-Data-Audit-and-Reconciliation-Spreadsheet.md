@@ -34,9 +34,9 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
 - [ ] paste it into cell B5 in the `Details` tab of the spreadsheet
 ### Paste Slack channel(s) in the `Details` tab
 - [ ] open resource 2.0
-- [ ] copy the channel name; including the `#`
+- [ ] copy the first channel name; including the `#`
 - [ ] paste it into cell B12 in the `Details` tab of the spreadsheet
-- [ ] repeat for all the channel names listed in resource 2.0 using commas as separators
+- [ ] repeat for all the channel names listed in resource 2.0, using commas to separate each channel name
 ### Close Out this Task
 - [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
 - [ ] Remove `status: needs audit spreadsheet` label
