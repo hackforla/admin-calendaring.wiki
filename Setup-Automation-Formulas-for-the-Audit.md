@@ -66,15 +66,15 @@ _You are done with this tab._
 
 ### Set up the `Zoom Accounts Audit` Sheet (This sheet is divided into 3 sections)
 #### In Section 1
-Filter out relevant project data
-- [ ] select the funnel next to `Team` in column G
-- [ ] under `Filter by values`, select `Select All`
+Delete all the data that is not related to your project from this sheet
+- [ ] select the down arrow next to `Team` in column H
+- [ ] under `Filter by values`, search for your project or CoP name or initials or short name*
 - [ ] unselect your project name so that the checkmark next to it disappears
 - [ ] select `OK`
-- [ ] select the data starting from A3 till column H and the last row above row 54 (till the green border of the filter)
+- [ ] select the data starting from the first cell in column A till the second last cell in column H, till the green border of the filter (do not cross over into Section 2)
 - [ ] right click and select `Delete selected rows`
 - [ ] select the funnel next to `Team` in column G
-- [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
+- [ ] under `Filter by values`, select `Select All` (only your project's name should appear
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 #### In Section 3
