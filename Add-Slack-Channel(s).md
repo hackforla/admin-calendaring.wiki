@@ -20,6 +20,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] update the Last Updated date in the footer
 ### Close out this task
 - [ ] check the box for `Add Slack channel(s)` in the Action items of this issue
+- [ ] remove `status: needs Slack channel(s)` label
 - [ ] close the tabs you just opened (wiki, document, Slack)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
