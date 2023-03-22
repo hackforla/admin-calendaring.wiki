@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] view side by side
 ### Get channel names
 - [ ] in Hack for LA's Slack workspace, search for the project or CoP channels in the search bar 
-   - use full name or initials
+   - use full name AND initials
    - there may be multiple channels, e.g. access-the-data, access-the-data-lead, so scroll down in the search results to make sure you get all the channels
 - [ ] count the number of channels 
 - [ ] go to resource 2.0, page 2
