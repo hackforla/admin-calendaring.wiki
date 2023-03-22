@@ -25,9 +25,15 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
    - open the `Org Level Audits` folder
    - choose `Move here`
    - choose `Move`
+_You should be on the `Details` tab off the spreadsheet after moving the file, but in case you are not, please access the `Details` tab of the spreadsheet_
 ### Paste the spreadsheet URL in the `Details` tab
-- [ ] copy the sheet URL starting from `https` till the `/` before `edit`
+- [ ] locate and copy the sheet URL starting from `https` till the `/` before `edit`
 - [ ] paste it into cell B7 in the `Details` tab of the spreadsheet
+### Add project name and initials
+- [ ] in cell B8, add the project name*
+- [ ] in cell B9, add the project initials*
+### Allow access to external spreadsheet
+- [ ] in cell B10, if there is an error `#REF!`, hover over it and select the green `Allow access` button
 ### Paste Slack audit URL in the `Details` tab
 - [ ] right click on resource 2.0
 - [ ] copy the document URL (copy link address)
