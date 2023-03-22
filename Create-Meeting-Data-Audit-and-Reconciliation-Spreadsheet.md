@@ -25,6 +25,7 @@ Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use
    - open the `Org Level Audits` folder
    - choose `Move here`
    - choose `Move`
+
 _You should be on the `Details` tab off the spreadsheet after moving the file, but in case you are not, please access the `Details` tab of the spreadsheet_
 ### Paste the spreadsheet URL in the `Details` tab
 - [ ] locate and copy the sheet URL starting from `https` till the `/` before `edit`
