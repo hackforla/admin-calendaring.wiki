@@ -81,8 +81,6 @@ Delete all the data that is not related to your project from this sheet
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
-#### In cell B1
-- [ ] add the cell number of the first auto filled cell in column B of Section 3
 #### In Section 1 again
 _In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3. It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)` of meetings that sound similar. Some cells may turn red, ignore that for now._
 - [ ] move the rows up or down to place a meeting in the right order
@@ -105,7 +103,8 @@ _In this step, formulas will be added_
 ```
 =TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(F4="", "", AND(F4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),5)<>F4), Categories!$H$24, TRUE, ""),IFS(C4="", "", AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),3)<>C4), Categories!$H$26, TRUE, ""))
 ```
-
+#### In cell B1
+- [ ] add the cell number of the first auto filled cell in column B of Section 3
 _You are done with this tab._
 
 ### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
