@@ -71,18 +71,19 @@ Delete all the data that is not related to your project from this sheet
 - [ ] under `Filter by values`, search for your project or CoP name or initials or short name*
 - [ ] unselect your project name so that the checkmark next to it disappears
 - [ ] select `OK`
-- [ ] select the data starting from the first cell in column A till the second last cell in column H, till the green border of the filter (do not cross over into Section 2)
+- [ ] select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2)
 - [ ] right click and select `Delete selected rows`
 - [ ] select the funnel next to `Team` in column G
-- [ ] under `Filter by values`, select `Select All` (only your project's name should appear
+- [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
 #### In Section 1 again
-- [ ] adjust the rows under column A (Name of Meeting in Zoom Account) to match the sequence of meetings under column B (Name of Meeting in Zoom Setup Spreadsheet) in Section 3
-   - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
+In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3
+- [ ] move the rows up or down to place a meeting in the right order
+- [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
 - [ ] add an `=` sign before the function in cell B2
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
