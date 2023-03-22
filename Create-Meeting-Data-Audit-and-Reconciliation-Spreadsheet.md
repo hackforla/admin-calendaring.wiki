@@ -41,7 +41,8 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
 - [ ] paste it into cell B5 in the `Details` tab of the spreadsheet
 ### Paste Slack channel(s) in the `Details` tab
 - [ ] open resource 2.0
-- [ ] copy the first channel name; including the `#`
+- [ ] view side by side with the `Details` tab of the spreadsheet
+- [ ] from resource 2.0, copy the first channel name; including the `#`
 - [ ] paste it into cell B12 in the `Details` tab of the spreadsheet
 - [ ] repeat for all the channel names listed in resource 2.0, using commas to separate each channel name
 ### Close Out this Task
