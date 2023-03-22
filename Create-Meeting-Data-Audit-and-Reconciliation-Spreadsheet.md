@@ -36,7 +36,7 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
 ### Allow access to external spreadsheet
 - [ ] in cell B10, if there is an error `#REF!`, hover over it and select the green `Allow access` button
 ### Paste Slack audit URL in the `Details` tab
-- [ ] right click on resource 2.0
+- [ ] right click on resource 2.0 in the main issue under `Resources/Instructions`
 - [ ] copy the document URL (copy link address)
 - [ ] paste it into cell B5 in the `Details` tab of the spreadsheet
 ### Paste Slack channel(s) in the `Details` tab
