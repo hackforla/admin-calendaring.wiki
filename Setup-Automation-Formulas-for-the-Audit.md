@@ -2,10 +2,13 @@
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ````
-## Setup Automation Formulas
+## Set up Automation Formulas
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side with the issue window
-### Setup the Overall Audit Sheet
+
+_You will be accessing different tabs in resource 3.0 during this process to set them up for the audit_
+
+### Set up the `Overall Audit` Sheet
 #### Formatting
 - [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
 - [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
@@ -30,7 +33,21 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!L4&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!M4&Char(10)&'Slack Audit'!AB3&Char(10),""))
 ```
-### Setup the Calendar Event Audit Sheet (This sheet is divided into 3 sections)
+_You are done with this tab_
+
+### Set up the `Next Steps` Sheet (This sheet is divided into 2 sections)
+#### In Section 1
+- [ ] select cell A3, select enter twice (the first meeting name should appear)
+- [ ] copy the formula till the last row with a meeting name
+- [ ] select cell B3, select enter twice (the error should disappear)
+- [ ] copy the formula till the last row with a meeting name
+- [ ] select cell B3, select enter twice (the error should disappear)
+- [ ] copy the formula till the last row with a meeting name
+- [ ] delete all rows without any meeting names except for one
+
+_You are done with this tab._
+
+### Set up the `Calendar Event Audit` Sheet (This sheet is divided into 3 sections)
 #### In Section 1
 - [ ] check that column A has been auto filled
    -  if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
@@ -41,16 +58,13 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] check that column W has been auto filled
 #### In Section 3
 - [ ] check that columns A,D,E,F,H and J have been auto filled
-- [ ] delete all empty rows except the last one
-### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
-#### In Section 2
-- [ ] check that column C, D and E have been auto filled
-- [ ] delete all empty rows except the last one
-- [ ] check that the values for column J changed to `YES`
-- [ ] check that the formula in column K is copied till the last filled row in this section
-#### In Section 3
-- [ ] check that the formula in column K is copied till the last row in this section
-### Setup the Zoom Accounts Audit Sheet (This sheet is divided into 3 sections)
+- [ ] delete all rows without any meeting names except for one
+#### In cell B1
+- [ ] add the cell number of the first auto filled cell in column A of Section 3
+
+_You are done with this tab._
+
+### Set up the `Zoom Accounts Audit` Sheet (This sheet is divided into 3 sections)
 #### In Section 1
 Filter out relevant project data
 - [ ] select the funnel next to `Team` in column G
@@ -74,7 +88,18 @@ Filter out relevant project data
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all empty rows except the last one
 - [ ] check that the formula in column L is copied till the last row in this section
-### Setup the Slack Audit sheet
+
+
+### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
+#### In Section 2
+- [ ] check that column C, D and E have been auto filled
+- [ ] delete all empty rows except the last one
+- [ ] check that the values for column J changed to `YES`
+- [ ] check that the formula in column K is copied till the last filled row in this section
+#### In Section 3
+- [ ] check that the formula in column K is copied till the last row in this section
+
+### Set up the `Slack Audit` sheet
 - [ ] access resource 2.0 
 - [ ] view side by side with the `Slack Audit` sheet
 - [ ] check that columns B through D have been auto filled
@@ -96,7 +121,8 @@ Please see the before and after screenshots below so you have an understanding o
   - [ ] copy columns B, C and D
   - [ ] paste it in column B for the next channel
 - [ ] after all channel names have been added, delete all empty rows except the last one
-### Add Remaining Formulas to Overall Audit Sheet
+
+### Add Remaining Formulas to `Overall Audit` Sheet
 Access the `Overall Audit` tab
 #### In column F,
 - [ ] add an `=` sign in F2
