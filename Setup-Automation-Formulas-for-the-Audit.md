@@ -77,19 +77,36 @@ Delete all the data that is not related to your project from this sheet
 - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
+- [ ] in column K, copy the formula till the last row with data
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
+#### In cell B1
+- [ ] add the cell number of the first auto filled cell in column B of Section 3
 #### In Section 1 again
-In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3
+_In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3. It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)` of meetings that sound similar. Some cells may turn red, ignore that for now._
 - [ ] move the rows up or down to place a meeting in the right order
 - [ ] if there is a meeting that is not listed in column A, add a missing row in it's place
+_In this step, formulas will be added_
 - [ ] add an `=` sign before the function in cell B2
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
-- [ ] delete all empty rows except the last one
-- [ ] check that the formula in column L is copied till the last row in this section
+- [ ] delete all rows without data except for one
+- [ ] paste the following formula in column K
+```
+=IFS(G4="", "", AND(G4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($G$4),5)=G4), "YES", TRUE, "NO")
 
+```
+- [ ] paste the following formula in column L and copy it till the last row with data
+```
+=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(F4="", "", AND(F4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),5)<>F4), Categories!$E$24, TRUE, ""),IFS(C4="", "", AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4), Categories!$E$26, TRUE, ""))
+```
+- [ ] paste the following formula in column M
+```
+=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(F4="", "", AND(F4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),5)<>F4), Categories!$H$24, TRUE, ""),IFS(C4="", "", AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),3)<>C4), Categories!$H$26, TRUE, ""))
+```
+
+_You are done with this tab._
 
 ### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
 #### In Section 2
