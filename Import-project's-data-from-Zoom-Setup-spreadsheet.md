@@ -1,3 +1,8 @@
+# Import project's data from Zoom Setup spreadsheet
+
+Copy the following block of instructions into a new comment on your issue and follow them.
+
+```
 ## Import project's data from Zoom Setup spreadsheet
 - [ ] open resource 1.0 in a new window
 - [ ] view side by side with the issue window
@@ -28,6 +33,7 @@
    - [ ] select `OK`
 ### Close out this task
 - [ ] remove `status: needs Zoom Setup data` label
-- [ ] check the box for Import project's data from Zoom Setup spreadsheet in the Action items of this issue
+- [ ] check the box for `Import project's data from Zoom Setup spreadsheet` in the Action items of this issue
 - [ ] close the tabs you just opened (wiki, spreadsheets)
 - [ ] hide this comment as RESOLVED, you are finished with this step
+```
