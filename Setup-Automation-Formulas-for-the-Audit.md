@@ -3,28 +3,32 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Setup Automation Formulas
-- [ ] open resource 4.0 in a new window
+- [ ] open resource 3.0 in a new window
 - [ ] view side by side with the issue window
 ### Setup the Overall Audit Sheet
 #### Formatting
-- [ ] change the header color to `#38761d` (the second to last green in the `Fill color` option)
-- [ ] change the header font color to white
 - [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
 - [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
-#### Remove Validation in Column S
-- [ ] select column S
+- [ ] remove the sheet filter by selecting the green funnel in the task bar
+#### Remove Validation in Column J
+- [ ] select column J
 - [ ] right click and select `Data Validation`
-- [ ] select the rule for column S
+- [ ] select the rule for column J in the panel that opens up
 - [ ] select `Remove Rule`
-- [ ] x out of the `Data validation rules` panel
+- [ ] select the `X` next to the `Data validation rules` at the top of the panel
 #### Hide and Insert Columns
-- [ ] hide columns D, N, O, U and V
-- [ ] insert 5 columns to the right of column T 
-- [ ] name column U `Auto Notes` 
+- [ ] hide columns D, L, M*
+- [ ] insert 6 columns to the right of column U
+- [ ] name column V `Auto Notes`
+- [ ] name column W `Changes Required`
 #### Add Formula
-- [ ] copy and paste the following formula in cell U2, and copy it till the last row
+- [ ] copy and paste the following formula in cell V2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
 ```
-=IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A3,C2='Zoom Accounts Audit'!B3,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U3&Char(10)&'Zoom Accounts Audit'!L3&Char(10)&'Zoom Accounts Audit'!K23&Char(10)&'Slack Audit'!Y3&Char(10),"")
+=TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U4&Char(10)&'Zoom Accounts Audit'!L4&Char(10)&'Slack Audit'!AA3&Char(10),""))
+```
+- [ ] copy and paste the following formula in cell W2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
+```
+=TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!L4&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!M4&Char(10)&'Slack Audit'!AB3&Char(10),""))
 ```
 ### Setup the Calendar Event Audit Sheet (This sheet is divided into 3 sections)
 #### In Section 1
