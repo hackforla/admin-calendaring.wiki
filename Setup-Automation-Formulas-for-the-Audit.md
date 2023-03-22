@@ -33,11 +33,14 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Setup the Calendar Event Audit Sheet (This sheet is divided into 3 sections)
 #### In Section 1
 - [ ] check that column A has been auto filled
-- [ ] Delete all empty rows except one
+   -  if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
+- [ ] delete all rows without any meeting names except for one
 - [ ] check that the values for column T changed to `YES`
-- [ ] check that the formula in column U is copied till the last filled row in this section
+- [ ] check that the formula in column U is copied till the last row with a meeting name in this section
+- [ ] check that the formula in column U is copied till the last row with a meeting name in this section
+- [ ] check that column W has been auto filled
 #### In Section 3
-- [ ] check that columns A,C,D,E,G and J have been auto filled
+- [ ] check that columns A,D,E,F,H and J have been auto filled
 - [ ] delete all empty rows except the last one
 ### Setup the hackforla.org-VRMS Sheet (This sheet is divided into 3 sections)
 #### In Section 2
