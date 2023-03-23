@@ -6,9 +6,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side with the issue window
 
-_You will be accessing different tabs in resource 3.0 during this process to set them up for the audit_
+_You will be accessing different /sheets/tabs in resource 3.0 during this process to set them up for the audit_
 
 ### Set up the `Overall Audit` Sheet
+Access the `Overall Audit` tab
 #### Formatting
 - [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
 - [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
@@ -36,6 +37,7 @@ _You will be accessing different tabs in resource 3.0 during this process to set
 _You are done with this tab_
 
 ### Set up the `Next Steps` Sheet (This sheet is divided into 2 sections)
+Access the `Next Steps` tab
 #### In Section 1
 - [ ] select cell A3, select enter twice (the first meeting name should appear)
 - [ ] copy the formula till the last row with a meeting name
@@ -48,6 +50,7 @@ _You are done with this tab_
 _You are done with this tab._
 
 ### Set up the `Calendar Event Audit` Sheet (This sheet is divided into 3 sections)
+Access the `Calendar Event Audit` tab
 #### In Section 1
 - [ ] check that column A has been auto filled
    -  if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
@@ -65,6 +68,7 @@ _You are done with this tab._
 _You are done with this tab._
 
 ### Set up the `Zoom Accounts Audit` Sheet (This sheet is divided into 3 sections)
+Access the `Zoom Accounts Audit` tab
 #### In Section 1
 Delete all the data that is not related to your project from this sheet
 - [ ] select the down arrow next to `Team` in column H
@@ -115,6 +119,7 @@ _In this step, formulas will be added_
 _You are done with this tab._
 
 ### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
+Access the `hackforla.org-VRMS` tab
 #### In Section 2
 - [ ] check that column C, D, E and F have been auto filled
 - [ ] delete all rows without data except for one
@@ -126,6 +131,7 @@ _You are done with this tab._
 _You are done with this tab._
 
 ### Set up the `Slack Audit` sheet
+Access the `Slack Audit` tab
 #### In Section 1
 - [ ] check that columns B through F have been auto filled
 - [ ] add channel names to column A
@@ -155,54 +161,54 @@ _You are done with this tab._
 
 ### Add Remaining Formulas to `Overall Audit` Sheet
 Access the `Overall Audit` tab
-#### In column F,
-- [ ] add an `=` sign in F2
+#### In column N,
+- [ ] add an `=` sign in N2
 - [ ] access the `Zoom Accounts Audit` tab
 - [ ] select the first cell in column J in Section 1
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column G,
-- [ ] add an `=` sign in G2
+#### In column O,
+- [ ] add an `=` sign in O2
 - [ ] access the `Zoom Accounts Audit` tab
-- [ ] select cell A3
+- [ ] select cell A4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column H,
-- [ ] add an `=` sign H2
+#### In column P,
+- [ ] add an `=` sign P2
 - [ ] access the `Calendar Events Audit` tab
-- [ ] select cell B3
+- [ ] select cell B4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column I,
-- [ ] add an `=` sign I2
+#### In column Q,
+- [ ] add an `=` sign Q2
 - [ ] access the `Calendar Events Audit` tab
-- [ ] select cell C3
+- [ ] select cell C4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column J,
-- [ ] copy and paste the following formula in cell J2
+#### In column R,
+- [ ] copy and paste the following formula in cell R2*
 ```
-=IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES",'Slack Audit'!E3)
-```
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column K,
-- [ ] copy and paste the following formula in cell K2
-```
-=TEXTJOIN(",",TRUE,IF('Slack Audit'!E3="YES",'Slack Audit'!F3,""),IF('Slack Audit'!I3="YES",'Slack Audit'!J3,""),IF('Slack Audit'!M3="YES",'Slack Audit'!N3,""),IF('Slack Audit'!Q3="YES",'Slack Audit'!R3,""),IF('Slack Audit'!U3="YES",'Slack Audit'!V3,""))
+=IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES","NO")
 ```
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column L,
-- [ ] add an `=` sign L2
+#### In column S,
+- [ ] copy and paste the following formula in cell S2*
+```
+=TEXTJOIN(",",TRUE,IF('Slack Audit'!G3="YES",'Slack Audit'!H3,""),IF('Slack Audit'!K3="YES",'Slack Audit'!L3,""),IF('Slack Audit'!O3="YES",'Slack Audit'!P3,""),IF('Slack Audit'!S3="YES",'Slack Audit'!T3,""),IF('Slack Audit'!W3="YES",'Slack Audit'!X3,""))
+```
+- [ ] press `Enter` to save
+- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
+#### In column T,
+- [ ] add an `=` sign T2
 - [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell F4
+- [ ] select cell G
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column M,
-- [ ] add an `=` sign M2
+#### In column U,
+- [ ] add an `=` sign U2
 - [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell G4
+- [ ] select cell H4
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 ### Close out this task
