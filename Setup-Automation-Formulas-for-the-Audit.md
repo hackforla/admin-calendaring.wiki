@@ -97,11 +97,12 @@ _In this step, formulas will be added_
 ```
 - [ ] paste the following formula in column L and copy it till the last row with data
 ```
-=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(F4="", "", AND(F4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),5)<>F4), Categories!$E$24, TRUE, ""),IFS(C4="", "", AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4), Categories!$E$26, TRUE, ""))
+=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$E$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$E$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$E$26,TRUE,""))
 ```
 - [ ] paste the following formula in column M
 ```
-=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(F4="", "", AND(F4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),5)<>F4), Categories!$H$24, TRUE, ""),IFS(C4="", "", AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),3)<>C4), Categories!$H$26, TRUE, ""))
+=TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$H$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$H$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$H$26,TRUE,""))
+
 ```
 #### In cell B1
 - [ ] add the cell number of the first auto filled cell in column B of Section 3
