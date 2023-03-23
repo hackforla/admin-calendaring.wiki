@@ -4,19 +4,20 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ```
 ## Perform Calendar Event Audit
-### View the team's calendar
+### Access the team's calendar
   - [ ] if you are the pm on the project, open the project's email account and go to the calendar
   - [ ] Else, if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
     - [ ] access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
-- [ ] open resource 4.0 in a new window
+- [ ] open resource 3.0 in a new window
 - [ ] view side by side
 ### Access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
+_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match._
 #### In Section 1
-- [ ] record the data for each unique event from the project's calendar that matches the meeting in column A
+- [ ] fill out columns B through S, skipping columns I and K for each meeting in column A
    - to fill out column J `Zoom Account`, use the following: 
       - if the Zoom account is not mentioned, select `Unknown`
       - if you know that it is a team member's personal account, select `Personal`
-      - if the link starts with: `https://us02web.zoom.us/j/4451450308?`, select `Bonnie's Zoom`
+      - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
    - if any meeting in column A is not on the project's calendar,
       - [ ] select "NO" in column B
 #### In Section 2
