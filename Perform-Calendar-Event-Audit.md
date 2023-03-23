@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Access the `Calendar Event Audit` tab (There are 3 sections in this sheet)
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match._
 #### In Section 1
-- [ ] fill out columns B through S, skipping columns I and K for each meeting in column A
+- [ ] for each meeting in column A, fill out columns B through S (skip columns I and K) using the information on the team's calendar
    - to fill out column J `Zoom Account`, use the following: 
       - if the Zoom account is not mentioned, select `Unknown`
       - if you know that it is a team member's personal account, select `Personal`
@@ -21,7 +21,7 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
    - if any meeting in column A is not on the project's calendar,
       - [ ] select "NO" in column B
 #### In Section 2
-- [ ] fill out columns B through S, skipping columns I and K for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] fill out columns C through S (skip columns I and K) for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
 ### Close out this task
 - [ ] check the box for `Perform Calendar Event Audit` in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
