@@ -90,7 +90,7 @@ _In this step, formulas will be added_
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all rows without data except for one
-- [ ] paste the following formula in column K
+- [ ] paste the following formula in column K and copy it till the last row with data
 ```
 =IFS(G4="", "", AND(G4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($G$4),5)=G4), "YES", TRUE, "NO")
 
