@@ -111,16 +111,17 @@ _In this step, formulas will be added_
 ```
 #### In cell B1
 - [ ] add the cell number of the first auto filled cell in column B of Section 3
+
 _You are done with this tab._
 
 ### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
 #### In Section 2
-- [ ] check that column C, D and E have been auto filled
-- [ ] delete all empty rows except the last one
+- [ ] check that column C, D, E and F have been auto filled
+- [ ] delete all rows without data except for one
 - [ ] check that the values for column J changed to `YES`
-- [ ] check that the formula in column K is copied till the last filled row in this section
+- [ ] check that the formula in columns K and L is copied till the last filled row in this section
 #### In Section 3
-- [ ] check that the formula in column K is copied till the last row in this section
+- [ ] check that the formula in column K and L is copied till the last row in this section
 
 ### Set up the `Slack Audit` sheet
 - [ ] access resource 2.0 
