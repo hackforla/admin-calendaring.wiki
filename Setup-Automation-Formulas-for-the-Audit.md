@@ -123,27 +123,26 @@ _You are done with this tab._
 #### In Section 3
 - [ ] check that the formula in column K and L is copied till the last row in this section
 
+_You are done with this tab._
+
 ### Set up the `Slack Audit` sheet
-- [ ] access resource 2.0 
-- [ ] view side by side with the `Slack Audit` sheet
-- [ ] check that columns B through D have been auto filled
-#### Add channel name(s)
+#### In Section 1
+- [ ] check that columns B through F have been auto filled
+- [ ] add channel names to column A
+_ For this step, we will be pasting data from the `Details` sheet into column A of the `Slack Audit` sheet repeatedly. The number of repetitions will be equal to the number of Slack channels minus one as the first channel name is already pasted in. Channel names can be found under cell B14 (`Slack Channel Names`)._
+
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
 <details>
   <summary>Before</summary>
-  <img src="https://user-images.githubusercontent.com/75643389/217612904-35d48283-0517-4bd4-9be0-71c7b9f36b3f.png">
+  <img src="https://user-images.githubusercontent.com/75643389/227306195-4d4eaf5a-0feb-4eac-b01e-f6c9fa776b3d.png">
 </details> 
 <details>
   <summary>After</summary>
  <img src="https://user-images.githubusercontent.com/75643389/217613450-46c90375-087c-408b-acd2-4c7148e68f1d.png">
 </details>
 
-- repeat the following steps for every channel name in resource 2.0
-  - [ ] copy the channel name and paste it in the appropriate row in column A in the `Slack Audit` sheet (e.g. [Replace channelname1] will be replaced with the first channel name in resource 2.0)
-  - [ ] copy the channel name in column A  for each meeting name
-  - [ ] delete the extra [Replace channelname[#]] rows if any
-  - [ ] copy columns B, C and D
-  - [ ] paste it in column B for the next channel
+- [ ] 
+
 - [ ] after all channel names have been added, delete all empty rows except the last one
 
 ### Add Remaining Formulas to `Overall Audit` Sheet
