@@ -21,7 +21,7 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
    - if any meeting in column A is not on the project's calendar,
       - [ ] select "NO" in column B
 #### In Section 2
-- [ ] add meetings that are on the calendar but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] fill out columns B through S, skipping columns I and K for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
 ### Close out this task
 - [ ] check the box for `Perform Calendar Event Audit` in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
