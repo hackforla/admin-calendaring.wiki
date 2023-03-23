@@ -9,10 +9,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access https://www.hackforla.org/projects
 - [ ] locate your project card and access the project's page
 - [ ] copy the URL
-- [ ] on the `Details` sheet in resource 4.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
+- [ ] on the `Details` sheet in resource 3.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
 #### Add meeting data
 - [ ] access the project's page
-- [ ] access the `hackforla.org/VRMS` tab in resource 4.0 (There are 3 sections in this sheet)
+- [ ] access the `hackforla.org/VRMS` tab in resource 3.0 (There are 3 sections in this sheet)
 - [ ] view side by side
 #### In Section 1
 - [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the project's page
@@ -23,8 +23,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] add data (start from column D) for meeting that are on the project's page but not in column C of Section 2
    - [ ] copy and paste each meeting in this section into Section 2 of the `Next Steps` tab, under `hackforla.org/VRMS` , adding additional rows if needed
 ### CoP specific steps
-- [ ] open resource 4.0
-- [ ] on the Details sheet in resource 4.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
+- [ ] open resource 3.0
+- [ ] on the Details sheet in resource 3.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
 #### Add meeting data
 - [ ] open the URL https://www.hackforla.org/communities-of-practice
 - [ ] find the CoP
