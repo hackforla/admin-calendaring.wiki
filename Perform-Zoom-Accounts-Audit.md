@@ -5,20 +5,15 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Perform Zoom Accounts Audit
 ### Open resources
-- [ ] open resource 4.0 in a new window
+- [ ] open resource 3.0 in a new window
 - [ ] view side by side
-- [ ] access the `Zoom Accounts Audit` tab (There are 3 sections in this sheet)
+#### Access the `Zoom Accounts Audit` tab (There are 3 sections in this sheet)
+_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the Zoom accounts being used by the team. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match._
 #### In Section 1
-- column J
-  - [ ] update with `YES` for meetings in column A
-  - [ ] update with `NO` for blanks in column A
-- column K
-  - [ ] update with `YES` for meeting in column A if true
-  - [ ] update with `NO` for meeting in column A if false
-  - [ ] leave blank for blanks in column A
+In this section the data has already been verified using formulas, so you can move on to Section 2.
 #### In Section 2
-- [ ] add meetings that appear in `Section 1` but not in `Section 3: Data Pulled from Zoom Setup Spreadsheet` (leave column B blank)
-   - [ ] copy and paste each meeting in this section into Section 2 of the `Next Steps` tab, under `Zoom Accounts` , adding additional rows if needed
+- [ ] in the first cell of column A, copy the name of meetings that appear in column A of Section 1 with no corresponding data in column B and I of Section 1
+- [ ] fill out columns C through G for this meeting
 ### Close out this task
 - [ ] check the box for `Perform Zoom Accounts Audit` in the Action items of this issue
 - [ ] remove `status: needs Zoom accounts audit` label
