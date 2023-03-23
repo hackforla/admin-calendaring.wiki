@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Perform hackforla.org/VRMS Audit
 ### project specific steps
-- [ ] open resource 4.0
+- [ ] open resource 3.0
 - [ ] access https://www.hackforla.org/projects
 - [ ] locate your project card and access the project's page
 - [ ] copy the URL
