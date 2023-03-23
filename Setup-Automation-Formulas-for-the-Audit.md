@@ -138,11 +138,17 @@ Please see the before and after screenshots below so you have an understanding o
 </details> 
 <details>
   <summary>After</summary>
- <img src="https://user-images.githubusercontent.com/75643389/217613450-46c90375-087c-408b-acd2-4c7148e68f1d.png">
+ <img src="https://user-images.githubusercontent.com/75643389/227311711-eb3854fe-3889-4ee5-a000-3f17495ec3a1.png">
 </details>
 
-- [ ] 
-
+- [ ] in the `Slack Audit` sheet, copy the channel name in cell A3 till the last cell with corresponding data in column B (each meeting name in column B should have the same channel name in column A)
+- [ ] repeat the following for each remaining channel name
+   - [ ] copy the channel name from the `Details` tab and paste it into the next empty cell in column A of the `Slack Audit` sheet
+   - [ ] copy the same channel name into the cells below as many times as the first channel name/number of meetings in column B
+- [ ] paste the following formula in the first empty cell in column B and copy it till the last row with corresponding data in column A
+```
+=IFERROR(FILTER(B3:F3,OFFSET(A3,ROW()-ROW(A3),0)<>"",OFFSET(A3,ROW()-ROW(A3),0)<>A3),"")
+```
 - [ ] after all channel names have been added, delete all empty rows except the last one
 
 ### Add Remaining Formulas to `Overall Audit` Sheet
