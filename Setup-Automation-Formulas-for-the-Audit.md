@@ -212,7 +212,8 @@ Access the `Overall Audit` tab
 - [ ] press `Enter` to save
 - [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 ### Close out this task
-- [ ] check the box for Setup Automation Formulas for the Audit in the Action items of this issue
+- [ ] check the box for `Setup Automation Formulas for the Audit` in the Action items of this issue
+- [ ] remove `status: needs automation formulas` label
 - [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ````
