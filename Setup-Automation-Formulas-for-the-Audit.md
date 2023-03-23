@@ -149,7 +149,9 @@ Please see the before and after screenshots below so you have an understanding o
 ```
 =IFERROR(FILTER(B3:F3,OFFSET(A3,ROW()-ROW(A3),0)<>"",OFFSET(A3,ROW()-ROW(A3),0)<>A3),"")
 ```
-- [ ] after all channel names have been added, delete all empty rows except the last one
+- [ ] after all channel names have been added, - [ ] delete all rows without data except for one
+
+_You are done with this tab._
 
 ### Add Remaining Formulas to `Overall Audit` Sheet
 Access the `Overall Audit` tab
