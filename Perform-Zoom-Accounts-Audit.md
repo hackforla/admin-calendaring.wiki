@@ -12,7 +12,7 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 #### In Section 1
 In this section the data has already been verified using formulas, so you can move on to Section 2.
 #### In Section 2
-- [ ] in the first cell of column A, copy the name of meetings that appear in column A of Section 1 with no corresponding data in column B and I of Section 1
+- [ ] starting with the first cell of column A, copy the name of meetings that appear in column A of Section 1 with no corresponding data in column B and I of Section 1
 - [ ] fill out columns C through G for this meeting
 ### Close out this task
 - [ ] check the box for `Perform Zoom Accounts Audit` in the Action items of this issue
