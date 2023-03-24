@@ -14,6 +14,5 @@
 - [Reconcile the Slack Audit Document with the Slack Audit Sheet](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-Slack-Audit-Document-with-the-Slack-Audit-Sheet)
 
 #### Recommendations and next steps
-- [Create Recommendations & Next Steps document](https://github.com/hackforla/admin-calendaring/wiki/Create-Recommendations-&-Next-Steps-document)
 - [Add recommendations](https://github.com/hackforla/admin-calendaring/wiki/Add-recommendations)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
