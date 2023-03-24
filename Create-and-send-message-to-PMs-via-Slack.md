@@ -7,10 +7,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Create Post Audit Messaging Document
 - [ ] go to [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tab)
 - [ ] select `USE TEMPLATE` button
-
-
-- [ ] access the `Next Steps` tab
-- [ ] in column C, `Action Required`, add the appropriate recommendation from the list below
+- [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
 ### Customize Slack message
 - [ ] open resource 3.0
 - [ ] update Last Updated date in the footer
