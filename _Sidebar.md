@@ -15,4 +15,4 @@
 
 #### Recommendations and next steps
 - [Add recommendations](https://github.com/hackforla/admin-calendaring/wiki/Add-recommendations)
-- [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
+- [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)](https://github.com/hackforla/admin-calendaring/wiki/Create-and-send-message-to-PMs-via-Slack)
