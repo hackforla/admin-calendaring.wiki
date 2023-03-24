@@ -4,10 +4,10 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Create and send message to PMs via Slack
+### Create a comment on the audit issue
+- [ ] in the empty comment below this one, add the following paste the following `### Post Audit Messaging`
 ### Create Post Audit Messaging Document
-- [ ] go to [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tab)
-- [ ] select `USE TEMPLATE` button
-- [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
+- [ ] go to [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/edit) (open in new tab)
 ### Customize Slack message
 - [ ] open resource 3.0
 - [ ] update Last Updated date in the footer
