@@ -1,9 +1,9 @@
-# Add recommendations
+# Create and send message to PMs via Slack -WIP
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
 ````
-## Add recommendations
+## Create and send message to PMs via Slack
 ### Review audit results
 - [ ] open resource 4.0
 - [ ] access the `Next Steps` tab
