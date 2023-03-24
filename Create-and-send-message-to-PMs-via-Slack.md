@@ -4,34 +4,13 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Create and send message to PMs via Slack
-### Review audit results
-- [ ] open resource 4.0
+### Create Post Audit Messaging Document
+- [ ] go to [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tab)
+- [ ] select `USE TEMPLATE` button
+
+
 - [ ] access the `Next Steps` tab
 - [ ] in column C, `Action Required`, add the appropriate recommendation from the list below
-```
-Update Meeting Titles
-```
-```
-Update Calendar Invites
-```
-```
-Update VRMS
-```
-```
-Update Slack channels
-```
-```
-Update Zoom Setup spreadsheet & Zoom accounts
-```
-```
-Cancel a meeting permanently
-```
-```
-Reconcile the meetings in Section 2 by updating/deleting the mentioned occurrences
-```
-```
-None
-```
 ### Customize Slack message
 - [ ] open resource 3.0
 - [ ] update Last Updated date in the footer
