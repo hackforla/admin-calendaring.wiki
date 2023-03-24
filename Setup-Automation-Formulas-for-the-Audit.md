@@ -20,17 +20,20 @@ Access the `Overall Audit` tab
 - [ ] select the rule for column J in the panel that opens up
 - [ ] select `Remove Rule`
 - [ ] select the `X` next to the `Data validation rules` at the top of the panel
-#### Hide and Insert Columns
-- [ ] hide columns D, L, M*
-- [ ] insert 6 columns to the right of column U
-- [ ] name column V `Auto Notes`
-- [ ] name column W `Changes Required`
+#### Insert Columns
+- [ ] insert 6 columns to the right of column M
+   - press `CTRL` and select cells H1 through M1
+   - select `Insert` in the menu
+   - select  click and select `Columns`
+   - `Insert 6 columns right`
+- [ ] name column N `Auto Notes`
+- [ ] name column O `Changes Required`
 #### Add Formula
-- [ ] copy and paste the following formula in cell V2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
+- [ ] copy and paste the following formula in cell N2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U4&Char(10)&'Zoom Accounts Audit'!L4&Char(10)&'Slack Audit'!AA3&Char(10),""))
 ```
-- [ ] copy and paste the following formula in cell W2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
+- [ ] copy and paste the following formula in cell O2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!L4&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!M4&Char(10)&'Slack Audit'!AB3&Char(10),""))
 ```
@@ -160,58 +163,6 @@ Please see the before and after screenshots below so you have an understanding o
 
 _You are done with this tab._
 
-### Add Remaining Formulas to `Overall Audit` Sheet
-Access the `Overall Audit` tab
-#### In column N,
-- [ ] add an `=` sign in N2
-- [ ] access the `Zoom Accounts Audit` tab
-- [ ] select the first cell in column J in Section 1
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column O,
-- [ ] add an `=` sign in O2
-- [ ] access the `Zoom Accounts Audit` tab
-- [ ] select cell A4
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column P,
-- [ ] add an `=` sign P2
-- [ ] access the `Calendar Events Audit` tab
-- [ ] select cell B4
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column Q,
-- [ ] add an `=` sign Q2
-- [ ] access the `Calendar Events Audit` tab
-- [ ] select cell C4
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column R,
-- [ ] copy and paste the following formula in cell R2*
-```
-=IF(OR('Slack Audit'!E3="YES",'Slack Audit'!I3="YES",'Slack Audit'!M3="YES",'Slack Audit'!Q3="YES",'Slack Audit'!U3="YES"),"YES","NO")
-```
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column S,
-- [ ] copy and paste the following formula in cell S2*
-```
-=TEXTJOIN(",",TRUE,IF('Slack Audit'!G3="YES",'Slack Audit'!H3,""),IF('Slack Audit'!K3="YES",'Slack Audit'!L3,""),IF('Slack Audit'!O3="YES",'Slack Audit'!P3,""),IF('Slack Audit'!S3="YES",'Slack Audit'!T3,""),IF('Slack Audit'!W3="YES",'Slack Audit'!X3,""))
-```
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column T,
-- [ ] add an `=` sign T2
-- [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell G
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
-#### In column U,
-- [ ] add an `=` sign U2
-- [ ] access the `hackforla.org-VRMS` tab
-- [ ] select cell H4
-- [ ] press `Enter` to save
-- [ ] copy the formula down to the last row by dragging the tiny blue box at the end of the cell all the way down
 ### Close out this task
 - [ ] check the box for `Setup Automation Formulas for the Audit` in the Action items of this issue
 - [ ] remove `status: needs automation formulas` label
