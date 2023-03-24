@@ -28,7 +28,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Reconcile the Slack Audit Document with the Slack Audit Sheet](https://github.com/hackforla/admin-calendaring/wiki/Reconcile-the-Slack-Audit-Document-with-the-Slack-Audit-Sheet)
 
 #### Recommendations and next steps
-- [Create and send message to PMs via Slack](https://github.com/hackforla/admin-calendaring/wiki/Create-Recommendations-&-Next-Steps-document)
+- [Create and send message to PMs via Slack](https://github.com/hackforla/admin-calendaring/wiki/Create-and-send-message-to-PMs-via-Slack)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
 
 ## Documents and Resources specific to this project
