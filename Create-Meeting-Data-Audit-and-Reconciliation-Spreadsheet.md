@@ -49,8 +49,8 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
 - [ ] repeat for all the channel names listed in resource 2.0, using commas to separate each channel name
 - [ ] check the `Table of Contents` on page 1 of resource 2.0 to make sure all the channel names have been pasted into cell B12
 ### Close Out this Task
-- [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
-- [ ] Remove `status: needs audit spreadsheet` label
+- [ ] check the box for `Create and send message to PMs via Slack` in the Action items of this issue
+- [ ] Remove `status: needs post audit messaging` label
 - [ ] close the tabs you just opened (wiki, spreadsheet and document)
 - [ ] hide this comment as RESOLVED, you are finished with this step
 ```
