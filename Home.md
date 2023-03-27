@@ -32,7 +32,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
 
 ## Calendaring How Tos
-#### [Update Meeting Titles]
+#### [Update Meeting Titles](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles)
 #### [Update Calendar Invites]()
 #### [Update VRMS]()
 #### [Update Slack channels]()
