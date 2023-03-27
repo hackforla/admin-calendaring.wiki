@@ -34,10 +34,10 @@ This wiki has info about what we are doing and instructions on how to do specifi
 ## Calendaring How Tos
 - [Update Meeting Titles](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles)
 - [Update Calendar Invites](https://github.com/hackforla/admin-calendaring/wiki/Update-Calendar-Invites)
-- [Update VRMS]()
-- [Update Slack channels]()
-- [Update Zoom Setup spreadsheet & Zoom accounts]()
-- [Cancel a meeting permanently]()
+- [Update VRMS](https://github.com/hackforla/admin-calendaring/wiki/Update-VRMS)
+- [Update Slack channels](https://github.com/hackforla/admin-calendaring/wiki/Update-Slack-channels)
+- [Update Zoom Setup spreadsheet & Zoom accounts](https://github.com/hackforla/admin-calendaring/wiki/Update-Zoom-Setup-spreadsheet-&-Zoom-accounts)
+- [Cancel a meeting permanently](https://github.com/hackforla/admin-calendaring/wiki/Cancel-a-meeting-permanently)
 
 ## Documents and Resources specific to this project
 - [All Projects Initiatives Google Drive, Calendar folder](https://drive.google.com/drive/u/0/folders/1OD68M1nKovKCs3RievrUi5XRXboWmce4)
