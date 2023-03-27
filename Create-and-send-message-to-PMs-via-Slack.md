@@ -7,9 +7,9 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Create a comment on the audit issue
 - [ ] in the empty comment below this one, paste the following `### Post Audit Messaging` heading
 - [ ] select the green `Comment` button
+- [ ] copy the `### Post Audit Messaging` comment link
 ### Paste comment link in Meeting Data Audit and Reconciliation
 - [ ] open resource 3.0 (in a new tab)
-- [ ] copy the `### Post Audit Messaging` comment link below 
 - [ ] paste it into cell B11 in the `Details` tab
 ### Create Post Audit Messaging Document
 _In this step, you will create a customized message to send to the PMs of the project informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the appropriate messages shown in the previews and paste them into the `Post Audit Messaging` comment and Slack._
