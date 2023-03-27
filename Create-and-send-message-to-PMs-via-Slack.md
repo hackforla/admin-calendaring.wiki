@@ -13,7 +13,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] paste it into cell B11 in the `Details` tab
 ### Create Post Audit Messaging Document
 - [ ] open [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/edit) (open in new tab)
-- [ ] in the right side panel, select the mail merge icon ![image](https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png)
+- [ ] in the right side panel, select the mail merge icon <img src="https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png" width="200" height="200">
 
 ### Customize Slack message
 - [ ] open resource 3.0
