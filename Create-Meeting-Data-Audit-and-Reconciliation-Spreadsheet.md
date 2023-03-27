@@ -47,7 +47,7 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
    - Use the links under `OUTLINE` on the left to access the section/page for each channel name for ease of copying
 - [ ] paste it into cell B12 in the `Details` tab of the spreadsheet
 - [ ] select `Enter` to save
-- [ ] repeat for all the channel names listed in resource 2.0, using commas to separate each channel name
+- [ ] repeat for all the channel names listed in resource 2.0, using commas w/o spaces to separate each channel name
 - [ ] check the `Table of Contents` on page 1 of resource 2.0 to make sure all the channel names have been pasted into cell B12
 ### Close Out this Task
 - [ ] check the box for `Create and send message to PMs via Slack` in the Action items of this issue
