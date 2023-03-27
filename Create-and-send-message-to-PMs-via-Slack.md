@@ -20,7 +20,7 @@ _In this step, you will create a customized message to send to the PMs of the pr
    - choose `SELECT` next to `Select recipients`
    - type/paste the name of resource 3.0 in the search bar and select enter
    - link the spreadsheet by double clicking on the name or  choosing `SELECT`
-   - select the down arrow under `Selected sheet` and select `MailMergeData`
+   - in the right side panel, select the down arrow under `Selected sheet` and select `MailMergeData`
    - select `NEXT`
    - *DO NOT select `SEND EMAILS`*
    - select `Preview`
