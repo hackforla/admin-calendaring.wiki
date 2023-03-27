@@ -5,25 +5,17 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Review team feedback and respond
 ### Review 
-- [ ] check all actions taken as reported by the team (which may include some or all of the following)
-  - [ ] updated Zoom Setup spreadsheet
-  - [ ] updated Zoom account(s)
-  - [ ] opened VRMS ticket for updates (add link to ticket from [vrms issues](https://github.com/hackforla/VRMS/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature%3A+meeting+time+change+ticket%22))
-#### if all information is accurate
-   - [ ] remove 
-      - [ ] `status: waiting on team feedback` label
-      - [ ] `recommendations` label
-   - [ ] add `status: no further action needed` label
-   - [ ] check the box for Review team feedback and respond in the Action items of this issue
-   - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
-   - [ ] unassign yourself
-   - [ ] close this issue
-#### if there are still discrepancies
-   - [ ] open resource 4.0
-   - [ ] compile a message
-   - [ ] copy the message and reach out via Slack again
-   - [ ] paste the message in this comment
-   - [ ] check the box for Review team feedback and respond in the Action items of this issue
-   - [ ] close the tabs you may have opened (wiki, spreadsheet, Zoom accounts, VRMS repo)
-   - [ ] hide this comment as RESOLVED, you are finished with this step
+- [ ] open resource 3.0
+- [ ] access the `Next Steps` tab in resource 3.0
+- [ ] review column F (`Updated`)
+- if `Updated` is checked for all
+### Close out this task
+- [ ] check the box for `Review team feedback and respond` in the Action items of this issue
+- [ ] remove `status: waiting on team feedback` label
+- [ ] close the tabs you just opened (wiki, spreadsheet)
+- [ ] unassign yourself
+- [ ] close this issue
+- if `Updated` is checked for all
+### Send message to PMs on Slack
+- 
 ```
