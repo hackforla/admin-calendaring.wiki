@@ -31,6 +31,14 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Create and send message to PMs via Slack](https://github.com/hackforla/admin-calendaring/wiki/Create-and-send-message-to-PMs-via-Slack)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
 
+## Calendaring How Tos
+#### [Update Meeting Titles]()
+#### [Update Calendar Invites]
+#### [Update VRMS]()
+#### [Update Slack channels]()
+#### [Update Zoom Setup spreadsheet & Zoom accounts]()
+#### [Cancel a meeting permanently]()
+
 ## Documents and Resources specific to this project
 - [All Projects Initiatives Google Drive, Calendar folder](https://drive.google.com/drive/u/0/folders/1OD68M1nKovKCs3RievrUi5XRXboWmce4)
 - [CAL: Active Project List](https://docs.google.com/spreadsheets/d/1ROrkkvvRXHlaTw18V3Ts5tml9KPUm4DasAMyeKgCTR4/) - restricted to people who have access to the folder above (see prerequisites above)
