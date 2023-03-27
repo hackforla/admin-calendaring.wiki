@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ````
 ## Create and send message to PMs via Slack
 ### Create a comment on the audit issue
-- [ ] in the empty comment below this one, add the following paste the following `### Post Audit Messaging` heading
+- [ ] in the empty comment below this one, paste the following `### Post Audit Messaging` heading
 - [ ] select the green `Comment` button
 ### Paste comment link in Meeting Data Audit and Reconciliation
 - [ ] open resource 3.0 (in a new tab)
