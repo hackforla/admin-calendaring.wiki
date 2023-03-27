@@ -1,4 +1,4 @@
-# Create and send message to PMs via Slack -WIP
+# Create and send message to PMs via Slack
 
 Copy the following block of instructions into a new comment on your issue and follow them.
 
