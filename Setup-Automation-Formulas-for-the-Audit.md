@@ -84,7 +84,6 @@ Delete all the data that is not related to your project from this sheet
 - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
-- [ ] in column K, copy the formula till the last row with data
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
