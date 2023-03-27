@@ -18,7 +18,8 @@ Copy the following block of instructions into a new comment on your issue and fo
    - [ ] select `Insert`
    - [ ]  select `OK` in the `Sheet copied successfully` pop up message
 ### Remove irrelevant (other projects') data
-   - [ ] access resource 3.0 and rename the `Copy of Schedule` sheet to `Overall Audit` (use the arrows next to the tab names and scroll right to find the sheet)
+   - [ ] open resource 3.0
+   - [ ] rename the `Copy of Schedule` sheet to `Overall Audit` (use the arrows next to the tab names and scroll right to find the sheet)
    - [ ] drag it to 2nd position (after the `Details` tab)
    - [ ] select the white down arrow next to `Project Name` in column A
    - [ ] under `Filter by values`, search for your project or CoP name
