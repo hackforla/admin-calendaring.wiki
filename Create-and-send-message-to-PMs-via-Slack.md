@@ -12,7 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 (in a new tab)
 - [ ] paste it into cell B11 in the `Details` tab
 ### Create Post Audit Messaging Document
-_In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste them into the `Post Audit Messaging` comment and then Slack._
+_In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste it into the `Post Audit Messaging` comment and then Slack._
 - [ ] create the message
    - open [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/edit) (open in new tab)
    - in the right side panel, select the mail merge icon <img src="https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png" width="20" height="20">
