@@ -33,7 +33,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 ## Calendaring How Tos
 #### [Update Meeting Titles](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles)
-#### [Update Calendar Invites]()
+#### [Update Calendar Invites](https://github.com/hackforla/admin-calendaring/wiki/Update-Calendar-Invites)
 #### [Update VRMS]()
 #### [Update Slack channels]()
 #### [Update Zoom Setup spreadsheet & Zoom accounts]()
