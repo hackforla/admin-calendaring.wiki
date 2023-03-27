@@ -13,7 +13,7 @@ Access the `Overall Audit` tab
 #### Formatting
 - [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
 - [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
-- [ ] remove the sheet filter by selecting the green funnel in the task bar
+- [ ] remove the sheet filter by selecting the green funnel in the tool bar
 #### Remove Validation in Column J
 - [ ] select column J
 - [ ] right click and select `Data Validation`
