@@ -7,10 +7,8 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 1.0 in a new window
 - [ ] view side by side with the issue window
 ### Copy the name of resource 3.0 (your project or CoP's audit spreadsheet)
-- [ ] access https://drive.google.com/drive/starred (open in new tab)
-- [ ] look for the `Org Level Audits` folder that belongs to the project or CoP and access it
-- [ ] find resource 3.0 in the folder and access it
-- [ ] copy the file name
+- [ ] go to the Resources/Instructions section of the main issue
+- [ ] copy the name of resource 3.0 (leave out the resource number)
 ### Import sheet into resource 3.0
    - [ ] access the Zoom Setup spreadsheet and right click on the `Schedule` tab of (tabs are at the bottom)
    - [ ] select `Copy to`
