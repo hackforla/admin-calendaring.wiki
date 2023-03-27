@@ -35,7 +35,7 @@ _In this step, you will create a customized message to send to the PMs of the pr
 - [ ] paste the copied message
 - [ ] send the message
 ### Close out this task
-- [ ] - [ ] check the box for `Create and send message to PMs via Slack` in the Action items of this issue
+- [ ] check the box for `Create and send message to PMs via Slack` in the Action items of this issue
 - [ ] remove `status: needs post audit messaging` label
 - [ ] move the issue to the 'Questions/Review' on the project board
 - [ ] close the tabs you just opened (wiki, document and spreadsheet)
