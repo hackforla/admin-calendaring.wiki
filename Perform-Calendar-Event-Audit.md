@@ -21,7 +21,7 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
       - if you know that it is a team member's personal account, select `Personal`
       - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
 #### In Section 2
-- [ ] fill out columns C through S (skip columns I and K) for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+- [ ] for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`, fill out columns C through S (skip columns I and K) 
 ### Close out this task
 - [ ] check the box for `Perform Calendar Event Audit` in the Action items of this issue
 - [ ] remove `status: needs calendar event audit` label
