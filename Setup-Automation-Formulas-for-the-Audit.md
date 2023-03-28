@@ -78,7 +78,7 @@ Delete all the data that is not related to your project from this sheet
 - [ ] under `Filter by values`, search for your project or CoP name or initials or short name*
 - [ ] unselect your project name so that the checkmark next to it disappears
 - [ ] select `OK`
-- [ ] select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2)
+- [ ] select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2 or column I)
 - [ ] right click and select `Delete selected rows`
 - [ ] select the funnel next to `Team` in column G
 - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
