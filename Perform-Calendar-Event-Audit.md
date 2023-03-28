@@ -14,7 +14,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
 #### In Section 1
-_In this section, you will match meetings in the Zoom Setup spreadsheet with the team's calendar and add relevant data._
+_You will match meetings in the Zoom Setup spreadsheet with the team's calendar and add relevant data._
 - [ ] for each meeting in column A, fill out columns B through S (skip columns I and K) using the information on the team's calendar for the matching meeting
    - if any meeting in column A is not on the team's calendar, fill only column B by selecting "NO"
    - to fill out column J `Zoom Account`, use the following: 
@@ -22,7 +22,7 @@ _In this section, you will match meetings in the Zoom Setup spreadsheet with the
       - if you know that it is a team member's personal account, select `Personal`
       - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
 #### In Section 2
-_In this section, you will determine if there are meetings on the team's calendar that are not in the Zoom Setup spreadsheet and add relevant data._
+_You will determine if there are meetings on the team's calendar that are not in the Zoom Setup spreadsheet and add relevant data._
 - [ ] for meetings that appear on the team's calendar but are not in `Section 3: Data Pulled from Zoom Setup Spreadsheet`, fill out columns C through S (skip columns I and K) 
 
 ### Close out this task
