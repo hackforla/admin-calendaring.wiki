@@ -5,7 +5,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ```
 ## Perform hackforla.org/VRMS Audit
 
-### Project specific steps
+### Project specific steps (scroll down for CoP specific steps)
 #### Open Resource(s)
 - [ ] open resource 3.0
 - [ ] access https://www.hackforla.org/projects
@@ -36,7 +36,7 @@ _You will determine if there are meetings on the project's page that are not in 
 - [ ] on the Details sheet in resource 3.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
 
 #### Access the `hackforla.org-VRMS` tab (There are 3 sections in this sheet)
-_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
+_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the CoP's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
 
 #### In Section 1
