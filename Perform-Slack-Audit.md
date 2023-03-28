@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 2.0
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
-### Gather data
+### Gather meeting data from Slack
 Repeat for each channel name in resource 2.0
 - [ ] in Hack for LA's Slack workspace, search for the channel name
 - collect the following data for the channel (if you are not a member of the channel, you can join temporarily to collect the data and then leave)
@@ -53,7 +53,8 @@ Repeat for each channel name in resource 2.0
 - [ ] update the Last Updated date in the footer
 - [ ] remove `Draft` from the file name
 ### Close out this task
-- [ ] check the box for `Perform Slack Audit` in the Action items of this issue
+_You are done with all the steps in this task. You will now close it out in the main body of the issue._
+- [ ] check the box for `Perform Slack Audit` in the `Audit` action items of this issue
 - [ ] remove the `status: needs Slack audit` label
 - [ ] reminder: if you are not the PM on the project leave all the Slack channels you joined after the audit is complete ([Slack: Leave a channel](https://github.com/hackforla/admin/wiki/Slack:-Leave-a-channel))
 - [ ] close the tabs you just opened (wiki, document, Slack)
