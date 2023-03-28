@@ -41,7 +41,8 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 #### In Section 3 
 - [ ] fill out columns D through I for meetings that appear on the CoP's page but are not in column C of Section 1
 ### Close out this task
-- [ ] check the box for `Perform hackforla.org/VRMS Audit` in the Action items of this issue
+_You are done with all the steps in this task. You will now close it out in the main body of the issue._
+- [ ] check the box for `Perform hackforla.org/VRMS Audit` in the `Audit` action items of this issue
 - [ ] remove the `status: needs hackforla.org/VRMS audit` label
 - [ ] close the tabs you just opened (wiki, spreadsheet, website)
 - [ ] hide this comment as RESOLVED, you are finished with this step
