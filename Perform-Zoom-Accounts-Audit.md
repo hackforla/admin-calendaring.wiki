@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 ### Access the `Zoom Accounts Audit` tab (There are 3 sections in this sheet)
 _The audit has been performed for this sheet using the automation formulas. You will confirm that the generated results are accurate._
 #### In Section 1
-- [ ] Confirm that there are no `#REF!` or `#N/A` errors. (contact Admin via Slack in the #admin channel if there are)
+- [ ] Confirm that there are no `#REF!` or `#N/A` errors. (contact Admin via Slack in the #admin channel if there are any)
 #### In Section 2
 _In this section, if there are no discrepancies between meeting in the Zoom Setup spreadsheet and the Zoom accounts, then `#N/A` are expected to appear throughout the first row._
 - [ ] Confirm that there are no `#REF!` errors. (contact Admin via Slack in the #admin channel if there are any)
