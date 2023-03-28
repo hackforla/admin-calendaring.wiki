@@ -9,6 +9,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side
 ### Access the `Slack Audit` tab (There are 2 sections in this sheet)
+_You will 
 #### In Section 1
 - [ ] repeat for each channel
    - [ ] repeat for each meeting in channel
@@ -18,7 +19,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 #### In Section 2
 - repeat for each meeting in any channel in resource 2.0 that is not mentioned in column B of Section 1
   - [ ] add the channel name
-  - [ ] leave columns B,C and D blank and add available data about the meeting (columns G to Z)
+  - [ ] leave columns C through F blank and add available data about the meeting (columns G to Z)
 
 ### Close out this task
 _You are done with all the steps in this task. You will now close it out in the main body of the issue._
