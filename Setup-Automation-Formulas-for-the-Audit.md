@@ -147,6 +147,7 @@ Access the `Slack Audit` tab
 #### In Section 1
 - [ ] check that columns B through F have been auto filled
 - [ ] add channel names to column A
+
 _ For this step, we will be pasting data from the `Details` sheet into column A of the `Slack Audit` sheet repeatedly. The number of repetitions will be equal to the number of Slack channels minus one as the first channel name is already pasted in. Channel names can be found under cell B14 (`Slack Channel Names`)._
 
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
