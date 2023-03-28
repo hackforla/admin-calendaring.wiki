@@ -84,15 +84,19 @@ Delete all the data that is not related to your project from this sheet
 - [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
+
+_Ignore Section 2 for now_
+
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
 #### In Section 1 again
 _In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3. It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
 - [ ] move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
-- [ ] move the rows that have data in column A but not in column B to the end
 - [ ] add a row for a meeting that is not listed in column A but appears in column B of Section 3
+
 _Next, formulas will be added_
+
 - [ ] add an `=` sign before the function in cell B2
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
