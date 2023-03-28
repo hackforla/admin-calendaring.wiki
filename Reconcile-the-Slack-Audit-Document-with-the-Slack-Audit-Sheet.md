@@ -6,10 +6,9 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Reconcile the Slack Audit Document with the Slack Audit Sheet
 ### Open Resources
 - [ ] open resource 4.0 in a new tab
-   - [ ] access the `Slack Audit` tab (There are 2 sections in this sheet)
 - [ ] open resource 2.0 in a new window
 - [ ] view side by side
-### Perform Reconciliation
+### Access the `Slack Audit` tab (There are 2 sections in this sheet)
 #### In Section 1
 - [ ] repeat for each channel
    - [ ] repeat for each meeting in channel
