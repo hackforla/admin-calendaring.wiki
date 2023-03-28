@@ -163,7 +163,7 @@ Please see the before and after screenshots below so you have an understanding o
 - [ ] in the `Slack Audit` sheet, copy the channel name in cell A3 till the last cell with corresponding data in column B (each meeting name in column B should have the same channel name in column A)
 - [ ] repeat the following for each remaining channel name
    - [ ] copy the next channel name from the `Details` tab and paste it into the next empty cell in column A of the `Slack Audit` sheet. As a reminder Channel names can be found under cell B14 (`Slack Channel Names`).
-   - [ ] copy the same channel name till the last cell with corresponding data in column B (each meeting name in column B should have the same channel name in column A)
+   - [ ] copy the same channel name into the cells below to match the number of meetings (e.g. if there are 9 meetings, the channel name should be repeated 9 times)
 - [ ] paste the following formula in the first empty cell in column B and copy it till the last row with corresponding data in column A
 ```
 =IFERROR(FILTER(B3:F3,OFFSET(A3,ROW()-ROW(A3),0)<>"",OFFSET(A3,ROW()-ROW(A3),0)<>A3),"")
