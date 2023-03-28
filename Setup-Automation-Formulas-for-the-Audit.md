@@ -85,7 +85,8 @@ Delete all the data that is not related to your project from this sheet
 - [ ] select `OK`
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 
-_Ignore Section 2 for now_
+#### In Section 2
+_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, the values in this section will keep changing. Please ignore them. If by the last action item for this tab, there are still `#N/A` errors, that is expected.
 
 #### In Section 3
 - [ ] check that column B through H have been auto filled
@@ -95,12 +96,15 @@ _In this step, the meeting names in column A of Section 1 will be moved around t
 - [ ] move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
 - [ ] add a row for a meeting that is not listed in column A but appears in column B of Section 3
 
-_Next, formulas will be added_
+_Next, formulas will be added. As you go through these steps, some cells may turn red. That is expected_
 
 - [ ] add an `=` sign before the function in cell B2
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all rows without data except for one
+
+_If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete_
+
 - [ ] paste the following formula in column J and copy it till the last row with data
 ```
 =IF(A4<>"","YES","NO")
