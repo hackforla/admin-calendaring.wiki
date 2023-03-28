@@ -9,24 +9,29 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 ### Gather meeting data from Slack
-_In this step, you will search for a channel name in Slack, copy the relevant data in that channel and paste it in resource 2.0, under the appropriate headings for each channel name. If you are not a member of the channel, you can join temporarily to collect the data and then leave._
-
+_In this step, you will search for a channel name in Slack, copy the relevant data in from the reminders, pins, bookmarks, description and topic of that channel and paste it in resource 2.0, under the appropriate headings for each channel name.
+Tips:
+- If you are not a member of the channel, you can join temporarily to collect the data and then leave
+- The pins and bookmarks appear on the bar under the channel name
+  - If there is no pin icon, then there are no pins and therefore, no data to collect
+  - If there are no bookmarks, the text `+ Add a bookmark` will appear and therefore, no data to collect_
 #### Repeat for every channel name in resource 2.0
 - [ ] in resource 2.0, locate and copy the channel name
 - [ ] in Hack for LA's Slack workspace, search for the channel name by pasting it in the search bar
 - collect the following data from the channel 
    - [ ] Reminders
-      - [ ] go to the channel
+      - [ ] in Slack, go to the channel
       - [ ] type `/remind list` in a comment and hit enter
       - [ ] copy the resulting text
-      - [ ] paste it under the `Reminders` for that channel
+      - [ ] in resource 2.0, paste it under the `Reminders` for that channel
       - [ ] write **none** if there's no data
    - [ ] Pins
-      - [ ] click on the pin icon in the top left of the channel window (no pin icon = no pins)
+      - [ ] in Slack, click on the pin icon
       - [ ] copy the messages
-      - [ ] paste under the Pins for that channel
+      - [ ] in resource 2.0, paste under the Pins for that channel
       - [ ] write **none** if there's no data
-  - [ ] Bookmarks (if there are any bookmarks in the channel, they will appear next to the pinned items)(3 dots = there are more)
+  - [ ] Bookmarks
+     - [ ] in Slack, 
      - [ ] write the name of the bookmark as it appears and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
      - [ ] right click on the bookmark, copy link and link it to the resource name you just wrote
   - [ ] Topic
