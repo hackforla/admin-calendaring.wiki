@@ -29,11 +29,11 @@ Access the `Overall Audit` tab
 - [ ] name column N `Auto Notes`
 - [ ] name column O `Changes Required`
 #### Add Formula
-- [ ] copy and paste the following formula in cell N2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
+- [ ] copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U4&Char(10)&'Zoom Accounts Audit'!L4&Char(10)&'Slack Audit'!AA3&Char(10),""))
 ```
-- [ ] copy and paste the following formula in cell O2, and copy it till the last row (select cell V2, hover over the small blue square, grab the `+` symbol and drag it till the last row)
+- [ ] copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!L4&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!M4&Char(10)&'Slack Audit'!AB3&Char(10),""))
 ```
