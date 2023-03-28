@@ -12,7 +12,7 @@ _The audit has been performed for this sheet using the automation formulas. You 
 #### In Section 1
 - [ ] Confirm that there are no `#REF!` or `#N/A` errors. (contact Admin via Slack in the #admin channel if there are any)
 #### In Section 2
-_In this section, if there are no discrepancies between meeting in the Zoom Setup spreadsheet and the Zoom accounts, then `#N/A` are expected to appear throughout the first row._
+_In this section, if there are no discrepancies between meeting in the Zoom Setup spreadsheet and the Zoom accounts, then `#N/A` errors are expected to appear throughout the first row._
 - [ ] Confirm that there are no `#REF!` errors. (contact Admin via Slack in the #admin channel if there are any)
 - [ ] Confirm that meetings with data in column A and no data in column B of Section 1 have been copied into this section, with values in column A, C, D, E, F, G and I.
 ### Close out this task
