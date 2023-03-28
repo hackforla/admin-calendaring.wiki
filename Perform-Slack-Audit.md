@@ -14,7 +14,12 @@ Tips:
 - If you are not a member of the channel, you can join temporarily to collect the data and then leave
 - The pins and bookmarks appear on the bar under the channel name
   - If there is no pin icon, then there are no pins and therefore, no data to collect
-  - If there are no bookmarks, the text `+ Add a bookmark` will appear and therefore, no data to collect_
+  - If there are no bookmarks, the text `+ Add a bookmark` will appear and therefore, no data to collect
+    - If there are 3 dots after a bookmark name, there are more bookmarks, so click on the dots for the remaining bookmark names
+    - If there are nested bookmarks, there will be a down arrow next to the main bookmark's name
+- The topic and description appear in a pop up window, which is accessed by selecting the down arrow next to the channel name
+   - If the text `Add a topic` appears under the `Topic` heading in the pop up window, there is no data to collect
+   - If the text `Add a description appears under the `Description` heading in the pop up window, there is no data to collect_
 #### Repeat for every channel name in resource 2.0
 - [ ] in resource 2.0, locate and copy the channel name
 - [ ] in Hack for LA's Slack workspace, search for the channel name by pasting it in the search bar
@@ -31,25 +36,29 @@ Tips:
       - [ ] in resource 2.0, paste under the Pins for that channel
       - [ ] write **none** if there's no data
   - [ ] Bookmarks
-     - [ ] in Slack, 
-     - [ ] write the name of the bookmark as it appears and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
-     - [ ] right click on the bookmark, copy link and link it to the resource name you just wrote
+     - [ ] in Slack, locate the bookmark(s)
+     - [ ] in resource 2.0, write the name of the bookmark as it appears and the resource type under the Bookmarks for that channel (e.g. Developer Meeting Tuesday - Zoom Link)
+       - for nested bookmarks, write the names as indented bullets
+     - [ ] in Slack, right click on the bookmark, copy link and link it to the resource name you just wrote
   - [ ] Topic
-     - [ ] select the down arrow next to the Slack channel name
-     - [ ] look for the section named Topic in the window that pops up
-     - [ ] copy the text (add topic/no text = no topic)
-     - [ ] paste under the Topic for that channel
+     - [ ] in Slack, select the down arrow next to the Slack channel name
+     - [ ] look for the section named `Topic` in the window that pops up
+     - [ ] copy the text
+     - [ ] in resource 2.0, paste under the Topic for that channel
      - [ ] for emojis
-        - [ ] right click on the emoji, copy image, paste it with corresponding topic
+        - [ ] in Slack, right click on the emoji, copy image
+        - [ ] in resource 2.0, paste it with corresponding topic
       - [ ] write **none** if there's no data
   - [ ] Description
-     - [ ] select the down arrow next to the Slack channel name
-     - [ ] look for the section named Description in the window that pops up
-     - [ ] copy the text (add description/no text = no description)
-     - [ ] paste under the Description for that channel
+     - [ ] in Slack, select the down arrow next to the Slack channel name
+     - [ ] look for the section named `Description` in the window that pops up
+     - [ ] copy the text
+     - [ ] in resource 2.0, paste under the Description for that channel
      - [ ] for emojis
-        - [ ] right click on the emoji, copy image, paste it with corresponding description
+        - [ ] in Slack right click on the emoji, copy image
+        - [ ] in resource 2.0, paste it with corresponding description
       - [ ] write **none** if there's no data
+#### Format resource 2.0
 - [ ] refresh the Table of Contents (TOC) on the first page
 - [ ] add the appropriate emojis to each category
    - [ ] go to the Legend on Page 1 of the document
