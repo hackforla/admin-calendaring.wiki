@@ -96,14 +96,14 @@ _In this step, the meeting names in column A of Section 1 will be moved around t
 - [ ] move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
 - [ ] add a row for a meeting that is not listed in column A but appears in column B of Section 3
 
-_Next, formulas will be added. As you go through these steps, some cells may turn red. That is expected_
+_Next, formulas will be added. As you go through these steps, some cells may turn red. That is expected._
 
 - [ ] add an `=` sign before the function in cell B2
 - [ ] press `Enter` at the end of the formula to save
 - [ ] check that the values for column I changed to `YES`
 - [ ] delete all rows without data except for one
 
-_If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete_
+_If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._
 
 - [ ] paste the following formula in column J and copy it till the last row with data
 ```
@@ -148,7 +148,7 @@ Access the `Slack Audit` tab
 - [ ] check that columns B through F have been auto filled
 - [ ] add channel names to column A
 
-_ For this step, we will be pasting data from the `Details` sheet into column A of the `Slack Audit` sheet repeatedly. The number of repetitions will be equal to the number of Slack channels minus one as the first channel name is already pasted in. Channel names can be found under cell B14 (`Slack Channel Names`)._
+_For this step, we will be pasting data from the `Details` sheet into column A of the `Slack Audit` sheet repeatedly. The number of repetitions will be equal to the number of Slack channels minus one as the first channel name is already pasted in. Channel names can be found under cell B14 (`Slack Channel Names`)._
 
 Please see the before and after screenshots below so you have an understanding of what needs to be done.
 <details>
