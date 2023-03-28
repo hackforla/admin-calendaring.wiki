@@ -46,7 +46,7 @@ Access the `Next Steps` tab
 - [ ] copy the formula till the last row with a meeting name
 - [ ] select cell B3, select enter twice (the error should disappear)
 - [ ] copy the formula till the last row with a meeting name
-- [ ] select cell B3, select enter twice (the error should disappear)
+- [ ] select cell C3, select enter twice (the error should disappear)
 - [ ] copy the formula till the last row with a meeting name
 - [ ] delete all rows without any meeting names except for one
 
