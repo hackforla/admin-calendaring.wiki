@@ -9,12 +9,12 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 ### Gather meeting data from Slack
-_In this step, you will search for a channel name in Slack, copy the relevant data in that channel and paste it in resource 2.0, under the appropriate headings for each channel name._
+_In this step, you will search for a channel name in Slack, copy the relevant data in that channel and paste it in resource 2.0, under the appropriate headings for each channel name. If you are not a member of the channel, you can join temporarily to collect the data and then leave._
 
 #### Repeat for every channel name in resource 2.0
 - [ ] in resource 2.0, locate and copy the channel name
 - [ ] in Hack for LA's Slack workspace, search for the channel name by pasting it in the search bar
-- collect the following data from the channel (if you are not a member of the channel, you can join temporarily to collect the data and then leave)
+- collect the following data from the channel 
    - [ ] Reminders
       - [ ] go to the channel
       - [ ] type `/remind list` in a comment and hit enter
