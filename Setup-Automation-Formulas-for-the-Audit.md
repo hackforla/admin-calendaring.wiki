@@ -135,6 +135,7 @@ Access the `hackforla.org-VRMS` tab
 - [ ] check that column C, D, E and F have been auto filled
 - [ ] delete all rows without data except for one
 - [ ] check that the values for column J changed to `YES`
+- [ ] delete all rows without any data except for one
 - [ ] check that the formula in columns K and L is copied till the last filled row in this section
 #### In Section 3
 - [ ] check that the formula in column K and L is copied till the last row in this section
