@@ -20,10 +20,12 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 #### In Section 1
 - [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the project's page
 #### In Section 2
-- [ ] for each meeting in column C, fill out columns D through I using the information on the project's page
+_You will match meetings in the Zoom Setup spreadsheet with the project's page and add relevant data._
+- [ ] for each meeting in column C, fill out columns G through I using the information on the project's page for the matching meeting
    - if any meeting in column C is not on the project's page, fill only column G by selecting "NO"
 #### In the Section 3
-- [ ] fill out columns D through I for meetings that appear on the project's page but are not in column C of Section 1
+_You will determine if there are meetings on the project's page that are not in the Zoom Setup spreadsheet and add relevant data.
+- [ ] fill out columns D through I (skip column G) for meetings that appear on the project's page but are not in column C of Section 1
 ### CoP specific steps
 - [ ] open resource 3.0
 - [ ] on the Details sheet in resource 3.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with `https://www.hackforla.org/communities-of-practice`
