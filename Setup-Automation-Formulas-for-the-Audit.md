@@ -3,6 +3,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Set up Automation Formulas
+### Open Resource(s)
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side with the issue window
 
