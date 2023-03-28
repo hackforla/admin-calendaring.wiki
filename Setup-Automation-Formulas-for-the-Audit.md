@@ -178,7 +178,9 @@ Please see the before and after screenshots below so you have an understanding o
 _You are done with this tab._
 
 ### Close out this task
-- [ ] check the box for `Setup Automation Formulas for the Audit` in the Action items of this issue
+_You are done with all the steps in this task. You will now close it out in the main body of the issue._
+
+- [ ] check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
 - [ ] remove `status: needs automation formulas` label
 - [ ] close the tabs you just opened (wiki, spreadsheet)
 - [ ] hide this comment as RESOLVED, you are finished with this step
