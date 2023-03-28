@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] open resource 3.0 in a new window
 - [ ] view side by side with the issue window
 
-_You will be accessing different sheets/tabs in resource 3.0 during this process to set them up for the audit_
+_You will be accessing different sheets/tabs in resource 3.0 during this process to set them up for the audit._
 
 ### Set up the `Overall Audit` Sheet
 Access the `Overall Audit` tab
