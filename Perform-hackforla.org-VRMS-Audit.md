@@ -12,7 +12,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] locate your project card and access the project's page
 - [ ] view side by side
 - [ ] copy the URL for your project's page
-- [ ] on the `Details` sheet in resource 3.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
+- [ ] on the `Details` sheet in resource 3.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with the URL
 #### Access the `hackforla.org-VRMS` tab (There are 3 sections in this sheet)
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
