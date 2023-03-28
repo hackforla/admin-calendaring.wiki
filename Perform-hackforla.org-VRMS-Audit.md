@@ -6,17 +6,17 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Perform hackforla.org/VRMS Audit
 
 ### Project specific steps
+#### Open Resource(s)
 - [ ] open resource 3.0
 - [ ] access https://www.hackforla.org/projects
 - [ ] locate your project card and access the project's page
 - [ ] copy the URL
 - [ ] on the `Details` sheet in resource 3.0, paste the URL in place of `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, B6
-#### Add meeting data
-_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match. Note: please ignore meeting where `Meeting Recurs` = `Does not repeat`._
-#### In Section 1
-- [ ] access the project's page
-- [ ] access the `hackforla.org/VRMS` tab in resource 3.0 (There are 3 sections in this sheet)
-- [ ] view side by side
+- [ ] view resource 3.0 and the project's page side by side
+#### Access the `hackforla.org-VRMS` tab (There are 3 sections in this sheet)
+_In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
+**Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
+
 #### In Section 1
 - [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the project's page
 #### In Section 2
