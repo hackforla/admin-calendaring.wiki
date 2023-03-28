@@ -64,7 +64,7 @@ Access the `Calendar Event Audit` tab
 - [ ] check that column W has been auto filled
 #### In Section 3
 - [ ] check that columns A,D,E,F,H and J have been auto filled
-- [ ] delete all rows without any meeting names except for one
+- [ ] delete all rows without any meeting names except for one (SHIFT+CRTL+down arrow will select all empty rows)
 #### In cell B1
 - [ ] add the cell number of the first auto filled cell in column A of Section 3
 
