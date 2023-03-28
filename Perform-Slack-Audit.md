@@ -9,7 +9,7 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 ### Gather meeting data from Slack
-_In this step, you will copy data from each of the Slack channels listed in resource 2.0 and paste it under the appropriate headings for each channel name, therefore, there will be a lot of switching between the two resources._
+_In this step, you will search for a channel name in Slack, copy the relevant data in that channel and paste it in resource 2.0, under the appropriate headings for each channel name._
 
 #### Repeat for every channel name in resource 2.0
 - [ ] in resource 2.0, locate and copy the channel name
