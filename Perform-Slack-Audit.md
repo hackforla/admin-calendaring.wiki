@@ -9,14 +9,17 @@ Copy the following block of instructions into a new comment on your issue and fo
 - [ ] access Hack for LA's Slack workspace through https://hackforla.slack.com/ (use the method you regularly use)
 - [ ] view side by side
 ### Gather meeting data from Slack
-Repeat for each channel name in resource 2.0
-- [ ] in Hack for LA's Slack workspace, search for the channel name
-- collect the following data for the channel (if you are not a member of the channel, you can join temporarily to collect the data and then leave)
+_In this step, you will copy data from each of the Slack channels listed in resource 2.0 and paste it under the appropriate headings for each channel name, therefore, there will be a lot of switching between the two resources._
+
+#### Repeat for every channel name in resource 2.0
+- [ ] in resource 2.0, locate and copy the channel name
+- [ ] in Hack for LA's Slack workspace, search for the channel name by pasting it in the search bar
+- collect the following data from the channel (if you are not a member of the channel, you can join temporarily to collect the data and then leave)
    - [ ] Reminders
       - [ ] go to the channel
       - [ ] type `/remind list` in a comment and hit enter
       - [ ] copy the resulting text
-      - [ ] paste it under the Reminders for that channel
+      - [ ] paste it under the `Reminders` for that channel
       - [ ] write **none** if there's no data
    - [ ] Pins
       - [ ] click on the pin icon in the top left of the channel window (no pin icon = no pins)
@@ -52,8 +55,10 @@ Repeat for each channel name in resource 2.0
     ![image](https://user-images.githubusercontent.com/37763229/209480470-10bf770c-9019-4651-ba64-97039fc70788.png)
 - [ ] update the Last Updated date in the footer
 - [ ] remove `Draft` from the file name
+
 ### Close out this task
 _You are done with all the steps in this task. You will now close it out in the main body of the issue._
+
 - [ ] check the box for `Perform Slack Audit` in the `Audit` action items of this issue
 - [ ] remove the `status: needs Slack audit` label
 - [ ] reminder: if you are not the PM on the project leave all the Slack channels you joined after the audit is complete 
