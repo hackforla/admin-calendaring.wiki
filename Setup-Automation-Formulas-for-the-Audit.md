@@ -15,7 +15,7 @@ Access the `Overall Audit` tab
 - [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
 - [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
 - [ ] remove the sheet filter by selecting the green funnel in the tool bar
-*SKIP* #### Remove Validation in Column J
+#### Remove Validation in Column J *SKIP*
 - [ ] select column J
 - [ ] right click and select `Data Validation`
 - [ ] select the rule for column J in the panel that opens up
