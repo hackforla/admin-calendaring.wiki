@@ -1,6 +1,6 @@
 # Add Slack Channel(s) to Slack Audit document
 
-Copy the following block of instructions into a new comment on your issue and select the green `Comment` button. Follow the instructions in the comment.
+Copy the following block of instructions into a new comment on your issue and select the green `Comment` button. Follow the instructions in newly created comment.
 
 ```
 ## Add Slack channels
