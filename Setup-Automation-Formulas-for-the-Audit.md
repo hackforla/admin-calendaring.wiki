@@ -87,8 +87,7 @@ Delete all the data that is not related to your project from this sheet
 - [ ] undo the sheet filter by selecting the green funnel in the tool bar
 
 #### In Section 2
-_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, the values in this section will keep changing. Please ignore them. If by the last action item for this tab, there are still `#N/A` errors, that is expected._
-
+_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
