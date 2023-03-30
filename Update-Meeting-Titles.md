@@ -24,5 +24,8 @@ In VRMS skip using the project name
   - the word meeting
   - name of team
 
-### Examples for how it's different than other places
+### Instructions on how to manage meeting times in VRMS
+[VRMS - How to Add/Edit Meeting Times](https://docs.google.com/presentation/d/1bv9QH-d5qKtFCaecgCvsv608IoeLIpHfW7cEEqijHyE/preview?slide=id.g20628192ba7_0_93)
+
+### Examples for how it's different from other places
 1. Example: A meeting called DS: Content on your calendar will be called Content on VRMS
