@@ -13,6 +13,5 @@ We strive to make the calendar invites informative to everyone who is invited.
 <summary>Sample Meeting Invite</summary>
 
 
-![image](https://user-images.githubusercontent.com/75643389/228907166-17c859e4-8e66-4f74-8a63-337ea953b3b6.png)
 </details>
 
