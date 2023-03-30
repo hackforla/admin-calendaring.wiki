@@ -9,8 +9,8 @@ We strive to make the calendar invites informative to everyone who is invited.
 1. All calendar invites for recurring meetings should be owned by the team calendar.  If you have a meeting that is on your calendar but is not showing up on the team calendar, then have the owner of the meeting [transfer team meeting in google calendar](https://github.com/hackforla/product-management/wiki/Google-Calendar:-Change-owner-of-calendar-invite)
 <details>
 
-    <summary>Sample Meeting Invite</summary>
-  ![image](https://user-images.githubusercontent.com/75643389/228907166-17c859e4-8e66-4f74-8a63-337ea953b3b6.png)
+<summary>Sample Meeting Invite</summary>
+![image](https://user-images.githubusercontent.com/75643389/228907166-17c859e4-8e66-4f74-8a63-337ea953b3b6.png)
 
 </details>
 
