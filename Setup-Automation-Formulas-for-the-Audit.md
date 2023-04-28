@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and se
 _You will be accessing different sheets/tabs in resource 2.0 during this process to set them up for the audit._
 
 ### Set up the `Overall Audit` Sheet
-In resource 2.0, access the `Overall Audit` tab and complete the following
+Access the `Overall Audit` tab and complete the following
 - [ ] Update formatting
    - change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
    - change the column name in Col E to `In Zoom Setup Spreadsheet`
@@ -31,29 +31,25 @@ In resource 2.0, access the `Overall Audit` tab and complete the following
 ```
 _You are done with this tab_
 
-### Set up the `Next Steps` Sheet (This sheet is divided into 2 sections)
-Access the `Next Steps` tab
-#### In Section 1
-- [ ] select cell A3, select enter twice (the first meeting name should appear)
-- [ ] copy the formula till the last row with a meeting name
-- [ ] select cell B3, select enter twice (the error should disappear)
-- [ ] copy the formula till the last row with a meeting name
-- [ ] select cell C3, select enter twice (the error should disappear)
-- [ ] copy the formula till the last row with a meeting name
-- [ ] delete all rows without any meeting names except for one
+### Set up the `Next Steps` Sheet 
+Access the `Next Steps` tab and complete the following
+- [ ] Set up `Section 1: Meeting Audit Results`
+   - delete all rows without any meeting names except for one
 
 _You are done with this tab._
 
 ### Set up the `Calendar Event Audit` Sheet (This sheet is divided into 3 sections)
-Access the `Calendar Event Audit` tab
-#### In Section 1
-- [ ] check that column A has been auto filled
-   -  if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
-- [ ] delete all rows without any meeting names except for one
-- [ ] check that the values for column T changed to `YES`
-- [ ] check that the formula in column U is copied till the last row with a meeting name in this section
-- [ ] check that the formula in column U is copied till the last row with a meeting name in this section
-- [ ] check that column W has been auto filled
+Access the `Calendar Event Audit` tab and complete the following
+- [ ] Set up `Section 1: Add meeting data from team calendar`
+   - check that column A has been auto filled
+     - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
+   - delete all rows without any meeting names except for one
+   - check that the values for column T changed to `YES`
+   - check that the formula in column U is copied till the last row with a meeting name in this section
+   - check that the formula in column U is copied till the last row with a meeting name in this section
+   - check that column W has been auto filled
+
+------>       Stopping here
 #### In Section 3
 - [ ] check that columns A,D,E,F,H and J have been auto filled
 - [ ] delete all rows without any meeting names except for one (SHIFT+CRTL+down arrow will select all empty rows)
