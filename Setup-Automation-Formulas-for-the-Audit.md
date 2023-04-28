@@ -77,21 +77,15 @@ Access the `Zoom Accounts Audit` tab and complete the following
    - under `Filter by values`, select `Select All` (only your project's name should appear)
    - select `OK`
    - undo the sheet filter by selecting the green funnel in the tool bar
-
-_In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3. It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
+- [ ] move the meeting names in column A of Section 1 up or down to match the sequence of meeting in column B of Section 3. _It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
   - move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
   - add a row for a meeting that is not listed in column A but appears in column B of Section 3
-
-_Next, formulas will be added. As you go through these steps, some cells may turn red. That is expected._
-
-  - add an `=` sign before the function in cell B2
-  - press `Enter` at the end of the formula to save
-  - check that the values for column I changed to `YES`
-  - delete all rows without data except for one
-
-_If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._
-
-  - paste the following formula in column J and copy it till the last row with data
+- [ ] add automation formulas. _As you go through these steps, some cells may turn red. That is expected.If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete.__
+   - add an `=` sign before the function in cell B2
+   - press `Enter` at the end of the formula to save
+   - check that the values for column I changed to `YES`
+   - delete all rows without data except for one
+ - paste the following formula in column J and copy it till the last row with data
 ```
 =IF(A4<>"","YES","NO")
 
