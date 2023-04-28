@@ -4,42 +4,43 @@ Copy the following block of instructions into a new comment on your issue and se
 
 ```
 ## Create Meeting Data Audit and Reconciliation Spreadsheet
-- [ ] open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) in a new tab
-- [ ] select `USE TEMPLATE` button
-- [ ] add the newly created document's link to resource 2.0
-- [ ] rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
-### Move File to the `Org Level Audits` folder in the project's or CoP's drive
+- [ ] Use the template to create a new document for your audit
+   - open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) in a new tab
+   - select `USE TEMPLATE` button
+   - add the newly created document's link to resource 2.0
+   - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
+- [ ]  Move File to the `Org Level Audits` folder in the project's or CoP's drive
 Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
-- [ ] Option 1
-   - choose `move icon` or `file menu item, Move` in the spreadsheet
-   - use back arrow (top left)
-   - choose `Starred`
-   - open the project's or CoP's `Org Level Audits` folder (indicated by the project or CoP initials)
-   - choose `Move here`
-   - choose `Move`
-- [ ] Option 2
-   - choose `move icon` or `file menu item, Move` in the spreadsheet
-   - use back arrow (top left)
-   - choose `Shared Drives`
-   - open project drive
-   - open folder inside project or CoP drive (with same name as project or CoP drive)
-   - open the `Org Level Audits` folder
-   - choose `Move here`
-   - choose `Move`
+- Option 1
+  - choose `move icon` or `file menu item, Move` in the spreadsheet
+  - use back arrow (top left)
+  - choose `Starred`
+  - open the project's or CoP's `Org Level Audits` folder (indicated by the project or CoP initials)
+  - choose `Move here`
+  - choose `Move`
+- Option 2
+  - choose `move icon` or `file menu item, Move` in the spreadsheet
+  - use back arrow (top left)
+  - choose `Shared Drives`
+  - open project drive
+  - open folder inside project or CoP drive (with same name as project or CoP drive)
+  - open the `Org Level Audits` folder
+  - choose `Move here`
+  - choose `Move`
 
 _You should be on the `Details` tab of the spreadsheet after moving the file, but in case you are not, please access the `Details` tab of the spreadsheet_
 
-### Paste the spreadsheet URL in the `Details` tab
-- [ ] locate and copy the sheet URL starting from `https` till the `/` before `edit`
-- [ ] paste it into cell B9 in the `Details` tab of the spreadsheet
-### Add project name and initials
-- [ ] in cell B10, add the project name*
-- [ ] in cell B11, add the project initials*
-### Allow access to external spreadsheet
-- [ ] in cell B12, if there is an error `#REF!`, hover over it and select the green `Allow access` button
-### Close Out this Task
-- [ ] check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
-- [ ] Remove `status: needs audit spreadsheet` label
-- [ ] close the tabs you just opened (wiki, spreadsheet and document)
-- [ ] hide this comment as RESOLVED, you are finished with this step
+- [ ] Paste the spreadsheet URL in the `Details` tab
+   - locate and copy the sheet URL starting from `https` till the `/` before `edit`
+   - paste it into cell B9 in the `Details` tab of the spreadsheet
+- [ ] add project name and initials in the `Details` tab
+   - in cell B10, add the project name*
+   - in cell B11, add the project initials*
+- [ ] Allow access to external spreadsheet
+   - in cell B12, if there is an error `#REF!`, hover over it and select the green `Allow access` button
+- [ ] Close Out this Task
+   - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
+   - Remove `status: needs audit spreadsheet` label
+   - close the tabs you just opened (wiki, spreadsheet and document)
+   - hide this comment as RESOLVED, you are finished with this step
 ```
