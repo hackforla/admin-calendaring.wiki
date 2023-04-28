@@ -63,6 +63,9 @@ _You are done with this tab._
 
 ### Set up the `Zoom Accounts Audit` Sheet
 Access the `Zoom Accounts Audit` tab and complete the following
+- [ ] Set up `Section 3: Data Pulled from Zoom Setup Spreadsheet`
+   - check that column B through H have been auto filled
+   - delete all empty rows except the last one
 - [ ] Set up `Section 1: Meeting data from Zoom accounts`
    - select the down arrow next to `Team` in column H
    - under `Filter by values`, search for your project or CoP name or initials
@@ -74,50 +77,47 @@ Access the `Zoom Accounts Audit` tab and complete the following
    - under `Filter by values`, select `Select All` (only your project's name should appear)
    - select `OK`
    - undo the sheet filter by selecting the green funnel in the tool bar
-- [ ] Set up `Section 2: Meetings that are in a Zoom account not in the Zoom Setup Spreadsheet`
-   - There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing.
-   - 
-#### In Section 3
-- [ ] check that column B through H have been auto filled
-- [ ] delete all empty rows except the last one
-#### In Section 1 again
+
 _In this step, the meeting names in column A of Section 1 will be moved around to match the sequence of meeting in column B of Section 3. It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
-- [ ] move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
-- [ ] add a row for a meeting that is not listed in column A but appears in column B of Section 3
+  - move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
+  - add a row for a meeting that is not listed in column A but appears in column B of Section 3
 
 _Next, formulas will be added. As you go through these steps, some cells may turn red. That is expected._
 
-- [ ] add an `=` sign before the function in cell B2
-- [ ] press `Enter` at the end of the formula to save
-- [ ] check that the values for column I changed to `YES`
-- [ ] delete all rows without data except for one
+  - add an `=` sign before the function in cell B2
+  - press `Enter` at the end of the formula to save
+  - check that the values for column I changed to `YES`
+  - delete all rows without data except for one
 
 _If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._
 
-- [ ] paste the following formula in column J and copy it till the last row with data
+  - paste the following formula in column J and copy it till the last row with data
 ```
 =IF(A4<>"","YES","NO")
 
 ```
-- [ ] paste the following formula in column K and copy it till the last row with data
+  - paste the following formula in column K and copy it till the last row with data
 ```
 =IFS(G4="", "", AND(G4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($G$4),5)=G4), "YES", TRUE, "NO")
 
 ```
-- [ ] paste the following formula in column L and copy it till the last row with data
+  - paste the following formula in column L and copy it till the last row with data
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$E$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$E$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$E$26,TRUE,"")))
 ```
-- [ ] paste the following formula in column M
+  - paste the following formula in column M
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$H$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$H$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$H$26,TRUE,"")))
 
 ```
-#### In cell B1
-- [ ] add the cell number of the first auto filled cell in column B of Section 3
+- [ ]  cell B1, add the cell number of the first cell with a meeting name in column B of Section 3
 
+- [ ] Set up `Section 2: Meetings that are in a Zoom account not in the Zoom Setup Spreadsheet`
+   _There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
+   - check that meeting names and related data from Section 1 with a meeting name in column A and no meeting name in column B has been moved to this section
 _You are done with this tab._
 
+------> here
 ### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
 Access the `hackforla.org-VRMS` tab
 #### In Section 2
