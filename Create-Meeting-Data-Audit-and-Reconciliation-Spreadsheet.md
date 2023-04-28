@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and se
    - add the newly created document's link to resource 2.0
    - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
 - [ ]  Move File to the `Org Level Audits` folder in the project's or CoP's drive
-Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2
+       _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2_
 - Option 1
   - choose `move icon` or `file menu item, Move` in the spreadsheet
   - use back arrow (top left)
