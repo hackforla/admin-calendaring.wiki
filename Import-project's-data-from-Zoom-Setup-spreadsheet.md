@@ -1,7 +1,6 @@
 # Import project's data from Zoom Setup spreadsheet
 
-Copy the following block of instructions into a new comment on your issue and follow them.
-
+Copy the following block of instructions into a new comment on your issue and select the green Comment button to create the comment. Follow the instructions in the comment you just created.
 ```
 ## Import project's data from Zoom Setup spreadsheet
 ### Copy the name of resource 2.0 (your project or CoP's audit spreadsheet)
