@@ -41,11 +41,11 @@ _You are done with this tab._
 ### Set up the `Calendar Event Audit` Sheet
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] Set up `Section 1: Add meeting data from team calendar`
+_There are automation formulas in this section and cells that have a formula are filled in light grey_
    - check that column A has been auto filled
      - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
    - delete all rows without any meeting names except for one
-*Cells with formulas in them will be filled with light grey*
-   - check that the formula in column B is copied till the last row with a meeting name in this section
+   - check that the formula in column B is copied till the last row with a meeting name in this section 
    - check that the formula in column J is copied till the last row with a meeting name in this section
    - check that the formula in column L is copied till the last row with a meeting name in this section
    - check that the formula in column Q is copied till the last row with a meeting name in this section
@@ -90,16 +90,16 @@ Access the `Zoom Accounts Audit` tab and complete the following
 =IF(A4<>"","YES","NO")
 
 ```
-   - paste the following formula in column K and copy it till the last row with data
+    - paste the following formula in column K and copy it till the last row with data
 ```
 =IFS(G4="", "", AND(G4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($G$4),5)=G4), "YES", TRUE, "NO")
 
 ```
-   - paste the following formula in column L and copy it till the last row with data
+    - paste the following formula in column L and copy it till the last row with data
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$E$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$E$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$E$26,TRUE,"")))
 ```
-   - paste the following formula in column M
+    - paste the following formula in column M
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$H$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$H$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$H$26,TRUE,"")))
 
@@ -107,7 +107,7 @@ Access the `Zoom Accounts Audit` tab and complete the following
 - [ ]  cell B1, add the cell number of the first cell with a meeting name in column B of Section 3
 
 - [ ] Set up `Section 2: Meetings that are in a Zoom account not in the Zoom Setup Spreadsheet`
-   _There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
+_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
    - check that meeting names and related data from Section 1 with a meeting name in column A and no meeting name in column B has been moved to this section
 _You are done with this tab._
 
