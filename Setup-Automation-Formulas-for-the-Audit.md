@@ -10,7 +10,7 @@ Copy the following block of instructions into a new comment on your issue and se
 _You will be accessing different sheets/tabs in resource 2.0 during this process to set them up for the audit._
 
 ### Set up the `Overall Audit` Sheet
-   - in resource 2.0, access the `Overall Audit` tab and complete the following
+In resource 2.0, access the `Overall Audit` tab and complete the following
 - [ ] Update formatting
    - change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
    - change the column name in Col E to `In Zoom Setup Spreadsheet`
