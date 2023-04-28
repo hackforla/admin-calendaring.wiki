@@ -44,37 +44,39 @@ Access the `Calendar Event Audit` tab and complete the following
    - check that column A has been auto filled
      - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
    - delete all rows without any meeting names except for one
-   - check that the values for column T changed to `YES`
-   - check that the formula in column U is copied till the last row with a meeting name in this section
-   - check that the formula in column U is copied till the last row with a meeting name in this section
-   - check that column W has been auto filled
-
------->       Stopping here
-#### In Section 3
-- [ ] check that columns A,D,E,F,H and J have been auto filled
-- [ ] delete all rows without any meeting names except for one (SHIFT+CRTL+down arrow will select all empty rows)
-#### In cell B1
-- [ ] add the cell number of the first auto filled cell in column A of Section 3
+_Cells with formulas in them will be filled with light grey_
+   - check that the formula in column B is copied till the last row with a meeting name in this section
+   - check that the formula in column J is copied till the last row with a meeting name in this section
+   - check that the formula in column L is copied till the last row with a meeting name in this section
+   - check that the formula in column Q is copied till the last row with a meeting name in this section
+   - check that the formula in column R is copied till the last row with a meeting name in this section
+   - check that the values for column U changed to `YES`
+   - check that the formula in column V is copied till the last row with a meeting name in this section
+   - check that the formula in column W is copied till the last row with a meeting name in this section
+   - check that column X has been auto filled
+- [ ] Set up `Section 3: Data Pulled From Zoom Setup Spreadsheet`
+   - check that columns A,D,E,F,H and J have been auto filled
+   - delete all rows without any meeting names except for one (SHIFT+CRTL+down arrow will select all empty rows)
+- [ ] In cell C1, add the cell number of the first cell with a meeting name in column A of Section 3
 
 _You are done with this tab._
 
-### Set up the `Zoom Accounts Audit` Sheet (This sheet is divided into 3 sections)
-Access the `Zoom Accounts Audit` tab
-#### In Section 1
-Delete all the data that is not related to your project from this sheet
-- [ ] select the down arrow next to `Team` in column H
-- [ ] under `Filter by values`, search for your project or CoP name or initials or short name*
-- [ ] unselect your project name so that the checkmark next to it disappears
-- [ ] select `OK`
-- [ ] select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2 or column I)
-- [ ] right click and select `Delete selected rows`
-- [ ] select the funnel next to `Team` in column G
-- [ ] under `Filter by values`, select `Select All` (only your project's name should appear)
-- [ ] select `OK`
-- [ ] undo the sheet filter by selecting the green funnel in the tool bar
-
-#### In Section 2
-_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
+### Set up the `Zoom Accounts Audit` Sheet
+Access the `Zoom Accounts Audit` tab and complete the following
+- [ ] Set up `Section 1: Meeting data from Zoom accounts`
+   - select the down arrow next to `Team` in column H
+   - under `Filter by values`, search for your project or CoP name or initials
+   - unselect your project name so that the checkmark next to it disappears
+   - select `OK`
+   - select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2 or column I)
+   - right click and select `Delete selected rows`
+   - select the funnel next to `Team` in column G
+   - under `Filter by values`, select `Select All` (only your project's name should appear)
+   - select `OK`
+   - undo the sheet filter by selecting the green funnel in the tool bar
+- [ ] Set up `Section 2: Meetings that are in a Zoom account not in the Zoom Setup Spreadsheet`
+   - There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing.
+   - 
 #### In Section 3
 - [ ] check that column B through H have been auto filled
 - [ ] delete all empty rows except the last one
@@ -126,40 +128,6 @@ Access the `hackforla.org-VRMS` tab
 - [ ] check that the formula in columns K and L is copied till the last filled row in this section
 #### In Section 3
 - [ ] check that the formula in column K and L is copied till the last row in this section
-
-_You are done with this tab._
-
-### Set up the `Slack Audit` sheet
-Access the `Slack Audit` tab
-#### In Section 1
-- [ ] check that columns B through F have been auto filled
-- [ ] add channel names to column A
-
-_For this step, we will be pasting data from the `Details` sheet into column A of the `Slack Audit` sheet repeatedly. The number of repetitions will be equal to the number of Slack channels minus one as the first channel name is already pasted in. Channel names can be found under cell B14 (`Slack Channel Names`)._
-
-Please see the before and after screenshots below so you have an understanding of what needs to be done.
-<details>
-  <summary>Before</summary>
-  <img src="https://user-images.githubusercontent.com/75643389/227306195-4d4eaf5a-0feb-4eac-b01e-f6c9fa776b3d.png">
-</details> 
-<details>
-  <summary>After</summary>
- <img src="https://user-images.githubusercontent.com/75643389/227311711-eb3854fe-3889-4ee5-a000-3f17495ec3a1.png">
-</details>
-
-- [ ] in the `Slack Audit` sheet, copy the channel name in cell A3 till the last cell with corresponding data in column B (each meeting name in column B should have the same channel name in column A)
-- [ ] repeat the following for each remaining channel name
-   - [ ] copy the next channel name from the `Details` tab and paste it into the next empty cell in column A of the `Slack Audit` sheet. As a reminder Channel names can be found under cell B14 (`Slack Channel Names`).
-   - [ ] copy the same channel name into the cells below to match the number of meetings (e.g. if there are 9 meetings, the channel name should be repeated 9 times)
-- [ ] paste the following formula in the first empty cell in column B and copy it till the last row with corresponding data in column A
-```
-=IFERROR(FILTER(B3:F3,OFFSET(A3,ROW()-ROW(A3),0)<>"",OFFSET(A3,ROW()-ROW(A3),0)<>A3),"")
-```
-- [ ] after all channel names have been added, delete all rows without data except for one 
-   - select the row where you want to start, select SHIFT+CRTL+down arrow
-   - with SHIFT+CRTL still selected, find and select the last row
-   - release SHIFT
-   - right click, select `Delete rows 00 - 00
 
 _You are done with this tab._
 
