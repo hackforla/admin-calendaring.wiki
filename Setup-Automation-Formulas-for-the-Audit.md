@@ -38,7 +38,7 @@ Access the `Next Steps` tab and complete the following
 
 _You are done with this tab._
 
-### Set up the `Calendar Event Audit` Sheet (This sheet is divided into 3 sections)
+### Set up the `Calendar Event Audit` Sheet
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] Set up `Section 1: Add meeting data from team calendar`
    - check that column A has been auto filled
