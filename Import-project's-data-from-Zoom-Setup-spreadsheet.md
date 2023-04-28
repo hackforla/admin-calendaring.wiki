@@ -6,19 +6,19 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Import project's data from Zoom Setup spreadsheet
 - [ ] open resource 1.0 in a new window
 - [ ] view side by side with the issue window
-### Copy the name of resource 3.0 (your project or CoP's audit spreadsheet)
+### Copy the name of resource 2.0 (your project or CoP's audit spreadsheet)
 - [ ] go to the Resources/Instructions section of the main issue
-- [ ] copy the name of resource 3.0 (leave out the resource number)
-### Import sheet into resource 3.0
+- [ ] copy the name of resource 2.0 (leave out the resource number)
+### Import sheet into resource 2.0
    - [ ] access the Zoom Setup spreadsheet and right click on the `Schedule` tab of (tabs are at the bottom)
    - [ ] select `Copy to`
    - [ ] then select `Existing spreadsheet`
-   - [ ] in the window that opens up, paste the name of resource 3.0 (already copied) in the search bar and press enter
+   - [ ] in the window that opens up, paste the name of resource 2.0 (already copied) in the search bar and press enter
    - [ ] select the file in the results that show up
    - [ ] select `Insert`
    - [ ]  select `OK` in the `Sheet copied successfully` pop up message
 ### Remove irrelevant (other projects') data
-   - [ ] open resource 3.0
+   - [ ] open resource 2.0
    - [ ] rename the `Copy of Schedule` sheet to `Overall Audit` (use the arrows next to the tab names and scroll right to find the sheet)
    - [ ] drag it to 2nd position (after the `Details` tab)
    - [ ] select the white down arrow next to `Project Name` in column A
