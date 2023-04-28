@@ -3,38 +3,29 @@ Copy the following block of instructions into a new comment on your issue and se
 
 ````
 ## Set up Automation Formulas
-### Open Resource(s)
-- [ ] open resource 3.0 in a new window
-- [ ] view side by side with the issue window
+- [ ] Open Resource(s)
+   - open resource 2.0 in a new window
+   - setup side by side view with the issue window
 
-_You will be accessing different sheets/tabs in resource 3.0 during this process to set them up for the audit._
+_You will be accessing different sheets/tabs in resource 2.0 during this process to set them up for the audit._
 
 ### Set up the `Overall Audit` Sheet
-Access the `Overall Audit` tab
-#### Formatting
-- [ ] change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
-- [ ] change the column name in Col E to 'In Zoom Setup Spreadsheet'
-- [ ] remove the sheet filter by selecting the green funnel in the tool bar
-#### Remove Validation in Column J *SKIP*
-- [ ] select column J
-- [ ] right click and select `Data Validation`
-- [ ] select the rule for column J in the panel that opens up
-- [ ] select `Remove Rule`
-- [ ] select the `X` next to the `Data validation rules` at the top of the panel
-#### Insert Columns
-- [ ] insert 6 columns to the right of column M
-   - press `CTRL` and select cells H1 through M1
-   - select `Insert` in the menu
-   - select  click and select `Columns`
-   - `Insert 6 columns right`
-- [ ] name column N `Auto Notes`
-- [ ] name column O `Changes Required`
-#### Add Formula
-- [ ] copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
+   - in resource 2.0, access the `Overall Audit` tab and complete the following
+- [ ] Update formatting
+   - change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
+   - change the column name in Col E to `In Zoom Setup Spreadsheet`
+   - remove the sheet filter by selecting the green funnel in the tool bar
+- [ ] Insert Columns
+   - insert 6 columns to the right of column M
+- [ ] Add column names
+   - name column N `Auto Notes`
+   - name column O `Changes Required`
+- [ ] Add formulas
+   - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!K4&Char(10)&'Calendar Event Audit'!U4&Char(10)&'Zoom Accounts Audit'!L4&Char(10)&'Slack Audit'!AA3&Char(10),""))
 ```
-- [ ] copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
+  - copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4,C2='Slack Audit'!B3),'hackforla.org-VRMS'!L4&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!M4&Char(10)&'Slack Audit'!AB3&Char(10),""))
 ```
