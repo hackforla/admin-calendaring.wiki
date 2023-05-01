@@ -20,8 +20,9 @@ Access the `hackforla.org/VRMS` tab and complete the following
 - [ ] in `Section 1`, which is dependent on data in `Section 4`
  - if there is meeting data in `Section 4`, check that columns A and B are hidden (column C is the first column you will see)
  - if there is meeting data in `Section 4`, check that the value in cell B2 is set to `NO`
+
+- [ ] In Section 2
 ----> here
-#### In Section 2
 _You will match meetings in the Zoom Setup spreadsheet with the project's page and add relevant data._
 - [ ] for each meeting in column C, fill out columns G through I using the information on the project's page for the matching meeting
    - if any meeting in column C is not on the project's page, fill only column G by selecting "NO"
