@@ -21,11 +21,11 @@ Access the `Overall Audit` tab and complete the following
    - name column N `Auto Notes`
    - name column O `Changes Required`
 - [ ] Add formulas
-    - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
+   - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!D3,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!M3&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!L4&Char(10),""))
 ```
-    - copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
+   - copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!N3&Char(10)&'Calendar Event Audit'!W4&Char(10)&'Zoom Accounts Audit'!M4&Char(10),""))
 ```
@@ -90,16 +90,16 @@ Access the `Zoom Accounts Audit` tab and complete the following
 =IF(A4<>"","YES","NO")
 
 ```
-    - paste the following formula in column K and copy it till the last row with data
+   - paste the following formula in column K and copy it till the last row with data
 ```
 =IFS(G4="", "", AND(G4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($G$4),5)=G4), "YES", TRUE, "NO")
 
 ```
-    - paste the following formula in column L and copy it till the last row with data
+   - paste the following formula in column L and copy it till the last row with data
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$E$9,""),IF(J4="NO",Categories!$E$13,""),IF(AND(A4<>"",A4<>N4),Categories!$E$22,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$E$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$E$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$E$26,TRUE,"")))
 ```
-    - paste the following formula in column M
+   - paste the following formula in column M
 ```
 =IF(B4="","",TEXTJOIN(Char(10),TRUE,IF(K4="NO",Categories!$H$9,""),IF(J4="NO",Categories!$H$13,""),IF(AND(A4<>"",A4<>N4),Categories!$H$22&A4&" to "&N4,""),IFS(E4="","",AND(E4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($E$4),3))<>TRIM(E4)),Categories!$H$27,TRUE,""),IFS(F4="","",AND(F4<>"",TRIM(OFFSET(INDIRECT($B$1),ROW()-ROW($F$4),4))<>TRIM(F4)),Categories!$H$24,TRUE,""),IFS(C4="","",AND(C4<>"",OFFSET(INDIRECT($B$1),ROW()-ROW($C$4),1)<>C4),Categories!$H$26,TRUE,"")))
 
