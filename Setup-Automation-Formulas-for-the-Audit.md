@@ -107,8 +107,8 @@ Access the `Zoom Accounts Audit` tab and complete the following
 - [ ]  cell B1, add the cell number of the first cell with a meeting name in column B of Section 3
 
 - [ ] Set up `Section 2: Meetings that are in a Zoom account not in the Zoom Setup Spreadsheet`
-_There is a formula set in this section to filter out meetings that are in any Zoom account but not on the Zoom Setup spreadsheet. As you move data around and add formulas, it is expected that the values in this section will keep changing._
  - check that meeting names and related data from Section 1 with a meeting name in column A and no meeting name in column B has been moved to this section
+
 _You are done with this tab._
 
 ### Set up the `hackforla.org-VRMS` Sheet
