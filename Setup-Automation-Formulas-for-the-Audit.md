@@ -21,7 +21,8 @@ Access the `Overall Audit` tab and complete the following
    - name column N `Auto Notes`
    - name column O `Changes Required`
 - [ ] Add formulas
-  - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
+
+   - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!D3,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!M3&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!L4&Char(10),""))
 ```
