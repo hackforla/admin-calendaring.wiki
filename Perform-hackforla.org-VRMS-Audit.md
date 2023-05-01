@@ -6,19 +6,21 @@ Copy the following block of instructions into a new comment on your issue and fo
 ## Perform hackforla.org/VRMS Audit
 
 ### Project specific steps (scroll down for CoP specific steps)
-#### Open Resource(s)
-- [ ] open resource 3.0
-- [ ] access https://www.hackforla.org/projects
-- [ ] locate your project card and access the project's page
-- [ ] view side by side
-- [ ] copy the URL for your project's page
-- [ ] on the `Details` sheet in resource 3.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B6 with the URL
-#### Access the `hackforla.org-VRMS` tab (There are 3 sections in this sheet)
+- [ ] Open Resource(s)
+ - open resource 2.0
+ - access https://www.hackforla.org/projects
+ - locate your project card and access the project's page
+ - view side by side
+ - copy the URL for your project's page
+ - on the `Details` sheet in resource 2.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B5 with the URL
+### Compare meetings in the Zoom Setup spreadsheet against meetings that appear on the HackforLA website 
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
-
-#### In Section 1
-- [ ] check the `No events on website (check if applicable, which completes VRMS audit)` box if there's no meeting data on the project's page
+Access the `hackforla.org/VRMS` tab and complete the following
+- [ ] in `Section 1`, which is dependent on data in `Section 4`
+ - if there is meeting data in `Section 4`, check that columns A and B are hidden (column C is the first column you will see)
+ - if there is meeting data in `Section 4`, check that the value in cell B2 is set to `NO`
+----> here
 #### In Section 2
 _You will match meetings in the Zoom Setup spreadsheet with the project's page and add relevant data._
 - [ ] for each meeting in column C, fill out columns G through I using the information on the project's page for the matching meeting
