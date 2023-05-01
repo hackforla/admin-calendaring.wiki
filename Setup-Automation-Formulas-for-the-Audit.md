@@ -40,10 +40,11 @@ _You are done with this tab._
 
 ### Set up the `Calendar Event Audit` Sheet
 Access the `Calendar Event Audit` tab and complete the following
-- [ ] Set up `Section 1: Add meeting data from team calendar` (_There are automation formulas in this section and cells that have a formula are filled in light grey_)
+- [ ] Set up `Section 1: Add meeting data from team calendar`
  - check that column A has been auto filled
  - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
  - delete all rows without any meeting names except for one
+ (_Cells that have a formula are filled in light grey_)
  - check that the formula in column B is copied till the last row with a meeting name in this section 
  - check that the formula in column J is copied till the last row with a meeting name in this section
  - check that the formula in column L is copied till the last row with a meeting name in this section
@@ -70,7 +71,7 @@ Access the `Zoom Accounts Audit` tab and complete the following
  - under `Filter by values`, search for your project or CoP name or initials
  - unselect your project name so that the checkmark next to it disappears
  - select `OK`
- - select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (do not cross over into Section 2 or column I)
+ - select the data starting from the first cell in column A till the green border of the filter, the second last cell in column H (_do not cross over into Section 2 or column I_)
  - right click and select `Delete selected rows`
  - select the funnel next to `Team` in column G
  - under `Filter by values`, select `Select All` (only your project's name should appear)
@@ -79,7 +80,7 @@ Access the `Zoom Accounts Audit` tab and complete the following
 - [ ] move the meeting names in column A of Section 1 up or down to match the sequence of meeting in column B of Section 3. _It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
  - move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
  - add a row for a meeting that is not listed in column A but appears in column B of Section 3
-- [ ] add automation formulas. _As you go through these steps, some cells may turn red. That is expected.If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete.__
+- [ ] add automation formulas. (_As you go through these steps, some cells may turn red. That is expected. If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._)
  - add an `=` sign before the function in cell B2
  - press `Enter` at the end of the formula to save
  - check that the values for column I changed to `YES`
