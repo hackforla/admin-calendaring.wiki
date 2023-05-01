@@ -77,7 +77,7 @@ Access the `Zoom Accounts Audit` tab and complete the following
  - under `Filter by values`, select `Select All` (only your project's name should appear)
  - select `OK`
  - undo the sheet filter by selecting the green funnel in the tool bar
-- [ ] move the meeting names in column A of Section 1 up or down to match the sequence of meeting in column B of Section 3. _It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._
+- [ ] move the meeting names in column A of Section 1 up or down to match the sequence of meeting in column B of Section 3. (_It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._)
  - move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
  - add a row for a meeting that is not listed in column A but appears in column B of Section 3
 - [ ] add automation formulas. (_As you go through these steps, some cells may turn red. That is expected. If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._)
