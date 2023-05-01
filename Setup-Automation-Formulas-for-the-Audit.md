@@ -40,8 +40,7 @@ _You are done with this tab._
 
 ### Set up the `Calendar Event Audit` Sheet
 Access the `Calendar Event Audit` tab and complete the following
-- [ ] Set up `Section 1: Add meeting data from team calendar`
-There are automation formulas in this section and cells that have a formula are filled in light grey.
+- [ ] Set up `Section 1: Add meeting data from team calendar` (_There are automation formulas in this section and cells that have a formula are filled in light grey_)
  - check that column A has been auto filled
  - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
  - delete all rows without any meeting names except for one
@@ -127,8 +126,7 @@ Access the `hackforla.org-VRMS` tab and complete the following
 
 _You are done with this tab._
 
-- [ ] Close out this task
-You are done with all the steps in this task. You will now close it out in the main body of the issue.
+- [ ] Close out this task (_You are done with all the steps in this task. You will now close it out in the main body of the issue_)
  - check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
  - remove `status: needs automation formulas` label
  - close the tabs you just opened (wiki, spreadsheet)
