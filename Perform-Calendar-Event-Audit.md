@@ -24,7 +24,6 @@ Access the `Calendar Event Audit` tab and complete the following
      - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
 - [ ] in `Section 2: Add meetings that are on the team calendar but not in Section 3`, add information about meetings on the team's calendar that are not listed in `Section 1`
  - fill out columns D through T (skip columns J and L) 
-
 - [ ] Close out this task
 _You are done with all the steps in this task. You will now close it out in the main body of the issue._
  - check the box for `Perform Calendar Event Audit` in the `Audit` action items of this issue
