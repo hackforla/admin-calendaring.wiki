@@ -111,25 +111,26 @@ _There is a formula set in this section to filter out meetings that are in any Z
    - check that meeting names and related data from Section 1 with a meeting name in column A and no meeting name in column B has been moved to this section
 _You are done with this tab._
 
-------> here
-### Set up the `hackforla.org-VRMS` Sheet (This sheet is divided into 3 sections)
-Access the `hackforla.org-VRMS` tab
-#### In Section 2
-- [ ] check that column C, D, E and F have been auto filled
-- [ ] delete all rows without data except for one
-- [ ] check that the values for column J changed to `YES`
-- [ ] delete all rows without any data except for one
-- [ ] check that the formula in columns K and L is copied till the last filled row in this section
-#### In Section 3
-- [ ] check that the formula in column K and L is copied till the last row in this section
+### Set up the `hackforla.org-VRMS` Sheet
+Access the `hackforla.org-VRMS` tab and complete the following
+- [ ] Get meeting data
+   - select the menu item `Get Data` and then select `Get Recurring Events`
+- [ ] Set up `Section 1` 
+   - columns A and B should auto hide if the `Get Recurring Events` found and pulled meetings into `Section 4`
+- [ ] Set up `Section 2: Meetings in the Zoom Setup Spreadsheet`
+   - check that column D, E, F and G have been auto filled
+   - check that the values for column L changed to `YES` for each meeting name in column D
+   - check that the formula in columns M and N is copied till the last row with a meeting name in column D in this section (cells with formulas will turn light grey)
+   - delete all rows without any data except for one
+- [ ] Set up `Section 4`
+   - check that the formula in column M and N is copied till the last row with a meeting name in column D in this section (cells with formulas will turn light grey)
 
 _You are done with this tab._
 
-### Close out this task
+_ [ ] Close out this task
 _You are done with all the steps in this task. You will now close it out in the main body of the issue._
-
-- [ ] check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
-- [ ] remove `status: needs automation formulas` label
-- [ ] close the tabs you just opened (wiki, spreadsheet)
-- [ ] hide this comment as RESOLVED, you are finished with this step
+   - check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
+   - remove `status: needs automation formulas` label
+   - close the tabs you just opened (wiki, spreadsheet)
+   - hide this comment as RESOLVED, you are finished with this step
 ````
