@@ -30,6 +30,7 @@ Copy the following block of instructions into a new comment on your issue and se
    - under `Filter by values` (only your project or CoP name should appear), select `Select All` 
    - select `OK`
 - [ ] Close out this task
+_You are done with all the steps in this task. You will now close it out in the main body of the issue._
    - remove `status: needs Zoom Setup data` label
    - check the box for `Import project's data from Zoom Setup spreadsheet` in the Action items of this issue
    - close the tabs you just opened (wiki, spreadsheets)
