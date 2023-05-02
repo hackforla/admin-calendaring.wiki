@@ -13,6 +13,7 @@ Copy the following block of instructions into a new comment on your issue and se
 ### Compare meetings in the Zoom Setup spreadsheet against the team's calendar
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
+
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] in cell C1, add the first cell number of column A in Section 3
 - [ ] in `Section 1: Add meeting data from team calendar`, add information about the meeting name in column A using the information on the team's calendar 
