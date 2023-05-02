@@ -40,8 +40,8 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
    - in cell B12, if there is an error `#REF!`, hover over it and select the green `Allow access` button
 ### Close Out this Task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
- - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
- - Remove `status: needs audit spreadsheet` label
- - close the tabs you just opened (wiki, spreadsheet and document)
- - hide this comment as RESOLVED, you are finished with this step
+   - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
+   - remove `status: needs audit spreadsheet` label
+   - close the tabs you just opened (wiki, spreadsheet and document)
+   - hide this comment as RESOLVED, you are finished with this step
 ```
