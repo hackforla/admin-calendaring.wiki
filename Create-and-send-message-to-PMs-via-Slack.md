@@ -5,12 +5,12 @@ Copy the following block of instructions into a new comment on your issue and se
 ## Create and send message to PMs via Slack
 ### Create a new comment on the audit issue and paste the link into resource 2.0 
 - [ ] Create the new comment
- - in the empty comment below this one, paste the following `### Post Audit Messaging` heading
- - select the green `Comment` button
- - copy the `### Post Audit Messaging` comment link (the comment you just created)
+   - in the empty comment below this one, paste the following `### Post Audit Messaging` heading
+   - select the green `Comment` button
+   - copy the `### Post Audit Messaging` comment link (the comment you just created)
 - [ ] Paste comment link in resource 2.0
- - open resource 2.0 in a new tab
- - in the `Details` tab, paste it into cell B13
+   - open resource 2.0 in a new tab
+   - in the `Details` tab, paste it into cell B13
 ### Create Post Audit Messaging Document
 _In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste it into the `Post Audit Messaging` comment and then in Slack._
 - [ ] create the message
@@ -32,15 +32,14 @@ _In this step, you will create a customized message to send to the PMs of the pr
    - select `Update Comment`
 ### Send message on Slack
 - [ ] copy the message created for Slack and sent it
- - from the comment you just updated, copy the message under `Slack Messaging` 
- - in another window, access the appropriate project or CoP channel in the HackforLA Slack workspace
- - paste the copied text into a new message window
- - send the message
+   - from the comment you just updated, copy the message under `Slack Messaging` 
+   - in another window, access the appropriate project or CoP channel in the HackforLA Slack workspace
+   - paste the copied text into a new message window and send the message
 ### Close out this task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
- - check the box for `Create and send message to PMs via Slack` in the Action items of this issue
- - remove `status: needs post audit messaging` label
- - move the issue to the `Questions/Review` on the project board
- - close the tabs you just opened (wiki, document, message preview window and spreadsheet)
- - hide this comment as RESOLVED, you are finished with this step
+   - check the box for `Create and send message to PMs via Slack` in the Action items of this issue
+   - remove `status: needs post audit messaging` label
+   - move the issue to the `Questions/Review` on the project board
+   - close the tabs you just opened (wiki, document, message preview window and spreadsheet)
+   - hide this comment as RESOLVED, you are finished with this step
 ````
