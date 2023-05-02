@@ -8,3 +8,6 @@ _Hovering over the error will open a pop-up with the error description._
 
 - Type: #N/A with the description `Error Import Internal Error.`
   - Solution: this error should resolve automatically when the URL of the document is properly copied and pasted into the cell being referenced in the `IMPORTRANGE` formula
+
+### For errors with no solution listed here
+- Follow [these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to reach the Admin team for help
