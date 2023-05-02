@@ -22,6 +22,7 @@ Access the `Overall Audit` tab and complete the following
    - name column N `Auto Notes`
    - name column O `Changes Required`
 - [ ] Add formulas
+
    - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
 ```
 =TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!D3,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!M3&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!L4&Char(10),""))
@@ -81,12 +82,13 @@ Access the `Zoom Accounts Audit` tab and complete the following
 - [ ] move the meeting names in column A of Section 1 up or down to match the sequence of meeting in column B of Section 3. (_It is very likely that the names will not match, so try to match the `Day of the week` and `Meeting Time Start (Pacific Time)`, etc. of meetings that sound similar._)
    - move the rows up or down to place a meeting in the right order (to match with column B of Section 3)
    - add a row for a meeting that is not listed in column A but appears in column B of Section 3
-- [ ] add automation formulas. (_As you go through these steps, some cells may turn red. That is expected. If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._)
+- [ ] add automation formulas (_As you go through these steps, some cells may turn red. That is expected. If any `!REF` errors pop up during these steps, ignore them. They should be resolved after the last action item for this tab is complete._)
    - add an `=` sign before the function in cell B2
    - press `Enter` at the end of the formula to save
    - check that the values for column I changed to `YES`
    - delete all rows without data except for one
-   - paste the following formula in column J and copy it till the last row with data
+ 
+ - paste the following formula in column J and copy it till the last row with data
 ```
 =IF(A4<>"","YES","NO")
 
