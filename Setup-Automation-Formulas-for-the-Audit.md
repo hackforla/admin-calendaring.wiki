@@ -130,7 +130,7 @@ Access the `hackforla.org-VRMS` tab and complete the following
 _You are done with this tab._
 
 ### Close out this task
-- [ ] You  are done with all the steps in this task. You will now close it out in the main body of the issue
+- [ ] You are done with all the steps in this task. Close it out in the main body of the issue
  - check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
  - remove `status: needs automation formulas` label
  - close the tabs you just opened (wiki, spreadsheet)
