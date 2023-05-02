@@ -46,7 +46,7 @@ _The values in column C, M and N will change as you perform this audit step_
  - if there are any meetings in this section with no match in `Section 2` (you did not copy the data into columns H through K of `Section 3`), select `No` in column L for that meeting
 
 ### Close out this task
-- [ ] You are done with all the steps in this task. You will now close it out in the main body of the issue
+- [ ] You are done with all the steps in this task. Close it out in the main body of the issue
  - check the box for `Perform hackforla.org/VRMS Audit` in the `Audit` action items of this issue
  - remove the `status: needs hackforla.org/VRMS audit` label
  - close the tabs you just opened (wiki, spreadsheet, website)
