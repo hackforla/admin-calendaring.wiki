@@ -21,9 +21,13 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [Perform Zoom Accounts Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-Zoom-Accounts-Audit)
 - [Perform hackforla.org/VRMS Audit](https://github.com/hackforla/admin-calendaring/wiki/Perform-hackforla.org-VRMS-Audit)
 
-#### Recommendations and next steps
+#### Recommendations and Next Steps
 - [Create and send message to PMs via Slack](https://github.com/hackforla/admin-calendaring/wiki/Create-and-send-message-to-PMs-via-Slack)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
+ 
+## Errors and How To Resolve Them
+- Type: `#REF!` with the description '
+- Solution: hover over it and select the green `Allow access` button
 
 ## Calendaring How Tos
 - [Update Meeting Titles](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles)
