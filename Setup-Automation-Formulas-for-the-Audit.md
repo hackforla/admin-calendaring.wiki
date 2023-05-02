@@ -35,8 +35,20 @@ _You are done with this tab_
 
 ### Set up the `Next Steps` Sheet 
 Access the `Next Steps` tab and complete the following
-- [ ] Set up `Section 1: Meeting Audit Results`
+- [ ] Set up `Section 1.1: Meeting Audit Results`
    - delete all rows without any meeting names except for one
+ (_Cells that have a formula are filled in light grey_)
+   - check that the formula in column E is copied till the last row with a meeting name in this section
+- [ ] Set up `Section 1.2: Meetings with 'Does not Repeat' status`
+ (_Cells that have a formula are filled in light grey_)
+   - check that the first cell in this section has a formula
+   - check that the formulas in columns C, D and E are copied till the last row in this section
+- [ ] Set up `Section 1.3: Meetings not in the Zoom Setup Spreadsheet but mentioned in`
+ (_Cells that have a formula are filled in light grey_)
+   - check that the formula in column E is copied till the last row across all subsections
+   - check that the first cell in `Section 1.3.1` has a formula
+   - check that the first cell in `Section 1.3.2` has a formula
+   - check that the first cell in `Section 1.3.3` has a formula
 
 _You are done with this tab._
 
