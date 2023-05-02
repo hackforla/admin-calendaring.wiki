@@ -5,30 +5,30 @@ Copy the following block of instructions into a new comment on your issue and se
 ```
 ## Perform Calendar Event Audit
 - [ ] Open Resources
- - if you are the pm on the project, open the project's email account and go to the calendar
- - if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
-   - access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
- - open resource 2.0 in a new window
- - set up side by side view with issue window, team's calendar and resource 2.0
+   - if you are the pm on the project, open the project's email account and go to the calendar
+   - if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
+     - access the project's calendar by finding the email/name in the left panel, under My calendars, and checking the box(es) (make sure no other boxes are checked)
+   - open resource 2.0 in a new window
+   - set up side by side view with issue window, team's calendar and resource 2.0
 ### Compare meetings in the Zoom Setup spreadsheet against the team's calendar
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] in cell C1, add the first cell number of column A in Section 3
 - [ ] in `Section 1: Add meeting data from team calendar`, add information about the meeting name in column A using the information on the team's calendar 
- - fill out columns C through T (skip columns J and L) 
-   - if any meeting in column A is not on the team's calendar, fill only column C by selecting "NO"
-   - to fill out column J `Zoom Account`, use the following: 
-     - if the Zoom account is not mentioned, select `Unknown`
-     - if you know that it is a team member's personal account, select `Personal`
-     - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
+   - fill out columns C through T (skip columns J and L) 
+     - if any meeting in column A is not on the team's calendar, fill only column C by selecting "NO"
+     - to fill out column J `Zoom Account`, use the following: 
+       - if the Zoom account is not mentioned, select `Unknown`
+       - if you know that it is a team member's personal account, select `Personal`
+       - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
 - [ ] in `Section 2: Add meetings that are on the team calendar but not in Section 3`, add information about meetings on the team's calendar that are not listed in `Section 1`
- - fill out columns D through T (skip columns J and L) 
+   - fill out columns D through T (skip columns J and L) 
 
 ### Close out this task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
- - check the box for `Perform Calendar Event Audit` in the `Audit` action items of this issue
- - remove `status: needs calendar event audit` label
- - close the tabs you just opened (wiki, spreadsheet, calendar)
- - hide this comment as RESOLVED, you are finished with this step
+   - check the box for `Perform Calendar Event Audit` in the `Audit` action items of this issue
+   - remove `status: needs calendar event audit` label
+   - close the tabs you just opened (wiki, spreadsheet, calendar)
+   - hide this comment as RESOLVED, you are finished with this step
 ```
