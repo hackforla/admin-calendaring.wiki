@@ -26,7 +26,7 @@ Access the `Calendar Event Audit` tab and complete the following
  - fill out columns D through T (skip columns J and L) 
 
 ### Close out this task
-- [ ] You are done with all the steps in this task. You will now close it out in the main body of the issue
+- [ ] You are done with all the steps in this task. Close it out in the main body of the issue
  - check the box for `Perform Calendar Event Audit` in the `Audit` action items of this issue
  - remove `status: needs calendar event audit` label
  - close the tabs you just opened (wiki, spreadsheet, calendar)
