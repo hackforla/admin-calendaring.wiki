@@ -3,13 +3,14 @@
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 ```
 ## Import project's data from Zoom Setup spreadsheet
+### Get meeting data from Zoom Setup spreadsheet
 - [ ] Copy the name of resource 2.0 (your project or CoP's audit spreadsheet)
    - go to the Resources/Instructions section of the main issue
    - copy the name of resource 2.0 (leave out the resource number)
 - [ ] Import meeting data sheet into resource 2.0
    - open resource 1.0, the Zoom Setup spreadsheet, in a new window
    - set up side by side view with the issue window
-   - in the Zoom Setup spreadsheet, right click on the `Schedule ` tab (tabs are at the bottom)
+   - in the Zoom Setup spreadsheet, right click on the `Schedule` tab (tabs are at the bottom)
    - select `Copy to`
    - select `Existing spreadsheet`
    - in the window that opens up, paste the name of resource 2.0 (already copied) in the search bar and press enter
