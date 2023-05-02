@@ -4,15 +4,16 @@ Copy the following block of instructions into a new comment on your issue and fo
 
 ````
 ## Create and send message to PMs via Slack
-### Create a comment on the audit issue
-- [ ] in the empty comment below this one, paste the following `### Post Audit Messaging` heading
-- [ ] select the green `Comment` button
-- [ ] copy the `### Post Audit Messaging` comment link
-### Paste comment link in Meeting Data Audit and Reconciliation
-- [ ] open resource 3.0 (in a new tab)
-- [ ] paste it into cell B11 in the `Details` tab
+### Create a new comment on the audit issue and paste the link into resource 2.0 
+- [ ] Create the new comment
+ - in the empty comment below this one, paste the following `### Post Audit Messaging` heading
+ - select the green `Comment` button
+ - copy the `### Post Audit Messaging` comment link (the comment you just created)
+- [ ] Paste comment link in resource 2.0
+ - open resource 2.0 in a new tab
+ - in the `Details` tab, paste it into cell B13
 ### Create Post Audit Messaging Document
-_In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste it into the `Post Audit Messaging` comment and then Slack._
+_In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste it into the `Post Audit Messaging` comment and then in Slack._
 - [ ] create the message
    - open [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/edit) (open in new tab)
    - in the right side panel, select the mail merge icon <img src="https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png" width="20" height="20">
@@ -25,11 +26,13 @@ _In this step, you will create a customized message to send to the PMs of the pr
    - *DO NOT select `SEND EMAILS`*
    - select `Preview`
    - inside the preview window, copy the message (`CRTL+A`)
-- [ ] paste the message in the `Post Audit Messaging` comment
-   - select `Edit` for the `Post Audit Messaging` comment in the issue
-   - paste the message in the comment (`CRTL+V)
+- [ ] paste the message in the `Post Audit Messaging` comment in the issue
+   - move to the window with the issue
+   - select `Edit` for the `Post Audit Messaging` comment
+   - paste the message in the comment (`CRTL+V`)
    - select `Update Comment`
 ### Send message on Slack
+
 - [ ] copy the message under `Slack Messaging` from the `Post Audit Messaging` comment
 - [ ] access the appropriate project or CoP channel on Slack
 - [ ] paste the copied message
