@@ -118,9 +118,11 @@ Access the `hackforla.org-VRMS` tab and complete the following
 - [ ] Set up `Section 1` 
  - columns A and B should auto hide if the `Get Recurring Events` found and pulled meetings into `Section 4`
 - [ ] Set up `Section 2: Meetings in the Zoom Setup Spreadsheet`
+ - check that column C has the value 'NO' for meeting names in column D (these values will change as the audit is performed in a later step)
  - check that column D, E, F and G have been auto filled
  - check that the values for column L changed to `YES` for each meeting name in column D
- - check that the formula in columns M and N is copied till the last row with a meeting name in column D in this section (cells with formulas will turn light grey)
+ - check that the column M has the message `VRMS Audit: meeting in Zoom Setup spreadsheet but not on HfLA website` displayed for every meeting name in column D (these values will change as the audit is performed in a later step)
+ - check that column N has the message `- Update VRMS/hackforla.org: update the meeting in VRMS to add meeting` displayed for every meeting name in column D (these values will change as the audit is performed in a later step)
  - delete all rows without any data except for one
 - [ ] Set up `Section 4`
  - check that the formula in column M and N is copied till the last row with a meeting name in column D in this section (cells with formulas will turn light grey)
