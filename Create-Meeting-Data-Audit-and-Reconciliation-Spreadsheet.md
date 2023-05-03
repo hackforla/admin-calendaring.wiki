@@ -34,8 +34,8 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
    - locate and copy the sheet URL starting from `https` till the `/` before `edit`
    - paste it into cell B9 in the `Details` tab of the spreadsheet
 - [ ] add project or CoP name and initials in the `Details` tab
-   - in cell B10, add the project or CoP name (for a CoP, add only the type, e.g. `Product`)
-   - in cell B11, add the project or CoP initials
+   - in cell B10, add the project or CoP name from the drop down
+   - in cell B11, add the project or CoP initials from the drop down
 - [ ] Allow access to external spreadsheet
    - in cell B12, check that there is at least one Slack handle (name preceded by @)
      - if there is a `#REF!` error, hover over it and select the green `Allow access` button
