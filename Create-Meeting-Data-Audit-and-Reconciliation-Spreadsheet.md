@@ -38,7 +38,7 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
    - in cell B11, add the project initials
 - [ ] Allow access to external spreadsheet
    - in cell B12, check that there is at least one Slack handle (name preceded by @)
-     - if there is an error `#REF!`, hover over it and select the green `Allow access` button
+     - if there is a `#REF!` error, hover over it and select the green `Allow access` button
        - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
 ### Close Out this Task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
