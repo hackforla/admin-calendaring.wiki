@@ -25,7 +25,7 @@ _In this step, you will create a customized message to send to the PMs of the pr
    - *DO NOT select `SEND EMAILS`*
    - select `Preview`
    - if the process works as expected, the text in all the `{{ }}` should be replaced by text relevant to the project or CoP
-     - <details>
+      <details>
         <summary>See example</summary>
         <img src="https://user-images.githubusercontent.com/75643389/235951726-e4170299-a7be-4daf-ab46-bd84a78dbf99.png">
        </details>
