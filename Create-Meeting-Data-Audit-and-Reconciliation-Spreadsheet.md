@@ -34,10 +34,12 @@ _You should be on the `Details` tab of the spreadsheet after moving the file, bu
    - locate and copy the sheet URL starting from `https` till the `/` before `edit`
    - paste it into cell B9 in the `Details` tab of the spreadsheet
 - [ ] add project name and initials in the `Details` tab
-   - in cell B10, add the project name*
-   - in cell B11, add the project initials*
+   - in cell B10, add the project name
+   - in cell B11, add the project initials
 - [ ] Allow access to external spreadsheet
-   - in cell B12, if there is an error `#REF!`, hover over it and select the green `Allow access` button
+   - in cell B12, check that there is at least one Slack handle (name preceded by @)
+     - if there is an error `#REF!`, hover over it and select the green `Allow access` button
+       - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
 ### Close Out this Task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
    - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
