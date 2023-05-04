@@ -1,6 +1,7 @@
 ## Types of errors with descriptions and how to resolve them
 _Hovering over the error will open a pop-up with the error description._
-- Type: #REF! with the description `Error You need to connect the sheets. Allow access`
+- Type: #REF! with the description `You need to connect these spreadsheets. The first time the destination spreadsheet pulls data from a new source spreadsheet, permission is needed to be granted.
+ Learn more  Allow access`
   - Solution: select the green `Allow access` button
 
 - Type: #REF! with the description `Error Array result was not expanded because it would overwrite data in [cell number].`
