@@ -13,7 +13,7 @@ I am the PM for [Replace PROJECT NAME]. I am working on the meeting data audit i
 
 ### For Help with Errors
 - Make sure you have read [Errors and How To Resolve Them](https://github.com/hackforla/admin-calendaring/wiki/Errors-and-How-To-Resolve-Them)
-- If there are errors with solutions not listed on the page above or they are still unresolved after you tried the solution, copy the following text
+- If you get errors with solutions not listed on the page above or they are still unresolved after you try the solution, copy the following text
 ```
 Hi Admin,
 I am the PM for [Replace PROJECT NAME]. I am working on the meeting data audit issue and I have run into an/some error/s. I did review [Errors and How To Resolve Them](https://github.com/hackforla/admin-calendaring/wiki/Errors-and-How-To-Resolve-Them) but the error/s is/are still unresolved/the error/s and solution/s is/are not listed.
