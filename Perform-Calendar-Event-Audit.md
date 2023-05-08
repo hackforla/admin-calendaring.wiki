@@ -8,8 +8,8 @@ Copy the following block of instructions into a new comment on your issue and se
    - if you are the PM on the project, open the project's email account and go to the calendar
    - if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
      - access the project's calendar by finding the email/name in the left panel, under `My calendars`, and checking the box(es) (make sure no other boxes are checked)
-   - open resource 2.0 in a new window
-   - set up side by side view with issue window, team's calendar and resource 2.0
+   - open resource 1.0 in a new window
+   - set up side by side view with issue window, team's calendar and resource 1.0
 ### Compare meetings in the Zoom Setup spreadsheet against the team's calendar
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the team's calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match. Perform the audit starting from the 1st of the next month.
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
