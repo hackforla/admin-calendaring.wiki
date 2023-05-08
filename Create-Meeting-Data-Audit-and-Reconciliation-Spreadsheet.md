@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and se
 - [ ] Use the template to create a new document for your audit
    - open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) in a new tab
    - select `USE TEMPLATE` button
-   - add the newly created document's link to resource 2.0
+   - add the newly created document's link to resource 1.0
    - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
 - [ ]  Move File to the `Org Level Audits` folder in the project's or CoP's drive
 _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2_
@@ -30,12 +30,10 @@ _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` us
   - choose `Move`
 ### Set up the `Details` tab
 _You should be on the `Details` tab of the spreadsheet after moving the file, but in case you are not, please access the `Details` tab of the spreadsheet_
-- [ ] Paste the spreadsheet URL in the `Details` tab
-   - locate and copy the sheet URL starting from `https` till the `/` before `edit`
-   - paste it into cell B9 in the `Details` tab of the spreadsheet
 - [ ] add project or CoP name and initials in the `Details` tab
    - in cell B10, add the project or CoP name from the drop down
-   - in cell B11, add the project or CoP initials from the drop down
+   - in cell B11, add the project or CoP name from the drop down
+   - in cell B12, add the project or CoP initials from the drop down
 - [ ] Allow access to external spreadsheet
    - in cell B12, check that there is at least one Slack handle (name preceded by @)
      - if there is a `#REF!` error, hover over it and select the green `Allow access` button
