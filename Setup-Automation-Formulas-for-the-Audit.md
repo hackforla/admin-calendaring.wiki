@@ -5,32 +5,28 @@ Copy the following block of instructions into a new comment on your issue and se
 ````
 ## Set up Automation Formulas
 - [ ] Open Resource(s)
-   - open resource 2.0 in a new window
+   - open resource 1.0 in a new window
    - setup side by side view with the issue window
 
 _You will be accessing different sheets/tabs in resource 2.0 during this process to set them up for the audit._
 
+### Set up the `Details` tab
+Access the `Details` tab and complete the following
+- [ ] add project or CoP name and initials in the `Details` tab
+   - in cell B10, add the project or CoP name from the drop down
+   - in cell B11, add the project or CoP name from the drop down
+   - in cell B12, add the project or CoP initials from the drop down
+- [ ] Allow access to external spreadsheet
+   - in cell B12, check that there is at least one Slack handle (name preceded by @)
+     - if there is a `#REF!` error, hover over it and select the green `Allow access` button
+       - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
+
+_You are done with this tab._
+
 ### Set up the `Overall Audit` Sheet
 Access the `Overall Audit` tab and complete the following
-- [ ] Update formatting
-   - change the column name in Col C to `Name of Meeting in Zoom Setup Spreadsheet`
-   - change the column name in Col E to `In Zoom Setup Spreadsheet`
-   - remove the sheet filter by selecting the green funnel in the tool bar
-- [ ] Insert Columns
-   - insert 6 columns to the right of column M
-- [ ] Add column names
-   - name column N `Auto Notes`
-   - name column O `Changes Required`
-- [ ] Add formulas
 
- - copy and paste the following formula in cell N2, and copy it till the last row (select cell N2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
-```
-=TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!D3,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!M3&Char(10)&'Calendar Event Audit'!V4&Char(10)&'Zoom Accounts Audit'!L4&Char(10),""))
-```
-  - copy and paste the following formula in cell O2, and copy it till the last row (select cell O2, hover over the small blue square or circle, grab the `+` symbol and drag it till the last row)
-```
-=TEXTJOIN(CHAR(10),TRUE,IF(AND(C2='hackforla.org-VRMS'!C4,C2='Calendar Event Audit'!A4,C2='Zoom Accounts Audit'!B4),'hackforla.org-VRMS'!N3&Char(10)&'Calendar Event Audit'!W4&Char(10)&'Zoom Accounts Audit'!M4&Char(10),""))
-```
+
 _You are done with this tab_
 
 ### Set up the `Next Steps` Sheet 
