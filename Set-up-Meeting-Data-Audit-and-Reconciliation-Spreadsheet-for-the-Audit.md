@@ -1,9 +1,9 @@
-# Setup Automation Formulas for the Audit
+# Set up Meeting Data Audit and Reconciliation Spreadsheet for the Audit
 
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 
 ````
-## Set up Automation Formulas
+## Set up Setup Meeting Data Audit and Reconciliation Spreadsheet for the Audit
 - [ ] Open Resource(s)
    - open resource 1.0 in a new window
    - setup side by side view with the issue window
