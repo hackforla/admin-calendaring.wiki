@@ -15,7 +15,6 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 **Important Note: Do not audit meetings with a `Does not repeat` value for `Meeting Recurs`**._
 
 Access the `Calendar Event Audit` tab and complete the following
-- [ ] in cell C1, add the first cell number of column A in Section 3
 - [ ] in `Section 1: Add meeting data from team calendar`, add information about the meeting name in column A using the information on the team's calendar 
    - select the meeting you want to edit, then select the pencil icon to access the details about the meeting
    - fill out columns C through T (skip columns J and L)
