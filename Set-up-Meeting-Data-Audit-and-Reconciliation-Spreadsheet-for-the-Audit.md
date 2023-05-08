@@ -51,38 +51,33 @@ Access the `Next Steps` tab and complete the following
 - [ ] Set up `Section 1.2: Meetings with 'Does not Repeat' status`
    - if there are any meetings with the `Does not Repeat` status they will appear in this section with data in columns A, B, C and D
      - the first cell in this section should be light grey (has a formula)
-     - all rows in column C, D and E should be light except the last one
+     - all rows in columns C, D and E, except the last one, should be light grey (have a formula)
 - [ ] Set up `Section 1.3: Meetings not in the Zoom Setup Spreadsheet but mentioned in`
    - the first cell in `Section 1.3.1` should be light grey (has a formula)
    - the first cell in `Section 1.3.2` should be light grey (has a formula)
    - the first cell in `Section 1.3.3` should be light grey (has a formula)
    - all cells in column E, except the last, should be light grey (have a formula)
-- if there is an error, please review [Errors and How To Resolve Them](https://github.com/hackforla/admin-calendaring/wiki/Errors-and-How-To-Resolve-Them) in a new tab
-     - in case the error is unresolved and you have had to reach out to the Admin team
-       - [ ] add the `bug` label and do not proceed further
 
 _You are done with this tab._
 
 ### Set up the `Calendar Event Audit` Sheet
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] Set up `Section 1: Add meeting data from team calendar`
-   - check that column A has been auto filled
-   - if there is a `#REF!` error in cell A3, hover over it and select the green `Allow access` button
+   - column A should be auto filled 
+     - if there is an error, please review [Errors and How To Resolve Them](https://github.com/hackforla/admin-calendaring/wiki/Errors-and-How-To-Resolve-Them) in a new tab
+       - in case the error is unresolved and you have had to reach out to the Admin team
+         - [ ] add the `bug` label and do not proceed further
+   - all rows in columns B, O, P, T and U, except the last one, should be light grey
+   - the values for column S changed to `YES`
+   - column V should be auto filled
    - delete all rows without any meeting names except for one
- (_Cells that have a formula are filled in light grey_)
-   - check that the formula in column B is copied till the last row with a meeting name in this section 
-   - check that the formula in column J is copied till the last row with a meeting name in this section
-   - check that the formula in column L is copied till the last row with a meeting name in this section
-   - check that the formula in column Q is copied till the last row with a meeting name in this section
-   - check that the formula in column R is copied till the last row with a meeting name in this section
-   - check that the values for column U changed to `YES`
-   - check that the formula in column V is copied till the last row with a meeting name in this section
-   - check that the formula in column W is copied till the last row with a meeting name in this section
-   - check that column X has been auto filled
+
+- [ ] Set up `Section 2: Add meetings that are on the team calendar but not in Section 3`
+   - all rows in columns O, P, S, T and U, except the last one, should be light grey
 - [ ] Set up `Section 3: Data Pulled From Zoom Setup Spreadsheet`
-   - check that columns A,D,E,F,H and J have been auto filled
+   - columns A, E, F, G, I and J should be auto filled
    - delete all rows without any meeting names except for one (SHIFT+CRTL+down arrow will select all empty rows)
-- [ ] In cell C1, add the cell number of the first cell with a meeting name in column A of Section 3
+- [ ] In cell C1, replace the current cell number with the cell number of the first cell with a meeting name in column A of Section 3
 
 _You are done with this tab._
 
