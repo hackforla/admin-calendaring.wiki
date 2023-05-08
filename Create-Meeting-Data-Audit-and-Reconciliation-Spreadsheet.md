@@ -8,8 +8,8 @@ Copy the following block of instructions into a new comment on your issue and se
 - [ ] Use the template to create a new document for your audit
    - open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) in a new tab
    - select `USE TEMPLATE` button
-   - add the newly created document's link to resource 1.0
    - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
+   - add the newly created document's name and link to resource 1.0
 - [ ]  Move File to the `Org Level Audits` folder in the project's or CoP's drive
 _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` use Option 2_
 - Option 1
