@@ -28,16 +28,6 @@ _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` us
   - open the `Org Level Audits` folder
   - choose `Move here`
   - choose `Move`
-### Set up the `Details` tab
-_You should be on the `Details` tab of the spreadsheet after moving the file, but in case you are not, please access the `Details` tab of the spreadsheet_
-- [ ] add project or CoP name and initials in the `Details` tab
-   - in cell B10, add the project or CoP name from the drop down
-   - in cell B11, add the project or CoP name from the drop down
-   - in cell B12, add the project or CoP initials from the drop down
-- [ ] Allow access to external spreadsheet
-   - in cell B12, check that there is at least one Slack handle (name preceded by @)
-     - if there is a `#REF!` error, hover over it and select the green `Allow access` button
-       - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
 ### Close Out this Task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
    - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
