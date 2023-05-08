@@ -32,6 +32,6 @@ _Start with Option 1 and if the `Org Level Audits` folder is not in `Starred` us
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
    - check the box for `Create Meeting Data Audit and Reconciliation Spreadsheet` in the Action items of this issue
    - remove `status: needs audit spreadsheet` label
-   - close the tabs you just opened (wiki, spreadsheet and document)
+   - close the tabs you just opened (wiki, spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
 ```
