@@ -21,6 +21,7 @@ Access the `Details` tab and complete the following
    - in cell B12, check that there is at least one Slack handle (name preceded by @)
      - if there is a `#REF!` error, hover over it and select the green `Allow access` button
        - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
+       - [ ] add the `bug` label and do not proceed further
 
 _You are done with this tab._
 
