@@ -130,7 +130,7 @@ _You are done with this tab._
 ### Close out this task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
    - check the box for `Setup Automation Formulas for the Audit` in the `Admin Prep` action items of this issue
-   - remove `status: needs automation formulas` label
+   - remove `status: needs needs spreadsheet set up` label
    - close the tabs you just opened (wiki, spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
 ````
