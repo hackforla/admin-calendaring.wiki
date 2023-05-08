@@ -5,19 +5,19 @@ Copy the following block of instructions into a new comment on your issue and se
 ## Perform hackforla.org/VRMS Audit
 ### Project specific steps (scroll down for CoP specific steps)
 - [ ] Open Resource(s)
-   - open resource 2.0
+   - open resource 1.0
    - access https://www.hackforla.org/projects
    - locate your project card and access the project's page
    - view side by side
    - copy the URL for your project's page
-   - on the `Details` sheet in resource 2.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B5 with the URL
+   - on the `Details` sheet in resource 1.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B5 with the URL
 #### Compare meetings in the Zoom Setup spreadsheet against meetings that appear on the project's page 
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the project's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match._
 
 Access the `hackforla.org/VRMS` tab and complete the following
 - [ ] in `Section 1`, which is dependent on data in `Section 4`
    - if there is meeting data in `Section 4`, check that columns A and B are hidden (column C is the first column you will see)
-   - if there is meeting data in `Section 4`, check that the value in cell B2 is set to `NO`
+   - if there is no meeting data in `Section 4`, check that the value in cell B2 is set to `NO`
 - [ ] in `Section 3: Add Meeting Data from Section 4`, find matching meetings in `Section 4` and copy the data into columns H through K of `Section 3`
 _The values in column C, M and N will change as you perform this audit step_
    - start with the first meeting in column D of `Section 2` and find it's match in `Section 4`
@@ -28,8 +28,8 @@ _The values in column C, M and N will change as you perform this audit step_
 
 ### CoP specific steps
 - [ ] Open Resource(s)
-   - open resource 2.0
-   - on the Details sheet in resource 2.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B5 with `https://www.hackforla.org/communities-of-practice`
+   - open resource 1.0
+   - on the Details sheet in resource 1.0, replace the text that says `https://www.hackforla.org/projects/[Replace PROJECT-NAME]`, in B5 with `https://www.hackforla.org/communities-of-practice`
 #### Compare meetings in the Zoom Setup spreadsheet against meetings that appear on the CoP's page 
 _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet match with the CoP's page. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match._
 
