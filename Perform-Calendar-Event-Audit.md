@@ -16,18 +16,18 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] in `Section 1: Add meeting data from team calendar`, add information about the meeting name in column A using the information on the team's calendar 
-   - select the meeting you want to edit, then select the pencil icon to access the details about the meeting
-   - fill out columns C through T (skip columns J and L)
+   - on the team's calendar, select the meeting you want to edit, then select the pencil icon to access the details about the meeting
+   - fill out columns C through R (columns O and P will auto fill if `YES` is selected for column N)
      - if any meeting in column A is not on the team's calendar, fill only column C by selecting "NO"
      - to fill out column J `Zoom Account`, use the following: 
        - if the Zoom account is not mentioned, select `Unknown`
        - if you know that it is a team member's personal account, select `Personal`
        - if the link starts with: `https://us02web.zoom.us/j/445145****?`, select `Bonnie's Zoom`
-   - select the `X` next to the meeting name to exit the details window
+   - once all the information for the meeting has been added, select the `X` next to the meeting name  on the team's calendar to exit the details window
 - [ ] in `Section 2: Add meetings that are on the team calendar but not in Section 3`, add information about meetings on the team's calendar that are not listed in `Section 1`
-   - select the meeting you want to edit, then select the pencil icon to access the details about the meeting
-   - fill out columns D through T (skip columns J and L), using the same criteria as above
-   - select the `X` next to the meeting name to exit the details window
+   - on the team's calendar, select the meeting you want to edit, then select the pencil icon to access the details about the meeting
+   - fill out columns D through R, using the same criteria as above for column J
+   - once all the information for the meeting has been added, select the `X` next to the meeting name  on the team's calendar to exit the details window
 
 ### Close out this task
 - [ ] You are done with all the steps in this task. Close it out in the main body of the issue
