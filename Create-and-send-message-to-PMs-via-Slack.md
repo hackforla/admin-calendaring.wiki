@@ -18,7 +18,7 @@ _In this step, you will create a customized message to send to the PMs of the pr
    - in the right side panel, select the mail merge icon <img src="https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png" width="20" height="20">
    - in the panel that opens up, select `Emails`
    - choose `SELECT` next to `Select recipients`
-   - type/paste the name of resource 2.0 in the search bar and select enter
+   - type/paste the name of resource 1.0 in the search bar and select enter
    - link the spreadsheet by double clicking on the name or  choosing `SELECT`
    - in the same Mail Merge panel, select the down arrow under `Selected sheet` and select `MailMergeData`
    - select `NEXT`
