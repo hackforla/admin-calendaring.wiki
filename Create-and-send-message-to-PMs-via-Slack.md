@@ -3,14 +3,14 @@
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 ````
 ## Create and send message to PMs via Slack
-### Create a new comment on the audit issue and paste the link into resource 2.0 
+### Create a new comment on the audit issue and paste the link into resource 1.0 
 - [ ] Create the new comment
    - in the empty comment below this one, paste the following `### Post Audit Messaging` heading
    - select the green `Comment` button
    - copy the `### Post Audit Messaging` comment link (the comment you just created)
-- [ ] Paste comment link in resource 2.0
-   - open resource 2.0 in a new tab
-   - in the `Details` tab, paste it into cell B13
+- [ ] Paste comment link in resource 1.0
+   - open resource 1.0 in a new tab
+   - in the `Details` tab, paste it into cell B14
 ### Create Post Audit Messaging Document
 _In this step, you will create a customized message to send to the PMs of the project or CoP, informing them of the next steps. Please note that you will NOT be sending emails, but will only copy the message shown in the preview and paste it into the `Post Audit Messaging` comment and then in Slack._
 - [ ] create the message
