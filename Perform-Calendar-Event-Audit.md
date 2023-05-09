@@ -16,7 +16,7 @@ _In this step, you will determine if the meetings in the Zoom Setup Spreadsheet 
 
 Access the `Calendar Event Audit` tab and complete the following
 - [ ] in `Section 1: Add meeting data from team calendar`, add information about the meeting name in column A using the information on the team's calendar 
-   - on the team's calendar, select the meeting you want to edit, then select the pencil icon to access the details about the meeting
+   - on the team's calendar, select the meeting you want to audit, then select the pencil icon to access the details about the meeting
    - fill out columns C through R (columns O and P will auto fill if `YES` is selected for column N)
      - if any meeting in column A is not on the team's calendar, fill only column C by selecting "NO"
      - to fill out column J `Zoom Account`, use the following: 
