@@ -5,7 +5,11 @@ Copy the following block of instructions into a new comment on your issue and se
 ## Create and send message to PMs via Slack
 ### Create a new comment on the audit issue and paste the link into resource 1.0 
 - [ ] Create the new comment
-   - in the empty comment below this one, paste the following `### Post Audit Messaging` heading
+   - in the empty comment below this one, paste the following heading
+  ```
+  ### Post Audit Messaging
+
+  ```
    - select the green `Comment` button
    - copy the `### Post Audit Messaging` comment link (the comment you just created)
 - [ ] Paste comment link in resource 1.0
