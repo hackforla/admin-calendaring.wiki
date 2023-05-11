@@ -1,6 +1,6 @@
 # 1. Update Meeting Titles
 
-## Format in Calendars, Zoom Setup Google Sheet, Zoom Accounts, Slack
+## 1.1 Format in Calendars, Zoom Setup Google Sheet, Zoom Accounts, Slack
 Revise the titles for the meetings to be in this format everywhere except VRMS (see VRMS rules below) 
 - Format: Project Initials: Name of meeting 
 - Example: YJN: Research
@@ -15,7 +15,7 @@ Revise the titles for the meetings to be in this format everywhere except VRMS (
 1. If it is an All Team meeting, call PROJECT INITIALS: Team, e.g. EA: Team
 1. If It is a Product or Project Management meeting. call it PROJECT INITIALS: PM, e.g. BN: PM
 
-## Format in VRMS
+## 1.2 Format in VRMS
 In VRMS skip using the project name  
 - Format: Name of meeting 
 - Example: Research
