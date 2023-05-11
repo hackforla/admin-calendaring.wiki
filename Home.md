@@ -23,6 +23,7 @@ This wiki has info about what we are doing and instructions on how to do specifi
 
 #### Recommendations and Next Steps
 - [Create and send message to PMs via Slack](https://github.com/hackforla/admin-calendaring/wiki/Create-and-send-message-to-PMs-via-Slack)
+- [Perform the post-audit next steps to standardize all meeting data](https://github.com/hackforla/admin-calendaring/wiki/Perform-the-post-audit-next-steps-to-standardize-all-meeting-data)
 - [Review team feedback and respond](https://github.com/hackforla/admin-calendaring/wiki/Review-team-feedback-and-respond)
 
 ## Documents and Resources specific to this project
