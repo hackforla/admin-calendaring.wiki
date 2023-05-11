@@ -1,4 +1,4 @@
-# Update VRMS
+# 3. Update VRMS
 
 Keeping VRMS updated makes sure that your events show up on the hackforla.org website.
 
