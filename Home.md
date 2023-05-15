@@ -32,3 +32,4 @@ This wiki has info about what we are doing and instructions on how to do specifi
 - [CAL: Zoom meeting audit](https://docs.google.com/spreadsheets/d/1KKkULDX3g4Ou7qN3i7B9JJxs7P4ubyc9MUkAV7C56yw/)  - restricted to people who have access to the folder above (see prerequisites above)
 - [Template: [Project Name]: Meeting Data Audit and Reconciliation](https://docs.google.com/spreadsheets/d/1Dap_ke_FWwN3IqP9YOHVtusu2wYwAvdsUMjWdPpltp8/template/preview)
 - [Template: [Project Name]: Post Audit Recommendations](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview)
+- [Calendaring How Tos](https://github.com/hackforla/admin-calendaring/wiki/Calendaring-How-Tos)
