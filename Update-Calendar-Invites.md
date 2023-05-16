@@ -2,7 +2,8 @@
 
 We strive to make the calendar invites informative to everyone who is invited.
 
-2.1 Add the name of the Zoom account that is hosting the meeting to specify if it is a personal account, Bonnie's Zoom link or an HfLA Zoom account 
+2.1 Add the name of the Zoom account that is hosting the meeting to specify if it is an HfLA Zoom account (if not already pasted with the full invite), 
+a personal account or Bonnie's Zoom link
 
 2.2 Add a copy of the invite from Zoom (you can remove the list of dates), that shows what Zoom account is hosting the meeting
 
