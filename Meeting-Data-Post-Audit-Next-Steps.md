@@ -2,7 +2,7 @@
 
 The team calendar for your project needs to be updated so that it follows all the set up standards. 
 
-- 
+- All calendar invites should follow a standard naming convention. Rename the meeting using the [`Update Meeting Titles` guidelines](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles). 
 
 - All calendar invites should display the name of the Zoom account hosting the meeting. Add the name of the Zoom account that is hosting the meeting to specify if it is an HfLA Zoom account (if not already pasted with the full invite), a personal account or Bonnie's Zoom link
 
@@ -12,7 +12,7 @@ The team calendar for your project needs to be updated so that it follows all th
 
 - All calendar invites should (recommended) have the `Modify Event` option selected. Review the hack for LA guidance on [Guest Permission for Google Calendar events](https://github.com/hackforla/product-management/wiki/Guest-Permissions-for-Google-Calendar-Invites).  Although, it is recommended, there are circumstances where it may not be appropriate
 
-- All meeting invites should have the Pacific Time Zone. Change the meeting time zone to Pacific time zone (PST or PDT). (HfLA and your project need this standardization to do audits.  You will see time zones show up in places like the Zoom Setup sheet)
+- All calendar invites should have the Pacific Time Zone. Change the meeting time zone to Pacific time zone (PST or PDT). (HfLA and your project need this standardization to do audits.  You will see time zones show up in places like the Zoom Setup sheet)
 
 - All calendar invites for recurring meetings should be owned by the team calendar. Have the owner of the meeting [transfer team meeting in google calendar](https://github.com/hackforla/product-management/wiki/Google-Calendar:-Change-owner-of-calendar-invite)
 
