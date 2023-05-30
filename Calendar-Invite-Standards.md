@@ -1,4 +1,4 @@
-# Update Calendar Invite
+# Calendar Invite Standards
 
 The team calendar for your project needs to be up-to-date so that it displays the most current meeting information and follows all set up standards. 
 
