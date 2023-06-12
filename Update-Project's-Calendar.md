@@ -19,11 +19,11 @@ _In this step, you will be updating the team's calendar so that it displays the 
    - move to the next month on the team calendar
    - select the meeting you want to update, then select the pencil icon to access the details about the meeting
    - using the Calendar Invite Standards, update all the valid meetings in compliance of the standards\
-   - update the invite to reflect if 
-    - a meeting has been moved to another day
-    - a meeting has been moved to another time
-    - a meeting's host has changed
-   - if there are meetings that have been canceled, delete them from the calendar invite (other instances, Zoom etc, will be updated later)
+   - update the invite if 
+     - a meeting has been moved to another day
+     - a meeting has been moved to another time
+     - a meeting's host has changed
+   - if there is a meeting that has been canceled, delete them from the calendar invite (other instances, Zoom etc, will be updated later)
 
 
 ```
