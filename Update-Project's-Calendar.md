@@ -14,10 +14,16 @@ _In this step, you will be updating the team's calendar so that it displays the 
      - if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
        - access the project's calendar by finding the email/name in the left panel, under `My calendars`, and checking the box(es) (make sure no other boxes are checked)
    - Calendar Invite Standards
-     open [Calendar Invite Standards](https://github.com/hackforla/admin-calendaring/wiki/Calendar-Invite-Standards) in a new tab
+     - open [Calendar Invite Standards](https://github.com/hackforla/admin-calendaring/wiki/Calendar-Invite-Standards) in a new tab
 - [ ] Update calendar invites
-
-
+   - move to the next month on the team calendar
+   - select the meeting you want to update, then select the pencil icon to access the details about the meeting
+   - using the Calendar Invite Standards, update all the valid meetings in compliance of the standards\
+   - update the invite to reflect if 
+    - a meeting has been moved to another day
+    - a meeting has been moved to another time
+    - a meeting's host has changed
+   - if there are meetings that have been canceled, delete them from the calendar invite (other instances, Zoom etc, will be updated later)
 
 
 ```
