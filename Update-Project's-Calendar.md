@@ -15,10 +15,11 @@ _In this step, you will be updating the team's calendar so that it displays the 
        - access the project's calendar by finding the email/name in the left panel, under `My calendars`, and checking the box(es) (make sure no other boxes are checked)
    - Calendar Invite Standards
      - open [Calendar Invite Standards](https://github.com/hackforla/admin-calendaring/wiki/Calendar-Invite-Standards) in a new tab
+     - view side by side
 - [ ] Update calendar invites
    - move to the next month on the team calendar
    - select the meeting you want to update, then select the pencil icon to access the details about the meeting
-   - using the Calendar Invite Standards, update all the valid meetings in compliance of the standards\
+   - using the `Calendar Invite Standards`, update the meeting to comply with the standards
    - update the invite if 
      - a meeting has been moved to another day
      - a meeting has been moved to another time
