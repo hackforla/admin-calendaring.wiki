@@ -7,7 +7,6 @@ Copy the following block of instructions into a new comment on your issue and se
 - [ ] Close the wiki page you just opened
 
 _In this step, you will be updating the team's calendar so that it displays the current meeting information correctly and follows all the standards for calendar invites. The team's calendar will then be used for the audit process as the source of truth._
-
 - [ ] Open Resources
    - Team Calendar
      - if you are the PM on the project, open the project's email account and go to the calendar
@@ -19,15 +18,21 @@ _In this step, you will be updating the team's calendar so that it displays the 
 - [ ] Update calendar invites
    - move to the next month on the team calendar
    - clean up the calendar
-    - if there is a meeting that has been canceled, delete it from the calendar invite (other instances, Zoom etc, will be updated later)
-   - for the valid meetings that remain on the calendar
-    - select the meeting you want to update, then select the pencil icon to access the details about the meeting
-    - using the `Calendar Invite Standards`, update the meeting to comply with the standards **AND** 
-   - update the invite if (in compliance with the standards)
-     - a meeting has been moved to another day
-     - a meeting has been moved to another time
-     - a meeting's host has changed
-
+     - if there are any meetings that have been canceled, delete them from the calendar (other instances, Zoom etc, will be updated later)
+   - repeat for every valid meeting that remains on the calendar
+     - select the meeting you want to update, then select the pencil icon to access the details about the meeting
+     - using the `Calendar Invite Standards`, update the meeting to comply with the standards **AND** 
+     - update the invite if (in compliance with the standards)
+       - the meeting has been moved to another day
+       - the meeting has been moved to another time
+       - the meeting's duration has changed
+       - the meeting's host has changed
+- [ ] Close out this task
+_You are done with all the steps in this task. Close it out in the main body of the issue_
+   - check the box for `Update Project's Calendar ` in the `Prep` action items of this issue
+   - remove `status: needs calendar cleanup` label
+   - close the tabs you just opened (wiki, calendar)
+   - hide this comment as RESOLVED, you are finished with this step
 
 
 
