@@ -6,7 +6,7 @@ Copy the following block of instructions into a new comment on your issue and se
 ## Update Project's Calendar
 - [ ] Close the wiki page you just opened
 
-_In this step, you will be updating the team's calendar so that it displays the current meeting information correctly and follows all the standards for calendar invites._
+_In this step, you will be updating the team's calendar so that it displays the current meeting information correctly and follows all the standards for calendar invites. The team's calendar will then be used for the audit process as the source of truth._
 
 - [ ] Open Resources
    - Team Calendar
@@ -22,7 +22,7 @@ _In this step, you will be updating the team's calendar so that it displays the 
     - if there is a meeting that has been canceled, delete it from the calendar invite (other instances, Zoom etc, will be updated later)
    - for the valid meetings that remain on the calendar
     - select the meeting you want to update, then select the pencil icon to access the details about the meeting
-    - using the `Calendar Invite Standards`, update the meeting to comply with the standards AND 
+    - using the `Calendar Invite Standards`, update the meeting to comply with the standards **AND** 
    - update the invite if (in compliance with the standards)
      - a meeting has been moved to another day
      - a meeting has been moved to another time
