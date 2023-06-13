@@ -18,7 +18,7 @@ _In this step, you will be updating the team's calendar so that it displays the 
 - [ ] Update calendar invites
    - move to the next month on the team calendar
    - clean up the calendar
-     - if there are any meetings that have been canceled, delete them from the calendar (other instances, Zoom etc, will be updated later)
+     - if there are any meetings on the calendar that are no longer valid, delete them from the calendar (other instances, Zoom etc., will be updated later)
    - repeat for every valid meeting that remains on the calendar
      - select the meeting you want to update, then select the pencil icon to access the details about the meeting
      - using the `Calendar Invite Standards`, update the meeting to comply with the standards **AND** 
