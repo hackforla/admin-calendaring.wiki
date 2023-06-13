@@ -1,17 +1,17 @@
-# Update Project's Calendar
+# Update Team Calendar
 
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 
 ```
-## Update Project's Calendar
+## Update Team Calendar
 - [ ] Close the wiki page you just opened
 
 _In this step, you will be updating the team's calendar so that it displays the current meeting information correctly and follows all the standards for calendar invites. The team's calendar will then be used for the audit process as the source of truth._
 - [ ] Open Resources
    - Team Calendar
-     - if you are the PM on the project, open the project's email account and go to the calendar
+     - if you are the PM on the project/CoP, open the project/CoP's email account and go to the calendar
      - if you are the doing this work via the hfla-email-all, open the [calendar](https://calendar.google.com/calendar/) for hfla-email-all
-       - access the project's calendar by finding the email/name in the left panel, under `My calendars`, and checking the box(es) (make sure no other boxes are checked)
+       - access the project/CoP's calendar by finding the email/name in the left panel, under `My calendars`, and checking the box(es) (make sure no other boxes are checked)
    - Calendar Invite Standards
      - open [Calendar Invite Standards](https://github.com/hackforla/admin-calendaring/wiki/Calendar-Invite-Standards) in a new tab
      - view side by side
@@ -29,7 +29,7 @@ _In this step, you will be updating the team's calendar so that it displays the 
        - the meeting's host has changed
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
-   - check the box for `Update Project's Calendar ` in the `Prep` action items of this issue
+   - check the box for `Update Team Calendar ` in the `Prep` action items of this issue
    - remove `status: needs calendar cleanup` label
    - close the tabs you just opened (wiki, calendar)
    - hide this comment as RESOLVED, you are finished with this step
