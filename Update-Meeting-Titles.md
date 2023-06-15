@@ -12,7 +12,7 @@ Revise the titles for the meetings to be in this format everywhere except VRMS (
 1. If it is a meeting for Research, call it PROJECT INITIALS: Research, e.g. YJN: Research
 1. If it is a meeting for Design, call it PROJECT INITIALS: Design, e.g. FOLA: Design
 1. If it is a meeting for both, call it PROJECT INITIALS: Design/Research or PROJECT INITIALS: UI/UX, e.g. TWE: Design/Research or TWE: UI/UX
-1. If it is an All Team meeting, call PROJECT INITIALS: Team, e.g. EA: All Team
+1. If it is an All Team meeting, call PROJECT INITIALS: Team, e.g. EA: Team
 1. If It is a Product or Project Management meeting. call it PROJECT INITIALS: PM, e.g. BN: PM
 
 ## Format in VRMS
