@@ -16,6 +16,7 @@ You will open resource 1.0 and access the `Zoom Accounts Audit` sheet, which has
    - set up side by side view with the issue window
 
 _You will now copy and paste meeting data._
+- [ ] In resource 1.0, access the `Zoom Accounts Audit` sheet
 - [ ] Add meeting data to `Section 2: Copy and Paste Meeting Details from Section 3 Here`
 _The values in column O, P and Q will change as you perform this audit step_
   - start with the first meeting in column B of `Section 1: Meetings on the Team's Calendar` and find it's match in column B of `Section 3: Meeting data from Zoom accounts`
