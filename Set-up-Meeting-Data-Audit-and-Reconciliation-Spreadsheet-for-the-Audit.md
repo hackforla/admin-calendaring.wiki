@@ -2,7 +2,102 @@
 
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 
+```
+## Set up Setup Meeting Data Audit and Reconciliation Spreadsheet for the Audit
+### Purpose
+In this step, you will set up the audit spreadsheet for your project/CoP's audit.
+
+### Task Outline
+You will open the audit spreadsheet in resource 1.0 and access different sheets to:
+- perform a pre-audit check
+- customize it for your project/CoP
+
+### Task Details
+- [ ] Close the wiki page you just opened
+- [ ] Open Resource(s)
+   - open resource 1.0 in a new window
+   - setup side by side view with the issue window
+
+_You will now be accessing the different sheets._
+- [ ] Customize the `Details` sheet
+_Access the `Details` tab and complete the following:_
+   - in cell B6, add the URL for the audit spreadsheet (copy the URL from the address bar starting at `https:` till the `/` before `edit` and paste it in B6)
+   - in cell B9, add the project or CoP name from the drop down
+   - in cell B10, add the project or CoP name from the drop down
+   - in cell B11, add the project or CoP name from the drop down
+   - in cell B12, add the project or CoP initials from the drop down
+   - in cell B13, check that there is at least one Slack handle (name preceded by @)
+     - if there is a `#REF!` error, hover over it and select the green `Allow access` button
+       - if cell B12 is still empty, please [follow these instructions](https://github.com/hackforla/admin-calendaring/wiki/Reach-the-Admin-Team) to contact the Admin team
+       - [ ] add the `bug` label and do not proceed further
+
+_You are done with this sheet._
+
+- [ ] Check the `Next Steps` Sheet 
+_Access the `Next Steps` tab and confirm the following (ignore any `#N/A` errors for now):_
+- In `Section 1.1: Meeting Audit Results`
+   - all rows, except the last one, in columns D, E and F are light grey (have a formula)
+- In `Section 1.2: Meetings with 'Does not Repeat' status`
+     - the first cell is light grey (has a formula)
+     - all rows, except the last one, in columns D, E and F are light grey (have a formula)
+- In `Section 1.3: Meetings not in the Zoom Setup Spreadsheet but mentioned in and need to be deleted from`
+   - the first cell in `1.3.1 Zoom Setup Spreadsheet` and all cells in column F, except the last, are light grey (have a formula)
+   - the first cell in `1.3.2 Zoom Accounts` and all cells in column F, except the last, are light grey (have a formula)
+   - the first cell in `1.3.3 hackforla.org/VRMS` and all cells in column F, except the last, are light grey (have a formula)
+
+_You are done with this sheet._
+
+- [ ] Check the `Team Calendar Events` Sheet
+_Access the `Team Calendar Events` tab and confirm the following:_
+- all rows, except the last one, in columns L, M, P and Q are light grey (have a formula)
+
+_You are done with this sheet._
+
+- [ ] Check the `Zoom Setup Spreadsheet Audit` Sheet 
+_Access the `Zoom Setup Spreadsheet Audit` tab and confirm the following (ignore any `#N/A` errors for now):_
+- In `Section 1: Meetings on the Team's Calendar` 
+   - cell B3 is light grey (has a formula)
+   - all rows, except the last one, in columns A, P, Q and R are light grey (have a formula)
+- In `Section 3: Meetings in Zoom Setup Spreadsheet`
+     - all rows, except the last one, in columns P, Q and R are light grey (have a formula)
+
+_You are done with this sheet._
+
+- [ ] Check the `Zoom Accounts Audit` Sheet
+_Access the `Zoom Accounts Audit` tab and confirm the following (ignore any `#N/A` errors for now):_
+- In `Section 1: Meetings on the Team's Calendar`
+   - cell B3 is light grey (has a formula)
+   - all rows, except the last one, in columns A, O, P and Q are light grey (have a formula)
+   - cell R3 is light grey (has a formula)
+- In `Section 3: Meeting data from Zoom accounts`
+   - all rows, except the last one, in columns O, P and Q are light grey (have a formula)
+
+_You are done with this sheet._
+
+- [ ] Check the `hackforla.org-VRMS` Sheet
+_Access the `hackforla.org-VRMS` tab and confirm the following (ignore any `#N/A` errors for now):_
+- In `Section 1: Meetings on the Team's Calendar`
+   - cell D3 is light grey (has a formula)
+   - all rows, except the last one, in columns B, M, N and O are light grey (have a formula)
+   - cell P3 is light grey (has a formula)
+- In `Section 3: Meetings on `
+   - all rows, except the last one, in columns M, N and O are light grey (have a formula)
+
+_You are done with this sheet._
+
+- [ ] Close out this task
+_You are done with all the steps in this task. Close it out in the main body of the issue._
+   - check the box for `Set up Meeting Data Audit and Reconciliation Spreadsheet for the Audit` in the `Admin Prep` action items of this issue
+   - remove the
+     -  `status: needs spreadsheet set up` label
+     -  `admin prep` label
+   - add the `audit` label
+   - close the tab you just opened (spreadsheet)
+   - hide this comment as RESOLVED, you are finished with this step
+
+```
 ````
+TO DELETE
 ## Set up Setup Meeting Data Audit and Reconciliation Spreadsheet for the Audit
 - [ ] Open Resource(s)
    - open resource 1.0 in a new window
