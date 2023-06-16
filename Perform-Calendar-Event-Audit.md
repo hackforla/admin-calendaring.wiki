@@ -22,7 +22,7 @@ _You will now add meeting details._
 - move to the next month on the team calendar
 - repeat for every unique meeting on the calendar (e.g. if a meeting repeats weekly, add it's details only once)
    - select the meeting you want to add details about, then select the pencil icon to access the details about the meeting
-   - fill out columns A through O (columns L and M will auto fill if `YES` is selected for column K)
+   - on the `Team Calendar Events` sheet, fill out columns A through O with the details about the meeting (columns L and M will auto fill if `YES` is selected for column K)
      - to fill out column G `Zoom Account`, use the following tips: 
        - if the Zoom account is not mentioned in the description of the meeting, select `Unknown`
        - if you know that it is a team member's personal account, select `Personal`
