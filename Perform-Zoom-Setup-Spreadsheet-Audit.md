@@ -28,8 +28,8 @@ _The values in column P, Q and R will change as you perform this audit step_
     - select `NO` in column A of `Section 3` if there isn't already a `YES` selected
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
-   - check the box for `Perform Zoom Accounts Audit` in the `Audit` action items of this issue
-   - remove `status: needs Zoom accounts audit` label
-   - close the tabs you just opened (wiki, spreadsheet)
+   - check the box for `Perform Zoom Setup Spreadsheet Audit` in the `Audit` action items of this issue
+   - remove `status: needs Zoom Setup spreadsheet audit` label
+   - close the tabs you just opened (spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
 ```
