@@ -28,7 +28,6 @@ _The values in column O, P and Q will change as you perform this audit step_
    - repeat these steps for every meeting in `Section 1`
 - [ ] Identify meetings that are in any Zoom account but not on the team calendar
     - select `NO` in column A of `Section 3` if there isn't already a `YES` selected
-
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
    - check the box for `Perform Zoom Accounts Audit` in the `Audit` action items of this issue
