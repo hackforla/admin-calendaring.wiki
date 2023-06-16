@@ -16,13 +16,16 @@ You will open resource 1.0 and access the `Zoom Setup Spreadsheet Audit` sheet, 
 _You will now copy and paste meeting data._
 - [ ] Add meeting data to `Section 2: Copy and Paste Meeting Details from Section 3 Here`
 _The values in column P, Q and R will change as you perform this audit step_
-- start with the first meeting in column B of `Section 1: Meetings on the Team's Calendar` and find it's match in column B of `Section 3: Meetings in Zoom Setup Spreadsheet`
-  - if you find the match
-   - copy the `Name of Meeting`, `Meeting Weekday`, `Meeting Time Start (Pacific Time)`, `Meeting Time End (Pacific Time)`, `Meeting Recurs`, `Zoom Account` and `What the Meeting Title Should Say (Auto)` for the meeting from section 3
-   - paste the values into section 2 for the matching meeting starting from column I and ending at column O
- - if you don't find the match
-   - select `NO` in column A of `Section 3` for that meeting
-   - leave I through O in `Section 2` empty in for that meeting
+  - start with the first meeting in column B of `Section 1: Meetings on the Team's Calendar` and find it's match in column B of `Section 3: Meetings in Zoom Setup Spreadsheet`
+     - if you find the match
+       - select `YES` in column A of `Section 3` for that meeting
+       - copy the `Name of Meeting`, `Meeting Weekday`, `Meeting Time Start (Pacific Time)`, `Meeting Time End (Pacific Time)`, `Meeting Recurs`, `Zoom Account` and `What the Meeting Title Should Say (Auto)` for the meeting from section 3
+       - paste the values into section 2 for the matching meeting starting from column I and ending at column O
+    - if you don't find the match
+      - leave I through O in `Section 2` empty in for that meeting
+   - repeat these steps for every meeting in `Section 1`
+- [ ] Identify meetings that are in the Zoom Setup spreadsheet but not on the team calendar
+    - select `NO` in column A of `Section 3` if there isn't already a `YES` selected
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
    - check the box for `Perform Zoom Accounts Audit` in the `Audit` action items of this issue
