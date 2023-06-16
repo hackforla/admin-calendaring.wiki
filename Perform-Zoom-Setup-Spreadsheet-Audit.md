@@ -4,7 +4,7 @@ Copy the following block of instructions into a new comment on your issue and se
 ```
 ## Perform Zoom Setup Spreadsheet Audit
 ### Purpose
-In this step, you will determine if the meetings in the Zoom accounts match with the team calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
+In this step, you will determine if the meetings in the Zoom Setup spreadsheet match with the team calendar. There may be slight differences in the meeting names, meeting start/end times but if the majority of the data matches, consider the meetings a match.
 ### Task Outline
 You will open resource 1.0 and access the `Zoom Setup Spreadsheet Audit` sheet, which has 3 sections. Only sections 1 and 3 should have data. You will copy data from `Section 3: Meetings in Zoom Setup Spreadsheet` and add it to `Section 2: Copy and Paste Meeting Details from Section 3 Here`.
 ### Task Details
