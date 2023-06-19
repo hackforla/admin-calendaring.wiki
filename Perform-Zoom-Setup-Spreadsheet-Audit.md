@@ -23,7 +23,7 @@ _The values in column P, Q and R will change as you perform this audit step_
        - copy the `Name of Meeting`, `Meeting Weekday`, `Meeting Time Start (Pacific Time)`, `Meeting Time End (Pacific Time)`, `Meeting Recurs`, `Zoom Account` and `What the Meeting Title Should Say (Auto)` for the meeting from section 3
        - paste the values into section 2 for the matching meeting starting from column I and ending at column O
     - if you don't find the match
-      - leave I through O in `Section 2` empty in for that meeting
+      - leave I through O in `Section 2` empty for that meeting
    - repeat these steps for every meeting in `Section 1`
 - [ ] Identify meetings that are in the Zoom Setup spreadsheet but not on the team calendar
     - select `NO` in column A of `Section 3` if there isn't already a `YES` selected
