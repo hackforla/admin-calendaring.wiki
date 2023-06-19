@@ -1,3 +1,4 @@
+### For All Meetings in a Zoom Account
 #### Log into the Zoom account using 1Password
 - log into 1Password
    - open two tabs
