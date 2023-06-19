@@ -51,7 +51,7 @@ You will create a new comment with the heading `### Post Audit Messaging` and pa
    - from the comment you just updated, copy the message under `Slack Messaging` 
    - in another window, access the appropriate project or CoP channel in the HackforLA Slack workspace
    - paste the copied text into a new message window and send the message
-- [ ] Delete the Google doc
+- [ ] Delete the Google document you marked `To Delete`
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
    - check the box for `Create and send message to PMs via Slack` in the Action items of this issue
@@ -60,7 +60,6 @@ _You are done with all the steps in this task. Close it out in the main body of 
    - move the issue to the `Questions/Review` on the project board
    - unassign yourself
    - assign the PMs you sent the messages to
-   - delete the document you marked `To Delete`
    - close the tabs you just opened (message preview window and spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
 
