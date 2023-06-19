@@ -8,7 +8,7 @@ Copy the following block of instructions into a new comment on your issue and se
 In this step, you will create a customized message via Mail Merge in a Google doc template and send the message to the project/CoP PMs with the next steps.
 
 ### Task Outline
-You will create a new comment with the heading `### Post Audit Messaging` and paste the comment link in the `Details` page of resource 1.0. You will then use the template to create a disposal Google doc, use Mail Merge to create two custom messages, one for Slack and one for GitHub, and send them.
+You will create a new comment with the heading `### Post Audit Messaging` and paste the comment link in the `Details` page of resource 1.0. You will then use the template to create a Google doc, (doesn't need to be saved)use Mail Merge to create two custom messages, one for Slack and one for GitHub, and send them.
 
 ### Task Details
 - [ ] Close the wiki page you just opened
@@ -26,6 +26,7 @@ You will create a new comment with the heading `### Post Audit Messaging` and pa
 - [ ] Create the disposal Google doc and custom messages
    - open [Template for Post Audit Messaging](https://docs.google.com/document/d/1JBaV6On9hAJnpH9OoUw3pt-KMcYSo0bEWkUgtIHDzCw/template/preview) (open in new tab)
    - select the `USE TEMPLATE` button
+   - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for and replacing `Draft` with ` To Delete`
    - in the right side panel, select the mail merge icon <img src="https://user-images.githubusercontent.com/75643389/227968885-48aa4e40-ff9f-4200-8931-b888004388ee.png" width="20" height="20">
    - in the panel that opens up, select `Emails`
    - choose `SELECT` next to `Select recipients`
@@ -50,6 +51,7 @@ You will create a new comment with the heading `### Post Audit Messaging` and pa
    - from the comment you just updated, copy the message under `Slack Messaging` 
    - in another window, access the appropriate project or CoP channel in the HackforLA Slack workspace
    - paste the copied text into a new message window and send the message
+- [ ] Delete the Google doc
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
    - check the box for `Create and send message to PMs via Slack` in the Action items of this issue
@@ -58,7 +60,8 @@ _You are done with all the steps in this task. Close it out in the main body of 
    - move the issue to the `Questions/Review` on the project board
    - unassign yourself
    - assign the PMs you sent the messages to
-   - close the tabs you just opened (wiki, document, message preview window and spreadsheet)
+   - delete the document you marked `To Delete`
+   - close the tabs you just opened (message preview window and spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
 
 
