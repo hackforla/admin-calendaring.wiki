@@ -1,4 +1,4 @@
-### For One or More Project/CoP Meeting(s) in a Zoom Account
+### For A Specific Project/CoP Meeting(s) in a Zoom Account
 #### Log into the Zoom account using 1Password
 - log into 1Password
    - open two tabs
