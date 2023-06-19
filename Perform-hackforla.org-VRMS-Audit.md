@@ -37,7 +37,7 @@ _The values in column M, N and O will change as you perform this audit step_
        - copy the `Name of Meeting`, `Week Day`,  `Start Time (PST)` and `End Time (PST)` for the meeting from section 3
        - paste the values into section 2 for the matching meeting starting from column I and ending at column L
     - if you don't find the match
-      - leave I through L in `Section 2` empty in for that meeting
+      - leave I through L in `Section 2` empty for that meeting
    - repeat these steps for every meeting in `Section 1`
 - [ ] Identify meetings that are on the project's page but not on the team calendar
     - select `NO` in column C of `Section 3` if there isn't already a `YES` selected
