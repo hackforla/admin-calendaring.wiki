@@ -11,6 +11,7 @@ In this step, you will create a customized message via Mail Merge in a Google do
 You will create a new comment with the heading `### Post Audit Messaging` and paste the comment link in the `Details` page of resource 1.0. You will then use the template to create a disposal Google doc, use Mail Merge to create two custom messages, one for Slack and one for GitHub, and send them.
 
 ### Task Details
+- [ ] Close the wiki page you just opened
 - [ ] Create the new comment
    - in the empty comment below this one, paste the following heading
   ```
