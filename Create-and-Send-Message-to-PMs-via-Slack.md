@@ -1,9 +1,9 @@
-# Create and send message to PMs via Slack
+# Create and Send Message to PMs via Slack
 
 Copy the following block of instructions into a new comment on your issue and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 
 ````
-## Create and send message to PMs via Slack
+## Create and Send Message to PMs via Slack
 ### Purpose
 In this step, you will create a customized message via Mail Merge in a Google doc template and send the message to the project/CoP PMs with the next steps.
 
