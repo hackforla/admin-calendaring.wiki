@@ -25,7 +25,7 @@ _The values in column O, P and Q will change as you perform this audit step_
        - copy the `Name of Meeting`, `Zoom #`, `Day of the week`, `Meeting Time Start (Pacific Time)`, `Meeting Time End (Pacific Time)` and `Meeting Recurs` for the meeting from section 3
        - paste the values into section 2 for the matching meeting starting from column I and ending at column N
     - if you don't find the match
-      - leave I through N in `Section 2` empty in for that meeting
+      - leave I through N in `Section 2` empty for that meeting
    - repeat these steps for every meeting in `Section 1`
 - [ ] Identify meetings that are in any Zoom account but not on the team calendar
     - select `NO` in column A of `Section 3` if there isn't already a `YES` selected
