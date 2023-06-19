@@ -1,4 +1,4 @@
-# 5. Update Zoom Accounts
+# 4. Update Zoom Accounts
 
 An event on your team calendar is not agreeing with the data on the Zoom setup sheet. Remember to check **frequency**, **time**, **date**, **title**.
 
