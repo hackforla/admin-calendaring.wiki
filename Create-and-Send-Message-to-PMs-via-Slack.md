@@ -54,7 +54,7 @@ You will create a new comment with the heading `### Post Audit Messaging` and pa
 - [ ] Delete the Google document you marked `To Delete`
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
-   - check the box for `Create and Send Message to PMs via Slack` in the Action items of this issue
+   - check the box for `Create and Send Message to PMs via Slack` in the `Recommendations and Next Steps` action items of this issue
    - remove `status: needs post audit messaging` label
    - add `status: waiting on team feedback` label
    - move the issue to the `Questions/Review` on the project board
