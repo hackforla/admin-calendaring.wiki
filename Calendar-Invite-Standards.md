@@ -2,7 +2,7 @@
 
 The team calendar for your project needs to be up-to-date so that it displays the most current meeting information and follows all set up standards. 
 
-- All calendar invites should follow a the same naming convention standard. Rename the meeting using the [`Update Meeting Titles`](https://github.com/hackforla/admin-calendaring/wiki/Update-Meeting-Titles#format-in-calendars-zoom-setup-google-sheet-zoom-accounts-slack) guidelines
+- All calendar invites should follow a the same naming convention standard. Rename the meeting using the [`Update Meeting Titles`](https://github.com/hackforla/admin-calendaring/wiki/1.-Update-Meeting-Titles) guidelines
 
 - All calendar invites should display the name of the Zoom account hosting the meeting. Add the name of the Zoom account that is hosting the meeting to specify if it is an HfLA Zoom account, a personal account or Bonnie's Zoom link. (If you do not know which Zoom account is hosting a meeting, please check the Zoom Setup Spreadsheet, log into the mentioned Zoom account (if using an HfLA account) to confirm and then add the account name to the calendar invite.)
 
