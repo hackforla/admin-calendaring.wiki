@@ -90,7 +90,7 @@ _You are done with all the steps in this task. Close it out in the main body of 
    - check the box for `Set up Meeting Data Audit and Reconciliation Spreadsheet for the Audit` in the `Admin Prep` action items of this issue
    - remove the
      -  `status: needs spreadsheet set up` label
-     -  `admin prep` label
+     -  `audit prep` label
    - add the `audit` label
    - close the tab you just opened (spreadsheet)
    - hide this comment as RESOLVED, you are finished with this step
