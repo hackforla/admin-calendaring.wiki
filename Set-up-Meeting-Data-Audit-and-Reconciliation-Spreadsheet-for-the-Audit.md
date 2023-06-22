@@ -87,7 +87,7 @@ _You are done with this sheet._
 
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
-   - check the box for `Set up Meeting Data Audit and Reconciliation Spreadsheet for the Audit` in the `Admin Prep` action items of this issue
+   - check the box for `Set up Meeting Data Audit and Reconciliation Spreadsheet for the Audit` in the `Audit Prep` action items of this issue
    - remove the
      -  `status: needs spreadsheet set up` label
      -  `audit prep` label
