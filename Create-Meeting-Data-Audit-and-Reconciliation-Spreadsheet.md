@@ -13,7 +13,7 @@ You will open the template in a new tab, use it to create the audit spreadsheet 
 ### Task Details
 - [ ] Close the wiki page you just opened
 - [ ] Use the template to create a new document for your audit
-   - open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1QX6abgqoYONsX29gtTj5wf43HjWvlGt-_Q02OmeB_H4/template/preview) in a new tab
+   - open the [Template for Meeting Audit](https://docs.google.com/spreadsheets/d/1Y30RJ0aseNriuZFr3OIlL9oR2BCMlMZXAQsleU1uWls/edit#gid=1327440700) in a new tab
    - select `USE TEMPLATE` button
    - rename file by replacing `[Replace PROJECT NAME]` with the project or CoP name you are performing the audit for
    - add the newly created document's name and link to resource 1.0
