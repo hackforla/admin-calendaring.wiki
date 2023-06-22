@@ -17,7 +17,7 @@ You will open resource 1.0 and access the `Next Steps` sheet. In this sheet, col
    - access the `Next Steps` sheet
    - view side by side with the issue window
 
-_Repeat the following for each meeting in `Section 1.1: Meeting Audit Results`_
+_Repeat the following for each meeting in `Section 1.1: Meeting Audit Results` of the `Next Steps` sheet_
 - [ ] Copy the following template and instructions into a new comment and select the green `Comment` button to create the comment. Follow the instructions in the comment you just created.
 
 ```
