@@ -28,13 +28,18 @@ You will open some resources in new windows/tabs for easy navigation between the
      - if there are any meetings on the calendar that are no longer valid, delete them from the calendar (other instances, Zoom etc., will be updated later)
    - repeat for every valid meeting that remains on the calendar
      - select the meeting you want to update, then select the pencil icon to access the details about the meeting
-     - while following the `Calendar Invite Standards` : 
        1. update the invite if
           - the meeting has been moved to another day
           - the meeting has been moved to another time
           - the meeting's duration has changed
           - the meeting's host Zoom account has changed
-       2. for meetings with no updates needed, make sure that all relevant information is in compliance with the standards
+       2. while following the `Calendar Invite Standards`, if needed: 
+          - update the meeting title
+          - add the host Zoom account name
+          - add the full Zoom invite
+          - change the meeting time zone to Pacific
+          - make the project/CoP's email the owner of the calendar
+          - check `Modify Event` (optional)
 - [ ] Close out this task
 _You are done with all the steps in this task. Close it out in the main body of the issue_
    - check the box for `Update Team Calendar ` in the `Prep` action items of this issue
