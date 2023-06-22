@@ -57,9 +57,9 @@ _You are done with this sheet._
 _Access the `Zoom Setup Spreadsheet Audit` tab and confirm the following (ignore any `#N/A` errors for now):_
   - In `Section 1: Meetings on the Team's Calendar` 
      - cell B3 is light grey (has a formula)
-     - all rows, except the last one, in columns A, P, Q and R are light grey (have a formula)
+     - all rows, except the last one, in columns A, R, S and T are light grey (have a formula)
   - In `Section 3: Meetings in Zoom Setup Spreadsheet`
-      - all rows, except the last one, in columns P, Q and R are light grey (have a formula)
+      - all rows, except the last one, in columns R, S and T are light grey (have a formula)
 
 _You are done with this sheet._
 
@@ -78,7 +78,7 @@ _You are done with this sheet._
 _Access the `hackforla.org-VRMS` tab and confirm the following (ignore any `#N/A` errors for now):_
    - In `Section 1: Meetings on the Team's Calendar`
      - cell D3 is light grey (has a formula)
-     - all rows, except the last one, in columns B, M, N and O are light grey (have a formula)
+     - all rows, except the last one, in columns C, M, N and O are light grey (have a formula)
      - cell P3 is light grey (has a formula)
   - In `Section 3: Meetings on `
      - all rows, except the last one, in columns M, N and O are light grey (have a formula)
